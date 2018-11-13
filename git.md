@@ -2,7 +2,8 @@
 
 ### The best GitHub workflow
 
-- Create Github account, create repository 
+- Create Github account, create repository
+ - use public and MIT license for the repo 
 - generate `ssh key` from local computer and add it to GitHub 
  - `ssh-keygen -t rsa` - command that creates `ssh key` in Ubuntu 
  - `cat ~/.ssh/id_rsa.pub` - displays public key in terminal 
