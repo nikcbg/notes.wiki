@@ -39,8 +39,6 @@
 - `git push origin newllycreatedbranch` - pushes changes from git pc to org/github in the branch where we are working on
 - above command creates PR - PR can be created only on the web interface 
 - go to GitHub web interface and merge the PR
-- 
-
 - `git pull origin master` downloads committed changes on web user (github) to the local git (pc) 
 - `git remote add upstream (use https link of organization repo) https://github.com/nikorganization/test.git` - configuring remote to the organization repo so you can sync changes
 - `git remote -v` -  verifying remote connection 
