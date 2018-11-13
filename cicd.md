@@ -20,4 +20,15 @@ exit 0
 - propose new change
 - then create PR
 - merge PR if test pass, its better to delete the branch after merging the PR
+
+### Creating setup release 
+
+- github tag - special name of release,for example it can be every day on different features
+- when you generate a tag you run special CI in travis
+- if the special CI passes travis generates zip file and sends it to github ready for production 
+- to do release on a repo you need to do complete some steps
+- first install travis command line 
+ - `gem uninstall travis-cli`
+ - `gem install travis`
+- clone the repo you want to create release to your pc
 - 
