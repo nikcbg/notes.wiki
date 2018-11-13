@@ -2,33 +2,23 @@
 
 ### Simple made easy video discussion notes
 
-simplicity
-meaning of simple is un-untangled, not twisted together with something else 
-reliability, near
+- Simplicity - meaning of simple is un-untangled, not twisted together with something else, something near, reliable, easy to use, easy to understand  
 
-Easy
-at hand, near to our understanding, familiar 
+- Easy - at hand, near to our understanding, familiar, comfortable 
  
-Change 
-analyze, impact, where to change 
+- Change - analyze, impact, where to change  
 
-Debugging 
-reason about program 
-
-Development Speed
-easy gives early speed, ignoring complexity will slow you down in long run
+- Development Speed - easy gives early speed, ignoring complexity will slow you down in long run
  
-benefits of simplicity 
-easy of understanding, easy of change, easy debugging, flexibility 
+- Benefits of simplicity - easy of understanding, easy of change, easy debugging, flexibility 
 
-making things easy 
-become familiar by learning and trying, make things near by simplifying them
+- Making things easy - become familiar by learning and trying, make things near by simplifying them
 
-programming is not about typing is about thinking 
+- Programming is not about typing is about thinking 
 
-information is simple 
+- Information is simple 
 
-simplicity is choice 
+- Simplicity is choice 
 
-simplify the problem before you start 
+- Simplify the problem before you start 
 
