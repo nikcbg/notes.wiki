@@ -22,16 +22,17 @@
 
 - Simplify the problem before you start 
 
-### The best GitHub workflow
+### Community guidelines
+  
+The document is about HashiCorp community and the rules that every member of the community must follow. The document gives general overview of the community, talks about members behavior, how to handle incidents, disciplinary actions and how to appeal those actions if a person is punished.
 
-- Create Github account, create repository 
-- generate `ssh key` from local computer and add it to GitHub 
- - `ssh-keygen -t rsa` - command that creates `ssh key` in Ubuntu 
- - `cat ~/.ssh/id_rsa.pub` - displays public key in terminal 
- - `ls ~/.ssh/*pub - list existing key in terminal
-- clone repo to local pc 
- - `git clone git@github.com:nikcbg/test.git`
-- GitHub - user
-- git - lcoal pc 
-- in unix/linux there is no file extensions, it is used for reading/explaining to the person
-- after copying repo to `git`
+We need this document because we need to have clear set of rules what is allowed, what is not allowed and what are the consequences when the rules are violated and the actions taken. Since the community consists of many people from different backgrounds and levels of knowledge that diversity can cause challenges and  this is where the community rules come into play. The document also teaches us to be respectful, professional, friendly and patient all the time with everyone no matter what kind of situation arises.
+
+My role in the community is to collaborate with every member of the community to get better understanding of HashiCorp tools and vision and apply those understandings to HashiCorp customers and corporate clients. My role will also tech me to be professional who is more polite, respectful, patient and use the right tools to solve complex issues.  
+
+The ability to adapt is critical to innovation. 
+The document is about HashiCorp community and the rules that every member of the community must follow. The document gives general overview of the community, talks about members behavior, how to handle incidents, disciplinary actions and how to appeal those actions if a person is punished.
+
+We need this document because we need to have clear set of rules what is allowed, what is not allowed and what are the consequences when the rules are violated and the actions taken. Since the community consists of many people from different backgrounds and levels of knowledge that diversity can cause challenges and  this is where the community rules come into play. The document also teaches us to be respectful, professional, friendly and patient all the time with everyone no matter what kind of situation arises.
+
+My role in the community is to collaborate with every member of the community to get better understanding of HashiCorp tools and vision and apply those understandings to HashiCorp customers and corporate clients. My role will also tech me to be professional who is more polite, respectful, patient and use the right tools to solve complex issues.  
