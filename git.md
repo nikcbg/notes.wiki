@@ -49,3 +49,6 @@
 - `git checkout master` - before pulling changes from organization you change to master
 - `git pull upstream master` - downloads the changes from org/repo to local pc
 - `git push origin master` - pushes changes from local pc to user/repo
+
+- origin always points to user/repo
+- upstream points to org/repo -  https://github.com/nikorganization/test.git
