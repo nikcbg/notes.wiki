@@ -1,6 +1,6 @@
 # methodology
 
-# Simple made easy video discussion notes
+### Simple made easy video discussion notes
 
 simplicity
 meaning of simple is un-untangled, not twisted together with something else 
