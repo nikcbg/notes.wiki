@@ -7,7 +7,7 @@
 - never do changes on master branch, you need to create new branch for every change
 - enable repo in travis, switch the button across the repo name so it becomes green 
 - addd `.travis.yml` file to your repo by PR with test that pass
- - ```language: generic
+```language: generic
 dist: xenial
 sudo: required
 exit 0```
