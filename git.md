@@ -49,5 +49,5 @@
 - `git pull upstream master` - downloads the changes from org/repo to local pc
 - `git push origin master` - pushes changes from local pc to user/repo
 
-- origin always points to user/repo
+- origin always points to user/repo - https://github.com/nikcbg/test.git
 - upstream points to org/repo -  https://github.com/nikorganization/test.git
