@@ -31,7 +31,7 @@ exit 0
  - `gem uninstall travis-cli`
  - `gem install travis`
 - clone the repo you want to create release to your pc, repo needs to have the following files for this example: 
- - `.travis.yml`
+ - `.travis.yml` file with the below content:
   ```
      language: generic
      dist: xenial
@@ -40,7 +40,27 @@ exit 0
       - bash test.sh
 ```
 
+ - `test.sh` file with the below content:
+```
+#!/usr/bin/env bash
 
- - test.sh 
- - hello.sh 
-- 
+out=$(bash ./hello.sh)
+
+# we should check out == hello
+if [ "${out}" == "hello" ];then
+  echo "GOOD: test pass"
+else
+  echo "BAD: test fail"
+  exit 1
+fi
+```
+
+ - `hello.sh` file with the below content:
+```
+#!/usr/bin/env bash
+
+echo hello
+```
+
+
+
