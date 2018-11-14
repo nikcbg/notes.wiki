@@ -67,7 +67,7 @@ echo hello
 - after that run the following command:
  - `travis setup releases` - if you are typing your command make sure you type the `s` at the end
 - the above command configures your `.travis.yml` file by adding couple of lines of code to the file and automatically generating secure key in the file. 
-- after executing the `travis setup releases` command you need to follow the prompts and choose `yes` on all of them 
+- after executing the `travis setup releases` command you need to follow the prompts and choose `yes` on all of them, you need to enter username and password for your GitHub account and type the name of the fiel you want to upload 
 - after that yo need to edit `.travis.yml` file with the below command:
  - `vim .travis.yml` command will open the file in `vim` editor 
 - once you open the file in the editor make sure:
