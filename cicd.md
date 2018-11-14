@@ -73,7 +73,7 @@ echo hello
 - once you open the file in the editor make sure:
  - to add `tags: true`
  - remove `branch:` 
-- after those changes your `.travis.yml` should look like this:
+- after those changes your `.travis.yml` file should look like this:
 
 ```
 language: generic
@@ -85,7 +85,7 @@ script:
 deploy:
   provider: releases
   api_key:
-    secure: <automatically generated token by travis setup releases command>
+    secure: <automatically generated token by `travis setup releases` command>
   file: hello.sh
   on:
     repo: nikcbg/travis5
