@@ -32,11 +32,13 @@ exit 0
  - `gem install travis`
 - clone the repo you want to create release to your pc, repo needs to have the following files for this example: 
  - `.travis.yml`
-  ```language: generic
+  ```
+     language: generic
      dist: xenial
      sudo: required
      script:
-      - bash test.sh```
+      - bash test.sh
+```
 
 
  - test.sh 
