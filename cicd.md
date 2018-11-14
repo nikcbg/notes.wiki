@@ -90,7 +90,7 @@ deploy:
   file: hello.sh
   on:
     repo: nikcbg/travis5
-    tag: true 
+    tags: true 
 ```
 
 - after making those changes save the file by pressing the `esc` key and then typing `:wq` command
