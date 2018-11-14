@@ -84,13 +84,20 @@ script:
 
 deploy:
   provider: releases
+  skip_cleanup: true
   api_key:
-    secure: <automatically generated token by `travis setup releases` command>
+    secure: <automatically generated token by 'travis setup releases' command>
   file: hello.sh
   on:
     repo: nikcbg/travis5
     tag: true 
 ```
 
-- 
-
+- after making those changes save the file by pressing the `esc` key and then typing `:wq` command
+- after that type `git status` command which displays the state of the working branch which files have been changed
+- next you execute `git add .travis.yml` command 
+- next `git commit -m "change travis"` command 
+- next `git push origin master` command 
+- next you need to new release in GitHub under the Release tab, you give it a name and version 
+- then create a PR request so `travis CI` can run the test 
+- after `travis CI` runs the test, it will automatically upload the release and file name in GitHub release tab
