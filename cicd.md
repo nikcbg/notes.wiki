@@ -61,6 +61,36 @@ fi
 
 echo hello
 ```
+- once you you have the above 3 files and you clone the repo to your pc make sure you are in the`master` branch
+- you can switch to the master branch with the command below:
+ - `git checkout master` 
+- after that run the following command:
+ - `travis setup releases` - if you are typing your command make sure you type the `s` at the end
+- the above command configures your `.travis.yml` file by adding couple of lines of code to the file and automatically generating secure key in the file. 
+- after executing the `travis setup releases` command you need to follow the prompts and choose `yes` on all of them 
+- after that yo need to edit `.travis.yml` file with the below command:
+ - `vim .travis.yml` command will open the file in `vim` editor 
+- once you open the file in the editor make sure:
+ - to add `tags: true`
+ - remove `branch:` 
+- after those changes your `.travis.yml` should look like this:
 
+```
+language: generic
+dist: xenial
+sudo: required
+script:
+- bash test.sh
 
+deploy:
+  provider: releases
+  api_key:
+    secure: <automatically generated token by travis setup releases command>
+  file: hello.sh
+  on:
+    repo: nikcbg/travis5
+    tag: true 
+```
+
+- 
 
