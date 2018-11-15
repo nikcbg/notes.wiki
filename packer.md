@@ -6,7 +6,7 @@ The article is about what is JavaScript Object Notation (JSON), why is it import
 JSON is a way to store data in human readable format which data is organized in logical way. With JSON you can pass data between apps, pages, from server to client and client to server. Below is a simple example of how you store data in JSON:
 
 ```
-var jason = {
+var henry = {
 	“age” : “24”,
 	“hometown” : “Missoula, MT”,
 	“gender” : “male”
@@ -17,8 +17,10 @@ In the example above there is an object with a variable called “jason” and t
 
 To access the data in the variable “jason” we can call the name of the property we want by using the example below:
 
-`document.write(‘Henry is ‘ jason.age); // Output: Henry is 24`
-`document.write(‘Henry is ‘ jason.gender); //Output: Henry is male`
+```
+document.write(‘Henry is ‘ henry.age); // Output: Henry is 24
+document.write(‘Henry is ‘ henry.gender); //Output: Henry is male
+```
 
 You can also store JSON data in arrays by enclosing multiple objects in square brackets. To nest data in JSON you can nest the objects and you can store as much data as you want. 
 JSON is important because it allows for fast and asynchronous processing of data. For example in websites JSON is useful because it does not delay page rending (when displaying page images and text) and there is no need for page to refresh. 
