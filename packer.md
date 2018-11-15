@@ -31,7 +31,6 @@ JSON can be loaded into a web application for example by using `$.ajax()` method
 
 JSON is mainly used to transmit data between server and web application, it is portable and can be integrated with other languages different than JavaScript. JSON is alternative to XML data format and it is preferred because  of its lightweight and portability. 
 
-- Packer tool builds VM machines, containers, images, instances 
 
 ### packer repo structure 
 
@@ -45,4 +44,5 @@ test/
 [test-packer]
 vagrantfile
 ```
+- Packer tool builds VM machines, containers, images, instances 
 - you should be in packer folder/directory to be able to execute packer build command
