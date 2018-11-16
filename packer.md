@@ -48,7 +48,7 @@ vagrantfile
 - you should be in packer folder/directory to be able to execute `packer build` command
 
 
-# packer_nginx64
+### packer_nginx64 project
  
 - This task creates Ubuntu xenial64 box with Packer and installs nginx.
 
