@@ -51,7 +51,7 @@ vagrantfile
 # packer_nginx64
 
 ### Purpose of the repository 
-- The repository should have the minimal code for creating Ubuntu xenial64 box with Packer and should also install nginx.
+- The repository should have the minimal code for creating Ubuntu xenial64 box with `Packer` and should also install `nginx`.
 
 #### List of files in the repository
 
@@ -81,13 +81,13 @@ vagrantfile
 - Execute `service nginx status` to see if `nginx` web server is installed and runing. 
 - Execute `exit` to exit the VM to test with `kitchen`.
 
-### Setting up `ruby` environment on Uuntu 18.04 instructions:
+### Setting up `ruby` environment on Ubuntu 18.04 instructions:
 - Before testing with `kitchen` you need to install and prepare `ruby` environment.
-- Execute `sudo apt update` to update the packegs on your Ubuntu computer. 
+- Execute `sudo apt update` to update the packages on your Ubuntu computer. 
 - Execute `sudo apt install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm5 libgdbm-dev` to install `ruby` dependencies.
 - Execute `wget -q https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-installer -O- | bash` to download and install `rbenv` environment
 - Execute `echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile` to change your `~/.bashrc` file to use `ruby` command line utility 
-- Exdcute `echo 'eval "$(rbenv init -)"' >> ~/.bashrc` so `rbenv` loads automatically.
+- Execute `echo 'eval "$(rbenv init -)"' >> ~/.bashrc` so `rbenv` loads automatically.
 - Execute `source ~/.bash_profile` to reload `bash` profile.
 - Execute `type rbenv` command to verify that `rbenv` is set up properly, the output will display the following:
 ```
@@ -111,7 +111,7 @@ rbenv ()
 ```
 
 - Execute `rbenv install 2.5.3` to install `ruby 2.5.3` version.
-- Execute `rbenv global 2.5.3` to set the default version of `ruby`.
+- Execute `rbenv local 2.5.3` to set the default version of `ruby` to your local directory.
 - Execute `rbenv -v` to make sure `ruby` is installed and you have the correct version.
 - Execute `gem install bundler` to install `gem`whuch is package manager for `ruby`, the output will display the following:
 ```
