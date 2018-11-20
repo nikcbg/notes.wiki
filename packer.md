@@ -237,14 +237,13 @@ Successfully installed bundler-1.17.1
 - The project is to create a repository with instructions on how to use it, description of files in the repository, instructions on how to create a test environment and how to run test in that environment.   
 - The repo creates Ubuntu box with `packer` tool and then installs `mysql` on it.
 - I am using another repository as a template [packer_redis64](https://github.com/nikcbg/packer_redis64), which repo has the same purpose and structure. The only difference is what it is getting installed.
+- If you don't know how to create repo and add files to it follow this [instructions](https://github.com/nikcbg/notes/wiki/git#the-best-github-workflow). 
 - I had to modify the following files from the repo I am using as template to complete my task:
  - `provision.sh` - modified `apt-get -y install redis-server` to `apt-get -y install sql-server`
  - `check_pkg.rb` - modified `describe package('redis-server')` to describe package('mysql-server')
  - `.kitchenyml` - modified `- name: vbox/redis64` to `- name: vbox/mysql64` and `box: redis64` to `box: mysql64`
- -
- -
- -
--
+ - `template.json` - modify `"name": "nikcbg/redis64",` to `"name": "nikcbg/sql64",` and `"build_name": "redis64",` to `"build_name": "mysql64",`
+- After modifying and creating all the folders and files in the new repo by following the structure of the template repo and pushing all the changes from your `git` to GitHub 
 -
 -
 -
@@ -270,8 +269,7 @@ Successfully installed bundler-1.17.1
 ### How to use this project. 
 - Install `virtualbox` by following this [instructions](https://www.virtualbox.org/wiki/Downloads).
 - Install `vagrant` by following this [instructions](https://www.vagrantup.com/docs/installation/).
-- Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html).
-- Clone the repository to your local computer: `git clone git@github.com:nikcbg/packer_mysql64.git`.
+- Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html- - 
 - Go to the cloned repo on your computer: `cd packer_mysql64`.
 - Execute `packer validate template.json` to validates `template.json` file, after executing the command it should return `Template validated successfully` message. 
 - Execute `packer build template.json`  to start building the virtual machine you need to run your tests on. 
