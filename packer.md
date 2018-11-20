@@ -226,3 +226,6 @@ Successfully installed bundler-1.17.1
 - Execute `bundle exec kitchen verify` command to execute `kitchen` test.
 - Execute `bundle exec kitchen destroy` to destroy `kitchen` environment.
 - Execute `bundle exec kitchen test` to automatically build, test and destroy `kitchen` environment.
+
+-------------------------------------------------------------------------------------------------------------
+
