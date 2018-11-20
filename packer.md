@@ -47,8 +47,9 @@ vagrantfile
 - Packer tool builds VM machines, containers, images, instances 
 - you should be in packer folder/directory to be able to execute `packer build` command
 
+----------------------------------------------------------------------------------------------------
 
-# packer_nginx64
+# packer_nginx64 Project
 
 ### Purpose of the repository 
 - The repository should have the minimal code for creating Ubuntu xenial64 box with `Packer` and should also install `nginx`.
@@ -129,7 +130,9 @@ Successfully installed bundler-1.17.1
 ### TO DO:
 - Check if `nginx` is installed on the xenial64 box.
 
-# packer_redis64
+--------------------------------------------------------------------------------------------------------
+
+# packer_redis64 Project
 
 ### Purpose of the repository 
 - The repository should have the minimal code for creating `redis server` box with `Packer`.
