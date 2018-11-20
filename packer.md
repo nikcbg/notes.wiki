@@ -237,14 +237,16 @@ Successfully installed bundler-1.17.1
 - The project is to create a repository with instructions on how to use it, description of files in the repository, instructions on how to create a test environment and how to run test in that environment.   
 - The repo creates Ubuntu box with `packer` tool and then installs `mysql` on it.
 - I am using another repository as a template [packer_redis64](https://github.com/nikcbg/packer_redis64), which repo has the same purpose and structure. The only difference is what it is getting installed.
-- First you need to create a new repo and add the folders and files from the template repo to teh new repo.
+### Getting started with the new repo and structure.
+- First you need to create a new repo and add the folders and files from the template repo to the new repo.
 - If you don't know how to create repo and add files to it follow this [instructions](https://github.com/nikcbg/notes/wiki/git#the-best-github-workflow) on the best GitHub workflow. 
 - I had to modify the following files from the repo I am using as template to complete my task:
  - `provision.sh` file - modified `apt-get -y install redis-server` to `apt-get -y install sql-server`
  - `check_pkg.rb` file - modified `describe package('redis-server')` to describe package('mysql-server')
  - `.kitchen.yml` file - modified `- name: vbox/redis64` to `- name: vbox/mysql64` and `box: redis64` to `box: mysql64`
  - `template.json` file - modify `"name": "nikcbg/redis64",` to `"name": "nikcbg/sql64",` and `"build_name": "redis64",` to `"build_name": "mysql64",`
-- Your should have the below files:
+
+### Files you should have in your new repo and their purpose:
 - `http/preseed.cfg` - script that installs Ubuntu.
 - `scripts/provision.sh` - script that installs `mysql`.
 - `template.json` - template with code for `packer` to create the image we want.
@@ -253,11 +255,13 @@ Successfully installed bundler-1.17.1
 - `.gitignore` - which files and directories to ignore.
 - `.kitchen.yml` - testing framework used by `ruby`.
 - `Gemfile` - used for `ruby` dependencies.
+### Installing the necessary software/tools:
 - After modifying and creating all the folders and files in the new repo by following the structure of the template repo you need to install the below 3 software/tools to be able to complete the task:
 - Install `virtualbox` by following this [instructions](https://www.virtualbox.org/wiki/Downloads).
 - Install `vagrant` by following this [instructions](https://www.vagrantup.com/docs/installation/).
 - Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html). 
-- Go to the cloned repo on your computer: `cd packer_mysql64`.
+### Creating and configure the test machine:
+- After you done go to the cloned repo on your computer: `cd packer_mysql64`.
 - Execute `packer validate template.json` to validates `template.json` file, after executing the command it should return `Template validated successfully` message. 
 - Execute `packer build template.json`  to start building the Ubuntu virtual machine where you need to run your tests. 
 - After that you should see this message `mysql64-vbox: 'virtualbox' provider box: mysql64-vbox.box` which means that the VM box was created successfully.
@@ -278,7 +282,7 @@ mysql.service - MySQL Community Server
            └─777 /usr/sbin/mysqld
 ```
 - Execute `exit` to exit the VM and start testing with `kitchen`.
-- These are instructions on how to create `ruby` testing environment on Ubuntu 18.04 before testing with `kitchen`
+### Create `ruby` testing environment on Ubuntu 18.04 before testing with `kitchen`:
 - Execute `sudo apt update` to update the packages on your Ubuntu computer. 
 - Execute `sudo apt install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm5 libgdbm-dev` to install `ruby` dependencies.
 - Execute `wget -q https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-installer -O- | bash` to download and install `rbenv` environment
@@ -315,7 +319,8 @@ Successfully installed bundler-1.17.1
 1 gem installed
 ```
 
-- Use the below commands to test with `kitchen`.
+### Test commands with `kitchen` so we can see if `mysql` is installed:
+
 - Execute `bundle exec kitchen list` to list `kitchen` instances.
 - Execute `bundle exec kitchen converge` to create `kitchen` environment.
 - Execute `bundle exec kitchen verify` command to execute `kitchen` test.
