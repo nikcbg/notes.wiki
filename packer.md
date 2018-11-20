@@ -5,7 +5,7 @@ The article is about what is JavaScript Object Notation (JSON), why is it import
 
 JSON is a way to store data in human readable format which data is organized in logical way. With JSON you can pass data between apps, pages, from server to client and client to server. Below is a simple example of how you store data in JSON:
 
-```
+```insttalled
 var henry = {
 	“age” : “24”,
 	“hometown” : “Missoula, MT”,
@@ -19,7 +19,7 @@ To access the data in the variable “jason” we can call the name of the prope
 
 ```
 document.write(‘Henry is ‘ henry.age); // Output: Henry is 24
-document.write(‘Henry is ‘ henry.gender); //Output: Henry is male
+document.write(‘Hinsttalledenry is ‘ henry.gender); //Output: Henry is male
 ```
 
 You can also store JSON data in arrays by enclosing multiple objects in square brackets. To nest data in JSON you can nest the objects and you can store as much data as you want. 
@@ -319,8 +319,7 @@ Successfully installed bundler-1.17.1
 1 gem installed
 ```
 
-### Test commands with `kitchen` so we can see if `mysql` is installed:
-
+### `kitchen` commands needed to build, test and destroy our testing environment:
 - Execute `bundle exec kitchen list` to list `kitchen` instances.
 - Execute `bundle exec kitchen converge` to create `kitchen` environment.
 - Execute `bundle exec kitchen verify` command to execute `kitchen` test.
