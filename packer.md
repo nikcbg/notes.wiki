@@ -237,26 +237,14 @@ Successfully installed bundler-1.17.1
 - The project is to create a repository with instructions on how to use it, description of files in the repository, instructions on how to create a test environment and how to run test in that environment.   
 - The repo creates Ubuntu box with `packer` tool and then installs `mysql` on it.
 - I am using another repository as a template [packer_redis64](https://github.com/nikcbg/packer_redis64), which repo has the same purpose and structure. The only difference is what it is getting installed.
-- If you don't know how to create repo and add files to it follow this [instructions](https://github.com/nikcbg/notes/wiki/git#the-best-github-workflow) for the best GitHub workflow. 
+- First you need to create a new repo and add the folders and files from the template repo to teh new repo.
+- If you don't know how to create repo and add files to it follow this [instructions](https://github.com/nikcbg/notes/wiki/git#the-best-github-workflow) on the best GitHub workflow. 
 - I had to modify the following files from the repo I am using as template to complete my task:
  - `provision.sh` file - modified `apt-get -y install redis-server` to `apt-get -y install sql-server`
  - `check_pkg.rb` file - modified `describe package('redis-server')` to describe package('mysql-server')
  - `.kitchen.yml` file - modified `- name: vbox/redis64` to `- name: vbox/mysql64` and `box: redis64` to `box: mysql64`
  - `template.json` file - modify `"name": "nikcbg/redis64",` to `"name": "nikcbg/sql64",` and `"build_name": "redis64",` to `"build_name": "mysql64",`
-- After modifying and creating all the folders and files in the new repo by following the structure of the template repo and 
--
--
--
--
--
--
--
--
--
--
-
-#### List of files in the project
-
+- Your should have the below files:
 - `http/preseed.cfg` - script that installs Ubuntu.
 - `scripts/provision.sh` - script that installs `mysql`.
 - `template.json` - template with code for `packer` to create the image we want.
@@ -265,21 +253,20 @@ Successfully installed bundler-1.17.1
 - `.gitignore` - which files and directories to ignore.
 - `.kitchen.yml` - testing framework used by `ruby`.
 - `Gemfile` - used for `ruby` dependencies.
-
-### How to use this project. 
+- After modifying and creating all the folders and files in the new repo by following the structure of the template repo you need to install the below 3 software/tools to be able to complete the task:
 - Install `virtualbox` by following this [instructions](https://www.virtualbox.org/wiki/Downloads).
 - Install `vagrant` by following this [instructions](https://www.vagrantup.com/docs/installation/).
 - Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html). 
 - Go to the cloned repo on your computer: `cd packer_mysql64`.
 - Execute `packer validate template.json` to validates `template.json` file, after executing the command it should return `Template validated successfully` message. 
-- Execute `packer build template.json`  to start building the virtual machine you need to run your tests on. 
+- Execute `packer build template.json`  to start building the Ubuntu virtual machine where you need to run your tests. 
 - After that you should see this message `mysql64-vbox: 'virtualbox' provider box: mysql64-vbox.box` which means that the VM box was created successfully.
 - Execute `vagrant box list` to see the list of `vagrant` boxes.
 - Execute `vagrant box add --name mysql64 mysql64-vbox.box` to add the newly created `packer` box. 
 - Execute `vagrant init mysql64` to create Vagrantfile if one doesn't already exist.  
 - Execute `vagrant up` command to power up the VM.
 - Execute `vagrant ssh` to log in to the VM.
-- Execute `sudo service mysql status` to see if `mysql` server is installed and runing, the output will display the following:
+- Execute `sudo service mysql status` to see if `mysql` server is installed and ruining, the output will display the following:
 ```
 mysql.service - MySQL Community Server
    Loaded: loaded (/lib/systemd/system/mysql.service; enabled; vendor preset: enabled)
@@ -291,13 +278,11 @@ mysql.service - MySQL Community Server
            └─777 /usr/sbin/mysqld
 ```
 - Execute `exit` to exit the VM and start testing with `kitchen`.
-
-### Setting up `ruby` environment on Ubuntu 18.04 instructions:
-- Before testing with `kitchen` you need to install and prepare `ruby` environment.
+- These are instructions on how to create `ruby` testing environment on Ubuntu 18.04 before testing with `kitchen`
 - Execute `sudo apt update` to update the packages on your Ubuntu computer. 
 - Execute `sudo apt install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm5 libgdbm-dev` to install `ruby` dependencies.
 - Execute `wget -q https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-installer -O- | bash` to download and install `rbenv` environment
-- Execute `echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile` to change your `~/.bashrc` file to use `ruby` command line utility 
+- Execute `echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile` to change your `~/.bashrc` file to use `ruby` command line utility. 
 - Execute `echo 'eval "$(rbenv init -)"' >> ~/.bashrc` so `rbenv` loads automatically.
 - Execute `source ~/.bash_profile` to reload `bash` profile.
 - Execute `type rbenv` command to verify that `rbenv` is set up properly, the output will display the following:
@@ -322,15 +307,7 @@ rbenv ()
 ```
 
 - Execute `rbenv install 2.5.3` to install `ruby 2.5.3` version.
-- Execute `rbenv local 2.5.3` to set the demysql.service - MySQL Community Server
-   Loaded: loaded (/lib/systemd/system/mysql.service; enabled; vendor preset: enabled)
-   Active: active (running) since Tue 2018-11-20 11:36:07 UTC; 25min ago
-  Process: 778 ExecStartPost=/usr/share/mysql/mysql-systemd-start post (code=exited, status=0/SUCCESS)
-  Process: 753 ExecStartPre=/usr/share/mysql/mysql-systemd-start pre (code=exited, status=0/SUCCESS)
- Main PID: 777 (mysqld)
-   CGroup: /system.slice/mysql.service
-           └─777 /usr/sbin/mysqld
-fault version of `ruby` to your local directory.
+- Execute `rbenv local 2.5.3` to set the default version of `ruby` to your local directory.
 - Execute `rbenv -v` to make sure `ruby` is installed and you have the correct version.
 - Execute `gem install bundler` to install `gem` which is package manager for `ruby`, the output will display the following:
 ```
@@ -338,7 +315,7 @@ Successfully installed bundler-1.17.1
 1 gem installed
 ```
 
-### Commands needed to test with `kitchen`.
+- Use the below commands to test with `kitchen`.
 - Execute `bundle exec kitchen list` to list `kitchen` instances.
 - Execute `bundle exec kitchen converge` to create `kitchen` environment.
 - Execute `bundle exec kitchen verify` command to execute `kitchen` test.
