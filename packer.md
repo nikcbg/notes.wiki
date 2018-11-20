@@ -51,27 +51,27 @@ vagrantfile
 
 # packer_nginx64 Project
 
-### Purpose of the repository 
-- The repository should have the minimal code for creating Ubuntu xenial64 box with `Packer` and should also install `nginx`.
+### Purpose of the project
+- The project should have the minimal code for creating Ubuntu xenial64 box with `Packer` and should also install `nginx` web server.
 
-#### List of files in the repository
+#### List of files in the project.
 
 - `http/preseed.cfg` - script that installs Ubuntu.
-- `scripts/provision.sh` - script that installs `nginx`.
+- `scripts/provision.sh` - script that installs `nginx` web server.
 - `template.json` - template with code for `packer` to create the image we want.
-- `test/integration/default/check_pkg.rb` - script need by `kitchen` to check if `nginx` is installed. 
-- `test/integration/default/gen.sh` - script need by `kitchen` to check if `nginx` is installed. 
-- `.gitignore` - which files and directories to ignore
-- `.kitchen.yml` - testing framework used by `ruby`
-- `Gemfile` - used for `ruby` dependencies
+- `test/integration/default/check_pkg.rb` - script needed by `kitchen` to check if `nginx` is installed. 
+- `test/integration/default/gen.sh` - script needed by `kitchen` to check if `nginx` is installed. 
+- `.gitignore` - which files and directories to ignore.
+- `.kitchen.yml` - testing framework used by `ruby`.
+- `Gemfile` - used for `ruby` dependencies.
 
-### How to use this repository.
+### How to use this project.
 - Install `virtualbox` by following this [instructions](https://www.virtualbox.org/wiki/Downloads).
 - Install `vagrant` by following this [instructions](https://www.vagrantup.com/docs/installation/).
 - Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html).
 - Clone the repository to your local computer: `git clone git@github.com:nikcbg/packer_nginx64.git`.
 - Go to the cloned repo on your computer: `cd packer_nginx64`.
-- Execute `packer validate template.json` to validates `template.json` file, after executing the command it shoudl return `Template validated successfully` message. 
+- Execute `packer validate template.json` to validates `template.json` file, after executing the command it should return `Template validated successfully` message. 
 - Execute `packer build template.json`  to start building the virtual machine you need to run your tests on. 
 - After that you should see this message `nginx64-vbox: 'virtualbox' provider box: nginx64-vbox.box` which means that the VM box was created successfully.
 - Execute `vagrant box list` to see the list of `vagrant` boxes.
@@ -127,15 +127,12 @@ Successfully installed bundler-1.17.1
 - Execute `bundle exec kitchen destroy` to destroy `kitchen` environment.
 - Execute `bundle exec kitchen test` to automatically build, test and destroy `kitchen` environment.
 
-### TO DO:
-- Check if `nginx` is installed on the xenial64 box.
-
 --------------------------------------------------------------------------------------------------------
 
 # packer_redis64 Project
 
-### Purpose of the repository 
-- The repository should have the minimal code for creating `redis server` box with `Packer`.
+### Purpose of the project
+- The project should have the minimal code for creating `redis server` box with `Packer`.
 
 #### List of files in the repository
 
@@ -148,7 +145,7 @@ Successfully installed bundler-1.17.1
 - `.kitchen.yml` - testing framework used by `ruby`.
 - `Gemfile` - used for `ruby` dependencies.
 
-### How to use this repository.
+### How to use this project.
 - Install `virtualbox` by following this [instructions](https://www.virtualbox.org/wiki/Downloads).
 - Install `vagrant` by following this [instructions](https://www.vagrantup.com/docs/installation/).
 - Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html).
@@ -229,6 +226,3 @@ Successfully installed bundler-1.17.1
 - Execute `bundle exec kitchen verify` command to execute `kitchen` test.
 - Execute `bundle exec kitchen destroy` to destroy `kitchen` environment.
 - Execute `bundle exec kitchen test` to automatically build, test and destroy `kitchen` environment.
-
-### TO DO:
-- Check if `redis server` is installed and running. 
