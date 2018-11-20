@@ -98,5 +98,4 @@ deploy:
 - next you execute `git add .travis.yml` command 
 - next `git commit -m "change travis"` command 
 - next `git push origin master` command 
-- next you need to create new release in GitHub under the Release tab, you give it a name and version and initiate `travis` check
-- after `travis CI` runs the test, it will automatically upload the release and file name in GitHub release tab
+- next you need to create new release in GitHub under the Release tab, you give it a name and version it will automatically upload the file name in GitHub. 
