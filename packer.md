@@ -446,7 +446,7 @@ Test Summary: 1 successful, 0 failures, 0 skipped
 ```
 ### Instructions on how to push the`docker nginx` image we created to Docker hub.
 
-- First you need to create a `dockerhub` account by going to [here] (https://hub.docker.com/)
+- First you need to create a `dockerhub` account by going to [here](https://hub.docker.com/)
 - Next create a new repository in `dockerhub` by clicking on the blue 'Create Repository" button in the upper right corner of the screen and then give it a new and descriptio. 
 - Next go back to your terminal and execute `docker login` command to login to `dockerhub`, you will be asked for your `dockerhub` username and password which you will need to enter.
 - Next check your `docker` image name by executing `docker images`, the putput will display:
