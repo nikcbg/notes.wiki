@@ -11,7 +11,7 @@
 
 File name                            | File description 
 ------------------------------------ | --------------------------------------------------------------
-`Vagrantfile` | file with sript that defines machine and software requirements and sets the name of the box to "bananas3".
+`Vagrantfile` | file with script that defines machine and software requirements and sets the name of the box to "bananas3".
 scripts/provision.sh | script that installs nginx
 
 ### How to use this repository. 
