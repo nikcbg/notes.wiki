@@ -54,9 +54,9 @@ Command execution                    | Command outcome
 
 ---------------------------------------------------------------------------------------------------------
 
-# vagrant_c
+# vagrant_c project
 
-### Purpose of the repository 
+### Purpose of the project
 - The repository uses nginx64 and mysql64 boxes already uploaded in `vagrant` cloud and sets mutlti-machines to web01, web02 and mysql.
 
 #### List of files in the repository
@@ -75,6 +75,6 @@ File name                            | File description
 
 Command execution                    | Command outcome
 ------------------------------------ | --------------------------------------------------------------
-`vagrant up` | to power up the nginx64 VM.
-`vagrant ssh` | to log in to the nginx64 VM.
+`vagrant up` | to power up the nginx64 and mysql64 VM's.
+`vagrant ssh` | to log in to the nginx64 and mysql64 VM's.
 
