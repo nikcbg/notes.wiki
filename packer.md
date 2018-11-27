@@ -558,5 +558,60 @@ us-east-2: ami-0a0b0c0d0e0f0 (note this ami is made up for security purposes, yo
 ```
 - Once the box is ready you need to set up your testing environment.
 
-### TO DO:
-- Check if `nginx` server is installed and running. 
+### Setting up `ruby` environment on Ubuntu 18.04 instructions:
+- Before testing with `kitchen` you need to install and prepare `ruby` environment.
+- Execute `sudo apt update` to update the packages on your Ubuntu computer. 
+- Execute `sudo apt install autoconf bison build-essential libssl-dev libyaml-dev libreadline6-dev zlib1g-dev libncurses5-dev libffi-dev libgdbm5 libgdbm-dev` to install `ruby` dependencies.
+- Execute `wget -q https://github.com/rbenv/rbenv-installer/raw/master/bin/rbenv-installer -O- | bash` to download and install `rbenv` environment
+- Execute `echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile` to change your `~/.bashrc` file to use `ruby` command line utility 
+- Execute `echo 'eval "$(rbenv init -)"' >> ~/.bashrc` so `rbenv` loads automatically.
+- Execute `source ~/.bash_profile` to reload `bash` profile.
+- Execute `type rbenv` command to verify that `rbenv` is set up properly, the output will display the following:
+```
+rbenv is a function
+rbenv ()
+{
+    local command;
+    command="${1:-}";
+    if [ "$#" -gt 0 ]; then
+        shift;
+    fi;
+    case "$command" in
+        rehash | shell)
+            eval "$(rbenv "sh-$command" "$@")"
+        ;;
+        *)
+            command rbenv "$command" "$@"
+        ;;
+    esac
+}
+```
+
+- Execute `rbenv install 2.5.3` to install `ruby 2.5.3` version.
+- Execute `rbenv local 2.5.3` to set the default version of `ruby` to your local directory.
+- Execute `rbenv -v` to make sure `ruby` is installed and you have the correct version.
+- Execute `gem install bundler` to install `gem`whuch is package manager for `ruby`, the output will display the following:
+```
+Successfully installed bundler-1.17.1
+1 gem installed
+```
+
+### Commands needed to test with `kitchen`.
+
+Command execution                    | Command outcome
+------------------------------------ | --------------------------------------------------------------
+`bundle exec kitchen list` | to list `kitchen` instances.
+`bundle exec kitchen converge` | to create `kitchen` environment.
+`bundle exec kitchen verify` | command to execute `kitchen` test.
+`bundle exec kitchen destroy` | to destroy `kitchen` environment.
+`bundle exec kitchen test` | to automatically build, test and destroy `kitchen` environment.
+
+- If the command/s complete successfully the output will display the following:
+
+```
+  System Package nginx
+     ✔  should be installed
+
+Test Summary: 1 successful, 0 failures, 0 skipped
+
+```
