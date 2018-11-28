@@ -78,3 +78,4 @@ Command execution                    | Command outcome
 `vagrant up` | to power up the nginx64 and mysql64 VM's.
 `vagrant ssh` | to log in to the nginx64 and mysql64 VM's.
 
+Web servers can be accessed by typing the IP address on a web browser. The IP for web01 is 192.168.56.11 and for web02 is 192.168.56.12.
