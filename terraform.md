@@ -6,7 +6,7 @@
 
 The speaker in the video talks about one of HashiCorp (HC) products Terraforn
 
-Terraform is used to define infrastructure as code (IaC) for different cloud providers (AWS, Azure, Google Cloud, etc) and on premises (VMware, openStack).
+Terraform is used to define infrastructure as code (IaC) for different cloud providers (AWS, Azure, Google Cloud, etc.) and on premises solutions (VMware, openStack, etc.).
 
 Terraform uses simple and declarative programming language to deploy and manage IaC which allows organizations to be more productive.
 
