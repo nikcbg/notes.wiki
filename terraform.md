@@ -77,7 +77,7 @@ The speaker gives brief explanation about IT infrastructure and its evolution to
 As this evolution happens and we gain more capabilities with cloud computing we are facing more challenges like complexity, migration, security and so on. Terraform is trying to solve all those complex problems by taking infrastructure as a code approach and make it easier to manage IT infrastructure and make it more productive. 
 
 --------------------------------------------------------------------------------------------------------
-### what you'll build
+### What you'll build
 
 The video is about terraform core concepts and configuration file. It shows actual example on how to run terraform commands and what is their purpose. 
 
