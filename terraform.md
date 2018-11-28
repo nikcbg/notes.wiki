@@ -1,1 +1,50 @@
 # terraform
+
+--------------------------------------------------------------------------------------------------------------
+
+### What is Terraform?
+
+The speaker in the video talks about one of HashiCorp (HC) products Terraforn
+
+Terraform is used to define infrastructure as code (IaC) for different cloud providers (AWS, Azure, Google Cloud, etc) and on premises (VMware, openStack).
+
+Terraform uses simple and declarative programming language to deploy and manage IaC which allows organizations to be more productive.
+
+With Terrafor you can define your infrastructure  which can have many resources like VPC, VM, security policies, load balancer, to name some.
+
+The presenter mentions that Terraform uses 3 main commands to set workflow for creating and managing the different components of the infrastructure we want. 
+
+The three commands are:
+
+- terraform refresh – is used for gathering information on how the real infrastructure looks like and gets up to date view of the infrastructure.
+- terraform plan – is used for creating a plan what needs to be done. It checks what's running on the real infrastructure vs what we want to be running.
+- terraform apply – is used to execute the planned changes to the real infrastructure so it can reach the state we want it to reach. 
+
+All these commands can be used from day 1 when we initially create our infrastructure.
+If we need to add additional elements and resources to our infrastructure after day 1 we can simple define those additional elements in our configuration file and execute those 3 commands again. 
+This way terraform will only create the additional elements and it will skip the existing ones. 
+
+If we no longer need our infrastructure or we are at the end of a life cycle we can simply execute:
+- terraform destroy – which is used to destroy the extincting terraform manged infrastructure. 
+
+The speaker also mentions about terraform architecture which has has two major components. 
+
+One is terraform configuration file that takes the configurations provided by the user and the real state of the infrastructure and it decides what needs to be changed, update, destroyed, etc. 
+
+The second component is the providers part where terraform decides how to talk to the different cloud providers  (AWS, Azure, Google Cloud, etc) and on premises solutions (VMware, openStack, etc). 
+
+Terraform can be used by individual people as well as whole teams. 
+
+The presentere mentions how teams  can use terraform to manage their infrastructure and the different challenges that the members are facing. 
+
+Version control system is used to solve some of the team challenges by tracking the modifications of the terraform configuration file and making sure only one change at the time is made. 
+
+Another challenge is security where sensitive information like AWS access keys might be stored on every team member machine. 
+
+To solve this issue team member can use environmental variables which are encrypted in a central location with version and access control deciding who can access and modify those credentials. 
+
+The presenter also mentions about terraform modules which are terraform configuration packages for deploying different resources on different providers. 
+
+For example Microsoft can have a module on how to manage virtual network in Azure or Google can have a module on how to provision a network and so on. 
+
+There is a central global public registry where all the different modules for different providers are stored and can be accessed by going to https://registry.terraform.io.
