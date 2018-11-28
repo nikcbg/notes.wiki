@@ -48,3 +48,20 @@ The presenter also mentions about terraform modules which are terraform configur
 For example Microsoft can have a module on how to manage virtual network in Azure or Google can have a module on how to provision a network and so on. 
 
 There is a central global public registry where all the different modules for different providers are stored and can be accessed by going to https://registry.terraform.io.
+
+-------------------------------------------------------------------------------------------------------
+
+### Introduction to Terraform 
+
+The speaker talks about Terraform tool which is used for infrastructure provisioning and management. In simple language this means that terraform manages the resources of our infrastructure by creating, updating and destroying them based on the configuration we define. 
+
+Terraform has open source and enterprise versions. It also supports the different service models such as: 
+ - IaaS  - infrastructure as a service 
+ - Paas- platform as a service
+ - SaaS – software as a service 
+
+Terraform allows individuals as well as teams to track their contribution to the configuration file and control who can change and access what resources. 
+
+The advantages of terraform over its competitors are that it uses uses simple and declarative programming language which is easy to use and understand. It also provides the terraform operator with a plan what will be done before it actually executes that plan so the operator can double check if those are the desired changes and make sure they are correct. 
+
+-------------------------------------------------------------------------------------------------------------
