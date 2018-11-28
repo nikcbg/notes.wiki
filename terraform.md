@@ -65,3 +65,25 @@ Terraform allows individuals as well as teams to track their contribution to the
 The advantages of terraform over its competitors are that it uses uses simple and declarative programming language which is easy to use and understand. It also provides the terraform operator with a plan what will be done before it actually executes that plan so the operator can double check if those are the desired changes and make sure they are correct. 
 
 -------------------------------------------------------------------------------------------------------------
+
+### Evolution of Infrastructure
+
+The speaker gives brief explanation about IT infrastructure and its evolution to modern days. The chronology of was explained as follow:
+ - at the beginning everything was done manually
+ - then some basic automation was introduced
+ - then virtualization was implemented where you can run multiple computers on the same hardware, then it came the data center/s 
+ - this days we have cloud computing
+
+As this evolution happens and we gain more capabilities with cloud computing we are facing more challenges like complexity, migration, security and so on. Terraform is trying to solve all those complex problems by taking infrastructure as a code approach and make it easier to manage IT infrastructure and make it more productive. 
+
+--------------------------------------------------------------------------------------------------------
+### what you'll build
+
+The video is about terraform core concepts and configuration file. It shows actual example on how to run terraform commands and what is their purpose. 
+
+The speaker creates ‘go’ web application in AWS with terraform. After the application is created, terraform shows the public IP address and public DNS. You can simply copy and paste the IP address in a browser and the running ‘go’ web application.  
+
+The example just show how easy and quickly is to create infrastructure with terraform. 
+
+-------------------------------------------------------------------------------------------------------------
+
