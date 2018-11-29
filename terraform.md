@@ -86,13 +86,13 @@ The speaker creates `go` web application in AWS with terraform. After the applic
 The example just show how easy and quickly is to create infrastructure with terraform. 
 
 -------------------------------------------------------------------------------------------------------------
-### Basic configuration
+### Terraform Basic configuration
 
 The speaker talks about how to create a basic Terraform configuration file, apply the configuration of the file so you can create infrastructure and then change the configuration file and apply it again to update or change the infrastructure. 
 
 Terraform is a toll that needs be installed on a local computer that is used by the operator and all command executions with Terraform happen in terminal via command line interface (CLI).
 
-The speaker shows an example with Terraform configuration file that creates an AWS instances and describes the properties of the configuration file. `Terraform` configuration file uses `.tf` extension and the file that is discussed by the speaker is named `main.tf`. 
+The speaker shows an example with Terraform configuration file that creates an AWS instances and describes the properties of the configuration file. Terraform configuration file uses `.tf` extension and the file that is discussed by the speaker is named `main.tf`. 
 
 The ‘main.tf’ file used as an example has the following syntax:
 ```
@@ -125,3 +125,10 @@ With Terraform we can create additional instances, change existing instances or 
 Unfortunately Terraform does not support rollback to previous version/s of our configuration file so we need to use version control system to rollback to the previous version of our configuration file and run `terraform apply` to build the infrastructure from that previous configuration file. 
 
 ----------------------------------------------------------------------------------------------------------
+### Terraform Outputs
+
+The speaker discusses Terraform outputs which are performed with `terraform output` command that displays the value of output variable from the Terraform configuration file. 
+
+Terraform outputs can be multiple values like IP addresses, usernames, access keys, etc. for example or specific value like public DNS for example. The specific value/s that are/is displayed needs to be specified in Terraform configuration file. 
+
+Let say if you declare only one output variable in Terraform configuration file and later we want to add more output variable/s we need to execute `terraform refresh` command to update the configuration file with the new output variable/s. 
