@@ -86,4 +86,40 @@ The speaker creates ‘go’ web application in AWS with terraform. After the ap
 The example just show how easy and quickly is to create infrastructure with terraform. 
 
 -------------------------------------------------------------------------------------------------------------
+### Basic configuration
 
+The speaker talks about how to create a basic Terraform configuration file, apply the configuration of the file so you can create infrastructure and then change the configuration file and apply it again to update or change the infrastructure. 
+
+Terraform is a toll that needs be installed on a local computer that is used by the operator and all command executions with Terraform happen in terminal via command line interface (CLI).
+
+The speaker shows an example with Terraform configuration file that creates an AWS instances and describes the properties of the configuration file. Terraform configuration file uses .tf extension and the file that is discussed by the speaker is named ‘main.tf’. 
+
+The ‘main.tf’ file used as an example has the following syntax:
+```
+provider “AWS” {
+	access_key = “AWS_access_key_here”
+	secret_key = “AWS_secret_key_here”
+	egion = “us-east-1”
+}
+resource “aws_instance” “web” {
+	ami = “ami-numbers_and_letters_here”
+	instance_type = “t2.micro”
+
+	subnet_id = “subnet_here”
+	vpc_security_group_ids = [sg-a1b2c3]
+
+tags {
+	“Identity” = “...”
+	}
+}
+```
+We can see Terraform common commands by typing ‘terraform help’ which shows a list of Terraform commands and explanation what the command does. Terraform uses 3 main commands:
+- terraform init – initialize Terraform working directory.
+- terraform plan – generate and show an execution plan.
+- terraform apply – creates new or changes existing infrastructure.
+
+There is another command useful command ‘terraform show’ that displays what’s been created and instance properties in read friendly format.
+
+With Terraform we can create additional instances, change existing instances or remove instances in an existing Terraform infrastructure. 
+
+Unfortunately Terraform does not support rollback to previous version/s of our configuration file so we need to use version control system to rollback to the previous version of our configuration file and run ‘terraform apply’ to build the infrastructure from that previous configuration file. 
