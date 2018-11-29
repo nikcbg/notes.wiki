@@ -86,7 +86,7 @@ The speaker creates `go` web application in AWS with terraform. After the applic
 The example just show how easy and quickly is to create infrastructure with terraform. 
 
 -------------------------------------------------------------------------------------------------------------
-### Terraform Basic configuration
+### Terraform basic configuration
 
 The speaker talks about how to create a basic Terraform configuration file, apply the configuration of the file so you can create infrastructure and then change the configuration file and apply it again to update or change the infrastructure. 
 
@@ -125,10 +125,24 @@ With Terraform we can create additional instances, change existing instances or 
 Unfortunately Terraform does not support rollback to previous version/s of our configuration file so we need to use version control system to rollback to the previous version of our configuration file and run `terraform apply` to build the infrastructure from that previous configuration file. 
 
 ----------------------------------------------------------------------------------------------------------
-### Terraform Outputs
+### Terraform outputs
 
 The speaker discusses Terraform outputs which are performed with `terraform output` command that displays the value of output variable from the Terraform configuration file. 
 
 Terraform outputs can be multiple values like IP addresses, usernames, access keys, etc. for example or specific value like public DNS for example. The specific value/s that are/is displayed needs to be specified in Terraform configuration file. 
 
 Let say if you declare only one output variable in Terraform configuration file and later we want to add more output variable/s we need to execute `terraform refresh` command to update the configuration file with the new output variable/s. 
+
+------------------------------------------------------------------------------------------------------------
+
+### Terraform REPL
+
+The video is about Terraform Read Evaluate Print Loop (REPL) and Terraform build in auto-formatting feature. 
+
+Terraform REPL is a console for experimenting and testing Terraform commands. We can use `terraform console` to enable the console and start experimenting with Terraform commands. For example we can query an AWS public IP address of an instance by executing `terraform console aws_instance.web.public_ip` command.
+
+Terraform auto-formatting tool allows for automatic alignment and error reporting of Terraform configuration file and it can be performed by executing `terraform fmt` command.
+
+------------------------------------------------------------------------------------------------------
+
+### Terraform variables
