@@ -16,16 +16,16 @@ The presenter mentions that Terraform uses 3 main commands to set workflow for c
 
 The three commands are:
 
-- terraform refresh – is used for gathering information on how the real infrastructure looks like and gets up to date view of the infrastructure.
-- terraform plan – is used for creating a plan what needs to be done. It checks what's running on the real infrastructure vs what we want to be running.
-- terraform apply – is used to execute the planned changes to the real infrastructure so it can reach the state we want it to reach. 
+- `terraform refresh` – is used for gathering information on how the real infrastructure looks like and gets up to date view of the infrastructure.
+- `terraform plan` – is used for creating a plan what needs to be done. It checks what's running on the real infrastructure vs what we want to be running.
+- `terraform apply` – is used to execute the planned changes to the real infrastructure so it can reach the state we want it to reach. 
 
 All these commands can be used from day 1 when we initially create our infrastructure.
 If we need to add additional elements and resources to our infrastructure after day 1 we can simple define those additional elements in our configuration file and execute those 3 commands again. 
 This way terraform will only create the additional elements and it will skip the existing ones. 
 
 If we no longer need our infrastructure or we are at the end of a life cycle we can simply execute:
-- terraform destroy – which is used to destroy the extincting terraform manged infrastructure. 
+- `terraform destroy` – which is used to destroy the extincting terraform manged infrastructure. 
 
 The speaker also mentions about terraform architecture which has has two major components. 
 
