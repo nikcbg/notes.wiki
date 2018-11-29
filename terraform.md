@@ -113,7 +113,10 @@ tags {
 	}
 }
 ```
-We can see Terraform common commands by typing `terraform help` which shows a list of Terraform commands and explanation what the command does. Terraform uses 3 main commands:
+We can see Terraform common commands by typing:
+- `terraform help` which shows a list of Terraform commands and explanation what the command does. 
+
+Terraform uses 3 main commands:
 - `terraform init` – initialize Terraform working directory.
 - `terraform plan` – generate and show an execution plan.
 - `terraform apply` – creates new or changes existing infrastructure.
