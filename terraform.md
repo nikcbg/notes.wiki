@@ -90,7 +90,7 @@ The example just show how easy and quickly is to create infrastructure with terr
 
 The speaker talks about how to create a basic Terraform configuration file, apply the configuration of the file so you can create infrastructure and then change the configuration file and apply it again to update or change the infrastructure. 
 
-Terraform is a toll that needs be installed on a local computer that is used by the operator and all command executions with Terraform happen in terminal via command line interface (CLI).
+Terraform is a toll that needs to be installed on a local computer that is used by the operator and all command executions with Terraform happen in terminal via command line interface (CLI).
 
 The speaker shows an example with Terraform configuration file that creates an AWS instances and describes the properties of the configuration file. Terraform configuration file uses `.tf` extension and the file that is discussed by the speaker is named `main.tf`. 
 
@@ -118,7 +118,8 @@ We can see Terraform common commands by typing `terraform help` which shows a li
 - `terraform plan` – generate and show an execution plan.
 - `terraform apply` – creates new or changes existing infrastructure.
 
-There is another command useful command `terraform show` that displays what’s been created and instance properties in read friendly format.
+There is another useful command:
+- `terraform show` - that displays what’s been created and instance properties in read friendly format.
 
 With Terraform we can create additional instances, change existing instances or remove instances in an existing Terraform infrastructure. 
 
@@ -127,11 +128,13 @@ Unfortunately Terraform does not support rollback to previous version/s of our c
 ----------------------------------------------------------------------------------------------------------
 ### Terraform outputs
 
-The speaker discusses Terraform outputs which are performed with `terraform output` command that displays the value of output variable from the Terraform configuration file. 
+The speaker discusses Terraform outputs which are performed with:
+- `terraform output` command that displays the value of output variable from the Terraform configuration file. 
 
 Terraform outputs can be multiple values like IP addresses, usernames, access keys, etc. for example or specific value like public DNS for example. The specific value/s that are/is displayed needs to be specified in Terraform configuration file. 
 
-Let say if you declare only one output variable in Terraform configuration file and later we want to add more output variable/s we need to execute `terraform refresh` command to update the configuration file with the new output variable/s. 
+Let say if you declare only one output variable in Terraform configuration file and later we want to add more output variable/s we need to execute:
+- `terraform refresh` command to update the configuration file with the new output variable/s. 
 
 ------------------------------------------------------------------------------------------------------------
 
@@ -139,9 +142,14 @@ Let say if you declare only one output variable in Terraform configuration file 
 
 The video is about Terraform Read Evaluate Print Loop (REPL) and Terraform build in auto-formatting feature. 
 
-Terraform REPL is a console for experimenting and testing Terraform commands. We can use `terraform console` to enable the console and start experimenting with Terraform commands. For example we can query an AWS public IP address of an instance by executing `terraform console aws_instance.web.public_ip` command.
+Terraform REPL is a console for experimenting and testing Terraform commands. We can use:
+- `terraform console` to enable the console and start experimenting with Terraform commands. 
 
-Terraform auto-formatting tool allows for automatic alignment and error reporting of Terraform configuration file and it can be performed by executing `terraform fmt` command.
+For example we can query an AWS public IP address of an instance by executing:
+- `terraform console aws_instance.web.public_ip` command.
+
+Terraform auto-formatting tool allows for automatic alignment and error reporting of Terraform configuration file and it can be performed by executing:
+- `terraform fmt` command.
 
 ------------------------------------------------------------------------------------------------------
 
