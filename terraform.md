@@ -157,3 +157,10 @@ Terraform auto-formatting tool allows for automatic alignment and error reportin
 ------------------------------------------------------------------------------------------------------
 
 ### Terraform variables
+
+The video is about how to store sensitive information in variables, change existing configuration file to use variables and how to populate variables to Terraform configuration file.
+
+Variables have to be defined before we can use them. Variables can have default values, it can be stored in a variables file or it can be entered via CLI. Some of the variable types are string, list and map, if no value is assigned to variable it is assumed as string.
+
+Variables with sensitive information must never be entered in Terraform configuration file. If you we are using GitHub version control system we can install `git secret` plugin and every time we commit code we will be warned if there is code that looks like AWS secret.  
+
