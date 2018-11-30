@@ -164,3 +164,19 @@ Variables have to be defined before we can use them. Variables can have default 
 
 Variables with sensitive information must never be entered in Terraform configuration file. If you we are using GitHub version control system we can install `git secret` plugin and every time we commit code we will be warned if there is code that looks like AWS secret.  
 
+----------------------------------------------------------------------------------------------------------------
+
+### Configuration Format
+
+The video is about Terraform file configuration format. Terraform configuration file can be single file or multiple files that Terraform can combine into one configuration file. Terraform supports files that end with `.tf` and `.tf.json`, any files with different extension are not supported.
+
+It is a good practice to have multiple Terraform configuration files with less code than having one large file with a lot of code which is hard to read and understand. 
+
+Terraform configuration is written in HashiCorp Configuration Language (HCL) which is designed to be human friendly and machine readable. Terraform can also execute `.josn` format files but it is recommended to use HCL.
+
+Terraform has a list of words that are reserved for special use, some of them are:
+`provider`   `variable`	   `resource`    `output`   `module`     `data`    `terraform`    `locals`
+
+Terraform can create instances in multiple cloud providers at the same time using single configuration file or multiple configuration files. 
+
+------------------------------------------------------------------------------
