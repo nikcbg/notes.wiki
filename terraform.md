@@ -181,6 +181,7 @@ Terraform has a list of words that are reserved for special use, some of them ar
 Terraform can create instances in multiple cloud providers at the same time using single configuration file or multiple configuration files. 
 
 ------------------------------------------------------------------------------
+### Terraform modules
 
 The video is about Terraform modules, it discusses examples how to create a module, understand modules and how to store them. Modules are Terraform configuration packages that are organized in groups and they can be very beneficial for breaking down complex code and team projects.
 
