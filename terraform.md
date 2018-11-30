@@ -105,7 +105,7 @@ resource “aws_instance” “web” {
 	ami = “ami-numbers_and_letters_here”
 	instance_type = “t2.micro”
 
-	subnet_id = “subnet_here”
+	subnet_id = “subnet_id_here”
 	vpc_security_group_ids = [sg-a1b2c3]
 
 tags {
