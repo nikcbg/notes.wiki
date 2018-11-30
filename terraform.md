@@ -175,6 +175,7 @@ It is a good practice to have multiple Terraform configuration files with less c
 Terraform configuration is written in HashiCorp Configuration Language (HCL) which is designed to be human friendly and machine readable. Terraform can also execute `.josn` format files but it is recommended to use HCL.
 
 Terraform has a list of words that are reserved for special use, some of them are:
+
 `provider`   `variable`	   `resource`    `output`   `module`     `data`    `terraform`    `locals`
 
 Terraform can create instances in multiple cloud providers at the same time using single configuration file or multiple configuration files. 
