@@ -181,3 +181,23 @@ Terraform has a list of words that are reserved for special use, some of them ar
 Terraform can create instances in multiple cloud providers at the same time using single configuration file or multiple configuration files. 
 
 ------------------------------------------------------------------------------
+
+The video is about Terraform modules, it discusses examples how to create a module, understand modules and how to store them. Modules are Terraform configuration packages that are organized in groups and they can be very beneficial for breaking down complex code and team projects.
+
+Modules are very useful because we can used them multiple times, save time and every time we use a module we can  modify some of the parameters and use it with the different parameters whitput re-writing the module again.
+
+When updating, adding or changing module we need to run the following command:
+- `terraform get` - to download and update module.
+- `terraform apply` - to apply the configurations from the downloaded/updated module.
+
+In Terraform module the key word `source` is required because it tells Terraform from where to get the code for the module. Terraform supports different sources where we can get modules from such as:
+- local path
+- Terraform Registry 
+- GitHub
+- S3 buckets
+- ..etc.
+
+Terraform configuration file is a module itself and it is also called `root module`. This module is a working directory for `terraform apply` command. 
+
+--------------------------------------------------------------------------------------------------------------
+
