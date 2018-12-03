@@ -229,3 +229,18 @@ Terraform provisioning best practices recommends to automate the creation of inf
 
 ----------------------------------------------------------------------------------------------------
 
+### Terraform providers 
+
+The speaker in the video talks about Terraform useful providers. With Terraform any infrastructure type (physical machine, VM, switches, containers, etc.) can be represented as a resource. 
+
+This is a table with different Terraform types and providers:
+
+Provider type | Providers example 
+-----------------|---------------------------
+Major Cloud | AliCloud, AWS, Azure, Google Cloud, etc. 
+Infrastructure Software | Chef, Consul, Docker, Kubernetes, etc. 
+Network | CloudFlare, DNS, Palo Alto Networks, etc.
+VCP | GitHub, Bitbucker, GitLab, etc.
+Monitor & System Management | Datadog, Icinga2, Circonus, etc.
+Database | InfluxDB, MySQL, PostgreSQL, etc.
+Miscellaneous |  ACME, Archive, Cobbler, etc
