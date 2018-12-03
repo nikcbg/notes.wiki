@@ -1,5 +1,15 @@
 # terraform
 
+- Terraform can describe complex sets of infrastructure that exists locally or remotely. It is focused on building and changing that infrastructure over time. 
+- With Terraform you tell it the desired state, Terraform code is imperative not declarative.
+- Terraform by default creates all servers and infrastructure in parallel at the same time.
+- In Terraform project file you can define resources, which resources have properties 
+
+### Terraform file structure:
+
+  - In Terraform project you have resources (bananas), that name doesn't go to provider (AWS, Azure, etc) it is for our explanation and it stays local to terraform.
+  - Next you have providers (AWS - EC2, Azure)
+  - Then you have properties name of VM machines in AWS for example, transfers over to the providers (AWS, Azure), not local to Terraform.
 --------------------------------------------------------------------------------------------------------------
 
 ### What is Terraform?
