@@ -39,21 +39,21 @@ If we no longer need our infrastructure or we are at the end of a life cycle we 
 
 The speaker also mentions about terraform architecture which has has two major components. 
 
-One is terraform configuration file that takes the configurations provided by the user and the real state of the infrastructure and it decides what needs to be changed, update, destroyed, etc. 
+One is Terraform configuration file that takes the configurations provided by the user and the real state of the infrastructure and it decides what needs to be changed, update, destroyed, etc. 
 
-The second component is the providers part where terraform decides how to talk to the different cloud providers  (AWS, Azure, Google Cloud, etc) and on premises solutions (VMware, openStack, etc). 
+The second component is the providers part where Terraform decides how to talk to the different cloud providers  (AWS, Azure, Google Cloud, etc) and on premises solutions (VMware, openStack, etc). 
 
 Terraform can be used by individual people as well as whole teams. 
 
-The presentere mentions how teams  can use terraform to manage their infrastructure and the different challenges that the members are facing. 
+The presenter mentions how teams  can use Terraform to manage their infrastructure and the different challenges that the members are facing. 
 
-Version control system is used to solve some of the team challenges by tracking the modifications of the terraform configuration file and making sure only one change at the time is made. 
+Version control system is used to solve some of the team challenges by tracking the modifications of the Terraform configuration file and making sure only one change at the time is made. 
 
 Another challenge is security where sensitive information like AWS access keys might be stored on every team member machine. 
 
 To solve this issue team member can use environmental variables which are encrypted in a central location with version and access control deciding who can access and modify those credentials. 
 
-The presenter also mentions about terraform modules which are terraform configuration packages for deploying different resources on different providers. 
+The presenter also mentions about Terraform modules which are Terraform configuration packages for deploying different resources on different providers. 
 
 For example Microsoft can have a module on how to manage virtual network in Azure or Google can have a module on how to provision a network and so on. 
 
@@ -63,7 +63,7 @@ There is a central global public registry where all the different modules for di
 
 ### Introduction to Terraform 
 
-The speaker talks about Terraform tool which is used for infrastructure provisioning and management. In simple language this means that terraform manages the resources of our infrastructure by creating, updating and destroying them based on the configuration we define. 
+The speaker talks about Terraform tool which is used for infrastructure provisioning and management. In simple language this means that Terraform manages the resources of our infrastructure by creating, updating and destroying them based on the configuration we define. 
 
 Terraform has open source and enterprise versions. It also supports the different service models such as: 
  - IaaS  - infrastructure as a service 
@@ -72,7 +72,7 @@ Terraform has open source and enterprise versions. It also supports the differen
 
 Terraform allows individuals as well as teams to track their contribution to the configuration file and control who can change and access what resources. 
 
-The advantages of terraform over its competitors are that it uses uses simple and declarative programming language which is easy to use and understand. It also provides the terraform operator with a plan what will be done before it actually executes that plan so the operator can double check if those are the desired changes and make sure they are correct. 
+The advantages of Terraform over its competitors are that it uses uses simple and declarative programming language which is easy to use and understand. It also provides the Terraform operator with a plan what will be done before it actually executes that plan so the operator can double check if those are the desired changes and make sure they are correct. 
 
 -------------------------------------------------------------------------------------------------------------
 
@@ -211,4 +211,21 @@ In Terraform module the key word `source` is required because it tells Terraform
 Terraform configuration file is a module itself and it is also called `root module`. This module is a working directory for `terraform apply` command. 
 
 --------------------------------------------------------------------------------------------------------------
+### Terraform provisioners
+
+The speaker in the video talks about Terraform provisioners which are used to copy or run files and scripts on remote or local servers. Scripts can be run while creating or deleting resource. 
+
+Provisioners are defined within resources and if the resource is not local we need to specify the connection settings how to communicate with the resource. We can also have multiple provisioners within a resource and they are executed in the order they are defined. 
+
+Terraform uses multiple provisioners such as:
+- chef – installs, configures and runs Chef client on remote resources.
+- connection – access remote resources with SSH or WinRM
+- file – used to copy directories and files from the machine executing Terraform to the newly created resources.
+- local-exec – invokes process on the machine running Terraform not on the resource.
+- null-resource – configures provisioners that are not associated with existing resources.
+- remote-exec – invokes process on remote resource after it is created.
+
+Terraform provisioning best practices recommends to automate the creation of infrastructure with Terraform and build AMI with Packer for minimal configurations.
+
+----------------------------------------------------------------------------------------------------
 
