@@ -218,12 +218,12 @@ The speaker in the video talks about Terraform provisioners which are used to co
 Provisioners are defined within resources and if the resource is not local we need to specify the connection settings how to communicate with the resource. We can also have multiple provisioners within a resource and they are executed in the order they are defined. 
 
 Terraform uses multiple provisioners such as:
-- chef – installs, configures and runs Chef client on remote resources.
-- connection – access remote resources with SSH or WinRM
-- file – used to copy directories and files from the machine executing Terraform to the newly created resources.
-- local-exec – invokes process on the machine running Terraform not on the resource.
-- null-resource – configures provisioners that are not associated with existing resources.
-- remote-exec – invokes process on remote resource after it is created.
+- `chef` – installs, configures and runs Chef client on remote resources.
+- `connection` – access remote resources with SSH or WinRM
+- `file` – used to copy directories and files from the machine executing Terraform to the newly created resources.
+- `local-exec` – invokes process on the machine running Terraform not on the resource.
+- `null-resource` – configures provisioners that are not associated with existing resources.
+- `remote-exec` – invokes process on remote resource after it is created.
 
 Terraform provisioning best practices recommends to automate the creation of infrastructure with Terraform and build AMI with Packer for minimal configurations.
 
