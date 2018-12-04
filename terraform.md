@@ -252,9 +252,25 @@ The video is about theory behind Terraform, generating a graph of a infrastructu
 
 Terraform creates infrastructure and updates existing infrastructure in codified way. Terraform code is written in human readable configuration (HCL) and fully supports JSON format as well.
 
-HCL is easier to read and operators can have better understanding of their configuration code. Terraform configuration format is also supports version control software such as: GitHub, Bitbucket  and GitLab. 
+HCL is simpler to read and operators can have better understanding of their configuration code. Terraform configuration format also supports version control software such as: GitHub, Bitbucket and GitLab. 
 
-Whit Terraform we can use the command `terraform graph` to generate human readable graph which is internal representation of all resources and dependencies. With this command we can also draw circles to have better representation of our graph.
+With Terraform we can use the command `terraform graph` to generate human readable graph which is internal representation of all resources and dependencies. With this command we can also draw circles to have better representation of our graph.
 
 -----------------------------------------------------------------------------------------------------------
+### Meta-parameters
 
+The speaker in the talks about meta parameters, how to manage metadata and how to create multiple instances with `count` command. 
+
+Meta-parameters are used to control the value of resources in Terraform configuration file. For example if we want to create many identical AWS instances, the AWS instances are the resource and the number of instances is meta-parameters. 
+
+Here is a list with some of the meta-parameters arguments used in Terraform:
+
+
+Meta-parameter argument | Explanation 
+------------------------|---------------------------
+`count` | controls the number of identical resources to be created.
+`depends_on` | allows for declaration of explicit dependencies.
+`provider` | name of specific provider to use for the resource.
+`lifecycle` | configures the lifecycle of a resource (advanced option)
+
+---------------------------------------------------------------------------------------
