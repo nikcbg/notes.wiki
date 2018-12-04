@@ -274,7 +274,7 @@ Meta-parameter argument | Explanation
 `lifecycle` | configures the lifecycle of a resource (advanced option)
 
 ---------------------------------------------------------------------------------------
-###Terraform state
+### Terraform state
  
 The speaker in the video talks about state, how it is managed and where it can be stored. 
 
