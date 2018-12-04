@@ -109,7 +109,7 @@ The ‘main.tf’ file used as an example has the following syntax:
 provider “AWS” {
 	access_key = “AWS_access_key_here”
 	secret_key = “AWS_secret_key_here”
-	egion = “us-east-1”
+	region = “us-east-1”
 }
 resource “aws_instance” “web” {
 	ami = “ami-numbers_and_letters_here”
@@ -235,7 +235,7 @@ The speaker in the video talks about Terraform useful providers. With Terraform 
 
 This is a table with different Terraform types and providers:
 
-Provider type | Providers example 
+Provider type | Provider example 
 -----------------|---------------------------
 Major Cloud | AliCloud, AWS, Azure, Google Cloud, etc. 
 Infrastructure Software | Chef, Consul, Docker, Kubernetes, etc. 
@@ -244,3 +244,5 @@ VCP | GitHub, Bitbucker, GitLab, etc.
 Monitor & System Management | Datadog, Icinga2, Circonus, etc.
 Database | InfluxDB, MySQL, PostgreSQL, etc.
 Miscellaneous |  ACME, Archive, Cobbler, etc
+
+-----------------------------------------------------------------------------------------------------
