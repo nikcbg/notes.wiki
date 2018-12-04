@@ -246,3 +246,15 @@ Database | InfluxDB, MySQL, PostgreSQL, etc.
 Miscellaneous |  ACME, Archive, Cobbler, etc
 
 -----------------------------------------------------------------------------------------------------
+### Terraform theory
+
+The video is about theory behind Terraform, generating a graph of a infrastructure with Terraform and infrastructure as code. 
+
+Terraform creates infrastructure and updates existing infrastructure in codified way. Terraform code is written in human readable configuration (HCL) and fully supports JSON format as well.
+
+HCL is easier to read and operators can have better understanding of their configuration code. Terraform configuration format is also supports version control software such as: GitHub, Bitbucket  and GitLab. 
+
+Whit Terraform we can use the command `terraform graph` to generate human readable graph which is internal representation of all resources and dependencies. With this command we can also draw circles to have better representation of our graph.
+
+-----------------------------------------------------------------------------------------------------------
+
