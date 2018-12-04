@@ -274,3 +274,16 @@ Meta-parameter argument | Explanation
 `lifecycle` | configures the lifecycle of a resource (advanced option)
 
 ---------------------------------------------------------------------------------------
+###Terraform state
+ 
+The speaker in the video talks about state, how it is managed and where it can be stored. 
+
+Terraform stores the state of the infrastructure that is managing and its configuration. Terraform uses this state to create plans and make changes to the managed infrastructure. 
+
+The state by default is stored in local file named `terraform.tfstate` in JSON format. It can also be stored remotely in a shared location like TF enterprise, S3, Azure Storage, etc for team collaboration.
+
+The speaker also mentios that we can import and manage existing infrastructure in Terraform. 
+
+State locking is another thing discussed in the video which allows the state to be locked to prevent modifications of the state. Only certain backends support locking such as TF enterprise, S3, GCS and Azure Storage.
+
+State contains sensitive data such as passwords, private keys or IDs. Some resources in state support encryption but not all of them. When state is stored locally it is stored in plain text JSON files. We should always be mindful when storing sensitive data and the risks involved in with such data. 
