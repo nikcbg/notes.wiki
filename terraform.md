@@ -282,8 +282,27 @@ Terraform stores the state of the infrastructure that is managing and its config
 
 The state by default is stored in local file named `terraform.tfstate` in JSON format. It can also be stored remotely in a shared location like TF enterprise, S3, Azure Storage, etc for team collaboration.
 
-The speaker also mentios that we can import and manage existing infrastructure in Terraform. 
+The speaker also mentions that we can import and manage existing infrastructure in Terraform. 
 
 State locking is another thing discussed in the video which allows the state to be locked to prevent modifications of the state. Only certain backends support locking such as TF enterprise, S3, GCS and Azure Storage.
 
 State contains sensitive data such as passwords, private keys or IDs. Some resources in state support encryption but not all of them. When state is stored locally it is stored in plain text JSON files. We should always be mindful when storing sensitive data and the risks involved in with such data. 
+
+-----------------------------------------------------------------------------------------------------------
+
+### Terraform destroy
+
+The speaker in the video talks about `terraform destroy` command which is used to destroy infrastructure that was created with Terraform. The command does not destroy or modifies infrastructure that was not created by Terraform.
+
+If we are destroying infrastructure through Terraform Enterprise, we need to login to the web interface and click on `Queue destroy plan` button under the settings which will destroy the infrastructure previously created. 
+
+--------------------------------------------------------------------------------------------------------
+### tf_cli_args - read
+
+The article is about `TF_CLI_ARGS` and `TF_CLI_ARGS_name` environment variable arguments. 
+
+`TF_CLI_ARGS` value specify additional arguments to the command line which allows for easier automation in command line environment and management of Terraform.
+
+`TF_CLI_ARGS_name` is used specify a named command which is typed in front of the argument, this way it will only affect the command we typed in front. 
+
+The above arguments are placed directly after sub-commands and before flags which allows for flags to have priority over environment variables. 
