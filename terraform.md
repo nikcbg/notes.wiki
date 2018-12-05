@@ -306,3 +306,28 @@ The article is about `TF_CLI_ARGS` and `TF_CLI_ARGS_name` environment variable a
 `TF_CLI_ARGS_name` is used specify a named command which is typed in front of the argument, this way it will only affect the command we typed in front. 
 
 The above arguments are placed directly after sub-commands and before flags which allows for flags to have priority over environment variables. 
+
+-----------------------------------------------------------------------------------------------------------------
+### katacoda/terraform
+
+The katacoda/terraform task is an exercise on how to deploy docker `nginx` container using Terraform by following the instructions provided on katacode. Katacode is a web based online coding platform where you can practice with different tools to learn.
+
+Some of the tools available on katacode are:
+
+- Terraform
+- Nomad
+- Consul
+- Docker
+- Kubernetes
+- etc.
+
+The first step is to define the provider, resource type and name. Next you execute `terraform plan` command to create the execution plan. Then you execute `terraform apply` command to apply the execution plan and create the desired resources. 
+
+You can run `docker ps` to see the newly created box or `terraform show` to see details about the box and the current state of the infrastructure.
+
+The last thing that the exercise teaches us is how to update the infrastructure we just created. We can modify the configuration file to create two `docker` boxes with different names.
+
+Then we execute `terrafom plan` to see the actions that will be taken to apply the chages and then execute `terraform apply` to apply the changes we want.
+
+-----------------------------------------------------------------------------------------------------------
+
