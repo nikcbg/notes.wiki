@@ -331,3 +331,17 @@ Then we execute `terrafom plan` to see the actions that will be taken to apply t
 
 -----------------------------------------------------------------------------------------------------------
 
+Introduction to using HashiCorp Terraform with Azure is a short tutorial video on how to use Terraform to create infrastructure as a code in Microsoft Azure. 
+
+The speaker shows an example with code that creates resources in Azure. It discusses how you configure provider, resource group and virtual network within resource group. 
+
+It also mentions about Azure provider winch is a method to authenticate between Terraform and Azure. 
+
+The next things shown in teh video are some of the top level commands in Terraform such as:
+
+- `terraform init` – initialize Terraform working directory.
+- `terraform plan` – generate and show an execution plan.
+- `terraform apply` – creates new or changes existing infrastructure.
+- `terraform destroy` - used to destroy infrastructure that was previously created with Terraform.
+
+The last thing that is discussed is how to download and install Terraform for the different OS and also Terraform is already installed in Azure cloud shell which is very convenient. 
