@@ -379,4 +379,20 @@ Then the presenter shows Terraform that is using Ubuntu VM that was build with P
 The last thing they talk about is Azure Scaling which is used to automatically scale resources. For example you can add new node to a cluster if all CPUs are running over 75% or remove a node from the cluster if all CPSs are below 25%.
 
 --------------------------------------------------------------------------------------------------------------
+### terraform adoption stages
 
+The video is about the different stages of Terraform adaption. The speaker discusses how to use Terraform for individual user, team, group of teams and organization.
+
+With individual user the worflow is writing Terraform configuration file, then run `terraform plan` command to see the resources that will be build or changed and then run `terraform apply` to apply the desired changes. 
+
+With team the workflow is a little bit different than individual user. The difference is that the team has multiple contributors writing the Terraform configuration file and the team uses version control system (GitHub, Bitbucker, etc) before applying the changes to production.
+
+With group of teams the things become more complicated and need to be decomposed into smaller parts. Those smaller parts in Terraform are called Workspaces. Example for infrastructure workspaces would be networking team, security team, application team, etc. 
+
+With organizations the level of deploying infrastructure with Terraform faces different issues so Terraform introduces Terraform Enterprise (TFE). TFE is designed to make it easier for teams to work together and manage Terraform changes. 
+
+The speaker also talks about Terraform registry and Sentinel Policy. Terraform registry is a repository of modules that are ready to use. for example database, VMs, loadbalncer, etc. 
+
+Sentinel policy is policy as code that manages and automates policy. Some of the of the benefits are testing, automation, version control, etc. 
+
+---------------------------------------------------------------------------------------------------------
