@@ -330,6 +330,7 @@ The last thing that the exercise teaches us is how to update the infrastructure 
 Then we execute `terrafom plan` to see the actions that will be taken to apply the chages and then execute `terraform apply` to apply the changes we want.
 
 -----------------------------------------------------------------------------------------------------------
+### Introduction to using HashiCorp Terraform with Azure
 
 Introduction to using HashiCorp Terraform with Azure is a short tutorial video on how to use Terraform to create infrastructure as a code in Microsoft Azure. 
 
@@ -345,3 +346,34 @@ The next things shown in teh video are some of the top level commands in Terrafo
 - `terraform destroy` - used to destroy infrastructure that was previously created with Terraform.
 
 The last thing that is discussed is how to download and install Terraform for the different OS and also Terraform is already installed in Azure cloud shell which is very convenient. 
+
+---------------------------------------------------------------------------------------------------------------
+
+### HashiCorp Terraform AzureRM provider and modules for Azure
+
+HashiCorp Terraform AzureRM Provider and Modules for Azure is a short tutorial video about Terraform Provider and Modules.
+
+The presenters talk about Terraform AzureRM Provider and Modules for Azure. 
+
+Azure provider is used for interaction with resources provided by Azure Resource Manager (AzureRM)
+
+Azure Modules are collection of resources to build for example web server, database, loadbalancer, etc. 
+
+They also show an example with code that is using a Terraform module from Terraform registry that creates a demo network, VM with `nginx` and loadbalancer. 
+
+-----------------------------------------------------------------------------------------------------------
+### Deploying scalable Java apps to Azure using HashiCorp Terraform and Packer
+
+Deploying Scalable Java Apps to Azure Using HashiCorp Packer and Terraform is a tutorial video about deploying Java application to Azure using Packer and Terraform.
+
+The presenter is using Spring boot initializer which are set of application frameworks to access Azure services.
+
+Terraform is used to build the backend database where they create a mySQL server, database inside the MySQL server and resource group that holds the MySQL server. 
+
+Then they connect MySQL database with the Java application by entering the URL in the properties of the application file so it can find the database. 
+
+Next the presenter is using Packer to build the Ubuntu VM where Java gets installed and make it run when the VM starts up.
+
+Then the presenter shows Terraform that is using Ubuntu VM that was build with Packer to create resources in Azure.
+
+The last thing they talk about is Azure Scaling which is used to automatically scale resources. For example you can add new node to a cluster if all CPUs are running over 75% or remove a node from the cluster if all CPSs are below 25%.
