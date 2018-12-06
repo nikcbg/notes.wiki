@@ -368,7 +368,7 @@ Deploying Scalable Java Apps to Azure Using HashiCorp Packer and Terraform is a 
 
 The presenter is using Spring boot initializer which are set of application frameworks to access Azure services.
 
-Terraform is used to build the backend database where they create a mySQL server, database inside the MySQL server and resource group that holds the MySQL server. 
+Terraform is used to build the backend database where they create a MySQL server, database inside the MySQL server and resource group that holds the MySQL server. 
 
 Then they connect MySQL database with the Java application by entering the URL in the properties of the application file so it can find the database. 
 
@@ -377,3 +377,6 @@ Next the presenter is using Packer to build the Ubuntu VM where Java gets instal
 Then the presenter shows Terraform that is using Ubuntu VM that was build with Packer to create resources in Azure.
 
 The last thing they talk about is Azure Scaling which is used to automatically scale resources. For example you can add new node to a cluster if all CPUs are running over 75% or remove a node from the cluster if all CPSs are below 25%.
+
+--------------------------------------------------------------------------------------------------------------
+
