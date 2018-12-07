@@ -434,7 +434,7 @@ File name                            | File description
 ------------------------------------ | --------------------------------------------------------------
 `main.tf` | template with code for `terraform` tool to test `null_resource` provider and `count` parameter.
 
-### How to use this repository. 
+### How to use this project.
 - Install `terraform` by following this [instructions](https://www.terraform.io/intro/getting-started/install.html).
 - Clone the repository to your local computer: `git clone git@github.com:nikcbg/terraform_count_null_provider.git`.
 - Go to the cloned repo on your computer: `cd terraform_count_null_provider`.
