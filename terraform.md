@@ -550,5 +550,5 @@ Command execution                    | Command outcome
 `terraform plan` | to create execution plan for changes to be applied. 
 `terraform apply` | to apply the desired changes. 
 
-I test with 2 variables here, input variable and declared variable which basically do the same thing and serve the same purpose. The only difference is that with input variable you need to type parameters when execute `terraform apply`. 
+### I test with 2 variables here, input variable and declared variable which basically do the same thing and serve the same purpose. The only difference is that with input variable you need to type parameters when execute `terraform apply`. 
 ---------------------------------------------------------------------------------------------------
