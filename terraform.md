@@ -383,7 +383,7 @@ The last thing they talk about is Azure Scaling which is used to automatically s
 
 The video is about the different stages of Terraform adaption. The speaker discusses how to use Terraform for individual user, team, group of teams and organization.
 
-With individual user the worflow is writing Terraform configuration file, then run `terraform plan` command to see the resources that will be build or changed and then run `terraform apply` to apply the desired changes. 
+With individual user the workflow is writing Terraform configuration file, then run `terraform plan` command to see the resources that will be build or changed and then run `terraform apply` to apply the desired changes. 
 
 With team the workflow is a little bit different than individual user. The difference is that the team has multiple contributors writing the Terraform configuration file and the team uses version control system (GitHub, Bitbucker, etc) before applying the changes to production.
 
@@ -397,7 +397,7 @@ Sentinel policy is policy as code that manages and automates policy. Some of the
 
 ---------------------------------------------------------------------------------------------------------
 
-# terraform_null_provider
+# terraform_null_provider project
 
 ### Purpose of the project
 - The repository is to test `null_resource` provider with Terraform.
@@ -423,7 +423,7 @@ Command execution                    | Command outcome
 
 ---------------------------------------------------------------------------------------------------------------
 
-# terraform_count_null_provider
+# terraform_count_null_provider project
 
 ### Purpose of the project
 - The repository is to create resources with `null_resource` provider and use `count` parameter with Terraform.
@@ -449,7 +449,7 @@ Command execution                    | Command outcome
 
 ---------------------------------------------------------------------------------------------------------------
 
-# terraform_randon
+# terraform_randon project
 
 ### Purpose of the project
 - The repository is to use `random` provider and test with `random_integer` resource.
@@ -473,7 +473,7 @@ Command execution                    | Command outcome
 `terraform apply` | to apply the desired changes. 
 
 -------------------------------------------------------------------------------------------------------------
-# terraform_randon_pet
+# terraform_randon_pet project
 
 ### Purpose of the project
 - The repository is to use `random` provider and test with `random_pet` resource.
@@ -501,7 +501,7 @@ The project creates random pet names for a machines (pc, servers, instances, etc
 
 -----------------------------------------------------------------------------------------------------------
 
-# terraform_output
+# terraform_output project
 
 ### Purpose of the project 
 - The repository is to use `output` and test with it.
@@ -527,7 +527,7 @@ Command execution                    | Command outcome
 
 ----------------------------------------------------------------------------------------------------------
 
-# terraform_variables
+# terraform_variables project
 
 ### Purpose of the project
 - The repository is to test variables with Terraform.
@@ -552,3 +552,31 @@ Command execution                    | Command outcome
 
 #### I test with 2 variables here, input variable and declared variable which basically do the same thing and serve the same purpose. The only difference is that with input variable you need to type parameters when execute `terraform apply`. 
 ---------------------------------------------------------------------------------------------------
+
+# terraform_module project
+
+### Purpose of the project
+- The repository uses code from [random_pet repository](https://github.com/nikcbg/terraform_random_pet) as a module source. 
+
+#### List of files in the project
+
+File name                            | File description 
+------------------------------------ | --------------------------------------------------------------
+`main.tf` | template with code for `terraform` tool to use module. 
+
+### How to use this repository. 
+- Install `terraform` by following this [instructions](https://www.terraform.io/intro/getting-started/install.html).
+- Clone the repository to your local computer: `git clone git@github.com:nikcbg/terraform_module.git`.
+- Go to the cloned repo on your computer: `cd terraform_module`.
+
+### Commands needed to build and apply execution plan for the repository. 
+
+Command execution                    | Command outcome
+------------------------------------ | --------------------------------------------------------------
+`terraform init` | to initialize the working directory 
+`terraform plan` | to create execution plan for changes to be applied. 
+`terraform apply` | to apply the desired changes. 
+
+### Note: 
+- If you have `output` variable after your module the `value` parameter should be in the following format: 
+  - `"${module.<name of module variable>.<name of the output source variable that we are using in the module>}"` 
