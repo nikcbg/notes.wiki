@@ -604,7 +604,7 @@ File name                            | File description
 - Install `terraform` by following this [instructions](https://www.terraform.io/intro/getting-started/install.html).
 - Clone the repository to your local computer: `git clone git@github.com:nikcbg/terraform_EC2_kitchen`.
 - Go to the cloned repo on your computer: `cd terraform_EC2_kitchen`.
-- Follow this [instructions](https://newcontext-oss.github.io/kitchen-terraform/tutorials/amazon_provider_ec2.html) to set up Terraform and `kitchen` configurations and do the following changes:
+- Follow this [instructions](https://newcontext-oss.github.io/kitchen-terraform/tutorials/amazon_provider_ec2.html) to set up Terraform and `kitchen` configurations and do the following changes on `.kitchen.yml` file:
   - under `verifier`  replace `groups` parameter with `systems` 
   - under new `systems` parameter replace `controls: - operating_system` with `backend: local`
   - `groups` parameter was used in previous version of Terraform syntax.
