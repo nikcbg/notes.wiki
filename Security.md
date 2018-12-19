@@ -1,15 +1,48 @@
 # In an event of a breach
 
 ## Revoke all AWS credentials from AWS console
+ - Sign in to the AWS Management Console.
+ - Click on Services tab on top left part of the page, search for IAM services and then open it.
+ - Click on Rotate your access keys and then click on Manage User Access Keys button.
+ - Click on Security credentials tab.
+ - Choose Delete next to the access key that you you want to delete.
+ 
 ## Revoke all SSH keys in GitHub
-## Delete compromised repositories from GitHub
-## Revoke all GitHub tokens
-## Reinstall your laptop 
+ - Sign in to your GitHub account.
+ - In the upper right corner of your account page, click your profile photo, then click Settings.
+ - In the user settings sidebar, click SSH and GPG keys.
+ - Under SSH keys choose Delete next to the access key that you you want to delete.
 
+## Delete compromised repositories from GitHub
+ - On GitHub, navigate to the main page of the repository.
+ - Under your repository name, click  Settings.
+ - Under Danger Zone, click Delete this repository.
+ - To verify that you're deleting the correct repository, type the name of the repository you want to delete.
+ - Click I understand the consequences, delete this repository.
+
+## Revoke all GitHub tokens
+ - In the top right corner of GitHub, click your profile photo, then click Your profile.
+ - In the left sidebar, click Developer settings.
+ - Click on the organization listed under OAuth Apps.
+ - Then click on Revoke all user tokens button. 
+
+## Reinstall your laptop 
+ - For MAC use this [instructions](https://support.apple.com/en-us/HT204904) 
+ - For Ubuntu 18.04 use this [instructions](https://linuxhint.com/run-ubuntu-18-04-from-usb-stick/)
 
 # Git hooks
 
 ## Implement pre-commit hook 
-
+ - 
+ - 
+ - 
+ - 
+ -
 # Checking repositories 
+
 ## Implement trufflehog 
+ - 
+ - 
+ - 
+ - 
+ -
