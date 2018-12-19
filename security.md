@@ -34,7 +34,7 @@
 
 ## Implement pre-commit hook 
 
- # Check for AWS creds in git
+ ## Check for AWS credentials in git
 
  - Enable git templates:
    ```bash
