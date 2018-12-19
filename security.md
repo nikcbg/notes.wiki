@@ -33,11 +33,19 @@
 # Git hooks
 
 ## Implement pre-commit hook 
+
  # Check for AWS creds in git
+
  - Enable git templates:
- `git config --global init.templatedir '~/.git-templates'`
+   ```bash
+   git config --global init.templatedir '~/.git-templates'
+   ```
+
  - Create a directory to hold the global hooks:
- `mkdir -p ~/.git-templates/hooks`
+   ```bash
+   mkdir -p ~/.git-templates/hooks
+   ```
+
  - Create `pre-commit hook` in `~/.git-templates/hooks`
  `curl -L -o ~/.git-templates/hooks/pre-commit https://raw.githubusercontent.com/kikitux/safe-git/master/pre-commit`
 # Checking repositories 
