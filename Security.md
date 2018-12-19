@@ -33,13 +33,23 @@
 # Git hooks
 
 ## Implement pre-commit hook 
- - 
- - 
- - 
- - 
- -
+ # Check for AWS creds in git
+ - Enable git templates:
+ `git config --global init.templatedir '~/.git-templates'`
+ - Create a directory to hold the global hooks:
+ `mkdir -p ~/.git-templates/hooks`
+ - Create `pre-commit hook` in `~/.git-templates/hooks`
+ `curl -L -o ~/.git-templates/hooks/pre-commit https://raw.githubusercontent.com/kikitux/safe-git/master/pre-commit`
 # Checking repositories 
-
+ - Execute below commands 
+```
+mkdir catch-aws
+cd catch-aws
+git init
+echo 'AKIAAAAAAAAAAAAAAAAA' | tee bad.txt
+git add bad.txt
+git commit -m "test"
+```
 ## Implement trufflehog 
  - 
  - 
