@@ -24,6 +24,7 @@
 - go to GitHub web interface and merge the PR
 - `git pull origin master` - downloads committed changes on web (github) to the local git (pc)
 
+---------------------------------------------------------------------------------------------------------------
 ### The best GitHub workflow with organization 
 
 - create GitHub organization 
@@ -51,3 +52,17 @@
 
 - origin always points to user/repo - https://github.com/nikcbg/test.git
 - upstream points to org/repo -  https://github.com/nikorganization/test.git
+
+--------------------------------------------------------------------------------------------------------------
+### What is github raw.
+- `github raw` button is for showing the markdown syntax for styling text in GitHub.
+
+---------------------------------------------------------------------------------------------------------------
+### What is github blame.
+
+- `github blame` button is for viewing and tracking changes for a file or pull request.
+
+---------------------------------------------------------------------------------------------------------
+### What is github history. 
+
+- `github history` button is for showing details about commits in a branch. 
