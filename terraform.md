@@ -1,3 +1,29 @@
+### Terraform getting started 
+
+This is a getting started document for Terraform (TF) which consists of different sections that explain TF features, options and show some examples of TF configuration code. 
+
+The first section of the document is about installing and verifying TF. The installation package is available for Linux, MAC and Windows platforms with instructions on how to download it and set up the path for TF.
+
+Next section is about how to build infrastructure as code on AWS. TF can build infrastructure on many different providers in a single configuration file at the same time. TF configuration file must have ‘.tf’ extension. When executing ‘terraform apply’ command, TF starts creating the infrastructure on AWS according to the configuration code in the TF file.
+
+Next section talks about changing existing infrastructure with TF. TF can only modify infrastructure that was previously created with TF. When modifying infrastructure, TF destroys the part that needs to be modified and then creates a new one. 
+
+Next section explains how to destroy infrastructure with TF. Again infrastructure can only be destroyed if it was created with TF. The command ‘terraform destroy’ will destroys the entire infrastructure previously created with TF. 
+
+Next section talks about resource dependencies. TF configuration can have multiple resources of different types and at the same time have multiple providers. There is also explanation of implicit and explicit dependencies. Implicit dependency is where one resource depends on another resource. Explicit dependency is dependency that are between resources and are not available to TF.
+
+Next section is about provisioners which are used for instance configurations like uploading files, running scripts or software installation. Provisioners are executed only when a resource is created .
+
+Input variables is the next section of the document which talks about defining, assigning and using variables in TF configuration file. TF variables can be defined in ‘variables.tf’ file that is accessed by TF. Variables can be assigned from a file, command line flag, UI input or environment variables. TF uses maps to assign AMIs which are specific to a region in AWS.
+
+Output variables are used to display information to the TF user. The information that is displayed is predefined in ‘output.tf’ file. We can define only few values to be displayed or a list of values to be displayed after executing ‘terraform apply’ command. 
+
+The next section is about TF modules which are packages of TF configurations and are managed as a group. Source attribute isi the only required argument within a module and it tells TF from where to retrieve the module. Modules can be accessed from TF registry, Git, HTTP or local file. Modules can also display output values when definite. 
+
+The last section talks about TF remote which allows for shared access to the state file, this is very useful when working in teams. The teams can benefit from remote backend feature which allows for shared storage of the state file so members of the team can use TF to manage the infrastructure. 
+
+---------------------------------------------------------------------------------------------------------------
+
 # terraform
 
 - Terraform can describe complex sets of infrastructure that exists locally or remotely. It is focused on building and changing that infrastructure over time. 
