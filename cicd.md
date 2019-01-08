@@ -53,6 +53,7 @@ One of the biggest benefits of CI is reducing the errors and the risk of softwar
 CI doesn’t eliminate the errors of software development project but allows developers to find them and resolve them faster and easier. This allows for faster deployment and customers get new features more rapidly. This way the collaboration between developers and customers is more successful and efficient. 
 
 To be able to implement CI we need to consider the nature of our environment and the needs of the development team. All of the code needs to be in source control system so it is easier track the changes committed to the mainline. Then we need to introduce automated testing and find the areas where things break and fix those areas. It is also good idea to get someone who is familiar with CI if we do not have much of experience with CI.
+
 ---------------------------------------------------------------------------------------------------------------
 ### Travis - continuous integration (CI)
 
