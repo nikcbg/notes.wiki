@@ -754,7 +754,7 @@ Command execution |	Command outcome
 # terraform_github_provider
 
 ### Purpose of the project
-- The repository creates repository in GitHub oraganization for teams with approriate credentials. 
+- The repository creates repository in GitHub organization.
 
 #### List of files in the project
 
@@ -793,7 +793,7 @@ Command execution                    | Command outcome
 # terraform_github_provider_kitchen
 
 ### Purpose of the project
-- The repository creates repository in GitHub oraganization for teams and test that it with `kitchen` framework.
+- The repository creates repository in GitHub organization and test it with `kitchen` framework.
 
 #### List of files in the project
 
