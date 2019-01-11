@@ -1,5 +1,26 @@
 # best practices
 
+### Ask What, Why, and How to gain Purpose and Perspective
+
+The article is about a strategy for understanding purpose, perspective and impact. The author gives an example with software development where individuals or teams should ask three main questions before they start working on a project: 
+what - description of the work to be done
+why - purpose behind the work
+how - how the work will have an impact
+
+When knowing the answer to those questions teams and individuals have better understanding of a task, know the purpose of a task, know what the impact of the task will be and avoid doing unnecessary work.
+
+The author also discusses when these three questions are asked at a higher level where we have a team, company and customer. Answering those question at that level will benefit all stakeholders by gathering valuable information about a project.
+
+When these questions are asked at individual level, the person should understand what needs to be done, should have clear understanding how to do it and the purpose of doing it. If the person does not know the answer to those questions the he/she should not start working on the.
+
+The above statement should also apply to teams. The whole team should work to achieve a common task and each member of the team should know what to work on.
+
+When these question are applied from customer point of view, it will give teams or individuals better understanding what the customer wants and needs. 
+
+The purpose of these questions is to guide us to understand and look the things from different point of view and help us develop the right mindset for approaching a problem or task. 
+
+------------------------------------------------------------------------------------------------------------
+
 ### Simple made easy video discussion notes
 
 - Simplicity - meaning of simple is un-untangled, not twisted together with something else, something near, reliable, easy to use, easy to understand  
