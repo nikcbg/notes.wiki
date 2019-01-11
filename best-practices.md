@@ -3,9 +3,9 @@
 ### Ask What, Why, and How to gain Purpose and Perspective
 
 The article is about a strategy for understanding purpose, perspective and impact. The author gives an example with software development where individuals or teams should ask three main questions before they start working on a project: 
-what - description of the work to be done
-why - purpose behind the work
-how - how the work will have an impact
+- wha: description of the work to be done
+- why: purpose behind the work
+- how: how the work will have an impact
 
 When knowing the answer to those questions teams and individuals have better understanding of a task, know the purpose of a task, know what the impact of the task will be and avoid doing unnecessary work.
 
