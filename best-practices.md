@@ -11,7 +11,7 @@ When knowing the answer to those questions teams and individuals have better und
 
 The author also discusses when these three questions are asked at a higher level where we have a team, company and customer. Answering those question at that level will benefit all stakeholders by gathering valuable information about a project.
 
-When these questions are asked at individual level, the person should understand what needs to be done, should have clear understanding how to do it and the purpose of doing it. If the person does not know the answer to those questions the he/she should not start working on the.
+When these questions are asked at individual level, the person should understand what needs to be done, should have clear understanding how to do it and the purpose of doing it. If the person does not know the answer to those questions then he/she should not start working on the task or project.
 
 The above statement should also apply to teams. The whole team should work to achieve a common task and each member of the team should know what to work on.
 
