@@ -94,34 +94,35 @@ vagrantfile
 
 ----------------------------------------------------------------------------------------------------
 
-# packer_nginx64 Project
+# kitchen_packer_nginx64
 
 ### Purpose of the project
-- The project should have the minimal code for creating Ubuntu xenial64 box with `Packer` and should also install `nginx` web server.
+- The repository should have the minimal code for creating Ubuntu xenial64 box with `packer` and should also install `nginx`.
 
-#### List of files in the project.
+#### List of files in the project
 
-- `http/preseed.cfg` - script that installs Ubuntu.
-- `scripts/provision.sh` - script that installs `nginx` web server.
-- `template.json` - template with code for `packer` to create the image we want.
-- `test/integration/default/check_pkg.rb` - script needed by `kitchen` to check if `nginx` is installed. 
-- `test/integration/default/gen.sh` - script needed by `kitchen` to check if `nginx` is installed. 
-- `.gitignore` - which files and directories to ignore.
-- `.kitchen.yml` - testing framework used by `ruby`.
-- `Gemfile` - used for `ruby` dependencies.
+File name | File description
+----------|--------------------------------------------------
+`http/preseed.cfg` | script that installs Ubuntu.
+`scripts/provision.sh` | script that installs `nginx`.
+`template.json` | template with code for `packer` to create the image we want.
+`test/integration/default/check_pkg.rb` | script needed by `kitchen` to check if `nginx` is installed. 
+`.gitignore` | which files and directories to ignore.
+`.kitchen.yml` | configuration file for kitchen test framework.
+`Gemfile` | used for `ruby` dependencies.
 
-### How to use this project.
+### How to use this repository.
 - Install `virtualbox` by following this [instructions](https://www.virtualbox.org/wiki/Downloads).
 - Install `vagrant` by following this [instructions](https://www.vagrantup.com/docs/installation/).
 - Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html).
-- Clone the repository to your local computer: `git clone git@github.com:nikcbg/packer_nginx64.git`.
-- Go to the cloned repo on your computer: `cd packer_nginx64`.
+- Clone the repository to your local computer: `git clone git@github.com:nikcbg/kitchen_packer_nginx64.git`.
+- Go to the cloned repo on your computer: `cd kitchen_packer_nginx64`.
 - Execute `packer validate template.json` to validates `template.json` file, after executing the command it should return `Template validated successfully` message. 
 - Execute `packer build template.json`  to start building the virtual machine you need to run your tests on. 
-- After that you should see this message `nginx64-vbox: 'virtualbox' provider box: nginx64-vbox.box` which means that the VM box was created successfully.
+- After that you should see this message `nginx64_2-vbox: 'virtualbox' provider box: nginx64_2-vbox.box` which means that the VM box was created successfully.
 - Execute `vagrant box list` to see the list of `vagrant` boxes.
-- Execute `vagrant box add --name nginx64 nginx64-vbox.box`  to add the newly created `packer` box. 
-- Execute `vagrant init nginx64` to create Vagrantfile if one doesn't already exist.  
+- Execute `vagrant box add --name nginx64_2 nginx64_2-vbox.box`  to add the newly created `packer` box. 
+- Execute `vagrant init nginx64_2` to create Vagrantfile if one doesn't already exist.  
 - Execute `vagrant up` command to power up the VM.
 - Execute `vagrant ssh` to log in to the VM.
 - Execute `service nginx status` to see if `nginx` web server is installed and runing. 
@@ -160,17 +161,18 @@ rbenv ()
 - Execute `rbenv local 2.5.3` to set the default version of `ruby` to your local directory.
 - Execute `rbenv -v` to make sure `ruby` is installed and you have the correct version.
 - Execute `gem install bundler` to install `gem`whuch is package manager for `ruby`, the output will display the following:
-```
-Successfully installed bundler-1.17.1
-1 gem installed
-```
 
-### Commands needed to test with `kitchen`.
-- Execute `bundle exec kitchen list` to list `kitchen` instances.
-- Execute `bundle exec kitchen converge` to create `kitchen` environment.
-- Execute `bundle exec kitchen verify` command to execute `kitchen` test.
-- Execute `bundle exec kitchen destroy` to destroy `kitchen` environment.
-- Execute `bundle exec kitchen test` to automatically build, test and destroy `kitchen` environment.
+
+### Commands needed to test with `kitchen`
+
+Command execution | Command description
+------------------|---------------------------------------------
+`bundle exec kitchen list` | to list `kitchen` instances.
+`bundle exec kitchen converge` | to create `kitchen` environment.
+`bundle exec kitchen verify` | command to execute `kitchen` test.
+`bundle exec kitchen destroy` | to destroy `kitchen` environment.
+`bundle exec kitchen test` | to automatically build, test and destroy `kitchen` environment.
+
 
 --------------------------------------------------------------------------------------------------------
 
