@@ -178,58 +178,36 @@ Command execution | Command description
 
 --------------------------------------------------------------------------------------------------------
 
-# packer_redis64 Project
+# kitchen_packer_redis64
 
-### Purpose of the project
-- The project should have the minimal code for creating `redis server` box with `Packer`.
+### Purpose of the repository 
+- The repository creates `vagrant` virtualbox box with `redis64` on it and test it with `kitchen` framework. 
 
 #### List of files in the repository
 
-- `http/preseed.cfg` - script that installs Ubuntu.
-- `scripts/provision.sh` - script that installs `redis-server`.
-- `template.json` - template with code for `packer` to create the image we want.
-- `test/integration/default/check_pkg.rb` - script need by `kitchen` to check if `redis-server` is installed. 
-- `test/integration/default/gen.sh` - script need by `kitchen` to check if `redis-server` is installed. 
-- `.gitignore` - which files and directories to ignore.
-- `.kitchen.yml` - testing framework used by `ruby`.
-- `Gemfile` - used for `ruby` dependencies.
+File name | File description
+----------|----------------------------------
+`http/preseed.cfg` | script that installs Ubuntu.
+`scripts/provision.sh` | script that installs `redis-server`.
+`template.json` | template with code for `packer` toll to create `vagrant` virtualbox box. 
+`test/integration/default/check_pkg.rb` | script needed by `kitchen` to check if `redis-server` is installed. 
+`.gitignore` | which files and directories to ignore.
+`.kitchen.yml` | configuration file for `kitchen` test framework.
+`Gemfile` | used for `ruby` dependencies.
 
-### How to use this project.
+### How to use this repository.
 - Install `virtualbox` by following this [instructions](https://www.virtualbox.org/wiki/Downloads).
 - Install `vagrant` by following this [instructions](https://www.vagrantup.com/docs/installation/).
 - Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html).
-- Clone the repository to your local computer: `git clone git@github.com:nikcbg/packer_redis64.git`.
-- Go to the cloned repo on your computer: `cd packer_redis64`.
+- Clone the repository to your local computer: `git clone git@github.com:nikcbg/kitchen_packer_redis64.git`.
+- Go to the cloned repo on your computer: `cd kitchen_packer_redis64`.
 - Execute `packer validate template.json` to validates `template.json` file, after executing the command it should return `Template validated successfully` message. 
 - Execute `packer build template.json`  to start building the virtual machine you need to run your tests on. 
-- After that you should see this message `redis64-vbox: 'virtualbox' provider box: redis64-vbox.box` which means that the VM box was created successfully.
+- After that you should see this message `redis64_2-vbox: 'virtualbox' provider box: redis64_2-vbox.box` which means that the VM box was created successfully.
 - Execute `vagrant box list` to see the list of `vagrant` boxes.
 - Execute `vagrant box add --name redis64 redis64-vbox.box` to add the newly created `packer` box. 
 - Execute `vagrant init redis64` to create Vagrantfile if one doesn't already exist.  
-- Execute `vagrant up` command to power up the VM.
-- Execute `vagrant ssh` to log in to the VM.
-- Execute `redis-cli info server` to see if `redis` server is installed and runing, the output will display the following:
-```
-# Server
-redis_version:3.0.6
-redis_git_sha1:00000000
-redis_git_dirty:0
-redis_build_id:687a2a319020fa42
-redis_mode:standalone
-os:Linux 4.4.0-62-generic x86_64
-arch_bits:64
-multiplexing_api:epoll
-gcc_version:5.3.1
-process_id:776
-run_id:413251117d490b0e65c1eea6df7d0b4624c71c2e
-tcp_port:6379
-uptime_in_seconds:1502
-uptime_in_days:0
-hz:10
-lru_clock:15975610
-config_file:/etc/redis/redis.conf
-```
-- Execute `exit` to exit the VM and start testing with `kitchen`.
+
 
 ### Setting up `ruby` environment on Ubuntu 18.04 instructions:
 - Before testing with `kitchen` you need to install and prepare `ruby` environment.
@@ -270,11 +248,17 @@ Successfully installed bundler-1.17.1
 ```
 
 ### Commands needed to test with `kitchen`.
-- Execute `bundle exec kitchen list` to list `kitchen` instances.
-- Execute `bundle exec kitchen converge` to create `kitchen` environment.
-- Execute `bundle exec kitchen verify` command to execute `kitchen` test.
-- Execute `bundle exec kitchen destroy` to destroy `kitchen` environment.
-- Execute `bundle exec kitchen test` to automatically build, test and destroy `kitchen` environment.
+
+Command execution | Command outcome
+------------------|-------------------------------
+`bundle exec kitchen list` | to list `kitchen` instances.
+`bundle exec kitchen converge` | to create `kitchen` environment.
+`bundle exec kitchen verify` | command to execute `kitchen` test.
+`bundle exec kitchen destroy` | to destroy `kitchen` environment.
+`bundle exec kitchen test` | to automatically build, test and destroy `kitchen` environment.
+
+### TO DO:
+- Check if `redis server` is installed and running. 
 
 -------------------------------------------------------------------------------------------------------------
 
