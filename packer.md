@@ -13,7 +13,42 @@ var henry = {
 };
 ```
 
-In the example above there is an object with a variable called “jason” and the variable values enclosed in curly braces. The property of the variable is in the format "name" : "value", for example "age" : "24" and each property is separated by comma. # packer_AWS
+In the example above there is an object with a variable called “jason” and the variable values enclosed in curly braces. The property of the variable is in the format "name" : "value", for example "age" : "24" and each property is separated by comma. To access the data in the variable “jason” we can call the name of the property we want by using the example below:
+
+```
+document.write(‘Henry is ‘ henry.age); // Output: Henry is 24
+document.write(‘Hinsttalledenry is ‘ henry.gender); //Output: Henry is male
+```
+
+You can also store JSON data in arrays by enclosing multiple objects in square brackets. To nest data in JSON you can nest the objects and you can store as much data as you want. 
+JSON is important because it allows for fast and asynchronous processing of data. For example in websites JSON is useful because it does not delay page rending (when displaying page images and text) and there is no need for page to refresh. 
+
+Also JSON has an advantage when you want to load RSS feed to a website and if the request comes from a different domain, JSON uses method called JSONP that uses callback function that sends data to the domain that is different form ours.
+
+JSON can be loaded into a web application for example by using `$.ajax()` method in jQuery library. For example you can load photos from Flickr using jQuery by creating AJAX (set of web development technologies) request, then processing JSON data and at the end we create function that  pulls photos form Fliclr stream without page refresh.
+
+JSON is mainly used to transmit data between server and web application, it is portable and can be integrated with other languages different than JavaScript. JSON is alternative to XML data format and it is preferred because  of its lightweight and portability. 
+-----------------------------------------------------------------------------------------------------
+
+### packer repo structure 
+
+```
+readme 
+license 
+ops/
+test/
+.travis.yml
+[packer]
+[test-packer]
+vagrantfile
+```
+- `packer` tool builds VM machines, containers, images, instances.
+- `kitchen` tool framework to write test.
+- `inspect` tool framework for inspect tests.
+- you should be in `packer` folder/directory to be able to execute `packer` commands.
+
+----------------------------------------------------------------------------------------------------------
+# packer_AWS
 
 ### Purpose of the repository 
 - The repository creates Ubuntu box in AWS with `nginx` installed.
@@ -58,39 +93,6 @@ us-east-2: ami-0a0b0c0d0e0f0 (note this ami is made up for security purposes, yo
 - Check if `nginx` server is installed and running. 
 
 
-To access the data in the variable “jason” we can call the name of the property we want by using the example below:
-
-```
-document.write(‘Henry is ‘ henry.age); // Output: Henry is 24
-document.write(‘Hinsttalledenry is ‘ henry.gender); //Output: Henry is male
-```
-
-You can also store JSON data in arrays by enclosing multiple objects in square brackets. To nest data in JSON you can nest the objects and you can store as much data as you want. 
-JSON is important because it allows for fast and asynchronous processing of data. For example in websites JSON is useful because it does not delay page rending (when displaying page images and text) and there is no need for page to refresh. 
-
-Also JSON has an advantage when you want to load RSS feed to a website and if the request comes from a different domain, JSON uses method called JSONP that uses callback function that sends data to the domain that is different form ours.
-
-JSON can be loaded into a web application for example by using `$.ajax()` method in jQuery library. For example you can load photos from Flickr using jQuery by creating AJAX (set of web development technologies) request, then processing JSON data and at the end we create function that  pulls photos form Fliclr stream without page refresh.
-
-JSON is mainly used to transmit data between server and web application, it is portable and can be integrated with other languages different than JavaScript. JSON is alternative to XML data format and it is preferred because  of its lightweight and portability. 
-
-
-### packer repo structure 
-
-```
-readme 
-license 
-ops/
-test/
-.travis.yml
-[packer]
-[test-packer]
-vagrantfile
-```
-- `packer` tool builds VM machines, containers, images, instances.
-- `kitchen` tool framework to write test.
-- `inspect` tool framework for inspect tests.
-- you should be in `packer` folder/directory to be able to execute `packer` commands.
 
 ----------------------------------------------------------------------------------------------------
 
