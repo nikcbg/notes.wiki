@@ -68,6 +68,7 @@ If for example you have the green environment live, you can use the blue environ
 A big advantage of this approach is that you have two easily switchable environments and you test your disaster recovery every time you do a new release.
 
 The blue-green approach is been known for long time but it is not used very often.
+
 -----------------------------------------------------------------------------------------------------------
 ### Continuous Delivery vs Continuous Deployment
 
