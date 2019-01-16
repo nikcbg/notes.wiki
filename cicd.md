@@ -55,6 +55,21 @@ CI doesn’t eliminate the errors of software development project but allows dev
 To be able to implement CI we need to consider the nature of our environment and the needs of the development team. All of the code needs to be in source control system so it is easier track the changes committed to the mainline. Then we need to introduce automated testing and find the areas where things break and fix those areas. It is also good idea to get someone who is familiar with CI if we do not have much of experience with CI.
 
 ---------------------------------------------------------------------------------------------------------------
+### Blue-Green Deployment
+
+The article is about blue-green automated deployment process and all the benefits and drawbacks of it. The blue-green deployment approach allows for having two production environments that are as identical as possible. 
+
+For example if one of the environments lets called it blue is live and we need to do new release of a software we do it on the second environment lets call it green. If everything works as expected on the green environment then we make it live and make the blue environment idle.
+
+The blue-green deployment method is also very fast way to rollback to the blue environment if anything goes wrong with the green one. 
+
+If for example you have the green environment live, you can use the blue environment for staging and testing for next deployment. Once you are ready for your next deployment you switch from green to blue. This way both environments are cycling between previous version, live and next version. 
+
+A big advantage of this approach is that you have two easily switchable environments and you test your disaster recovery every time you do a new release.
+
+The blue-green approach is been known for long time but it is not used very often.
+
+--------------------------------------------------------------------------------------------------------------
 ### Travis - continuous integration (CI)
 
 - travis-ci.org - continuous interrogation free tool, test code before it is pushed to production
