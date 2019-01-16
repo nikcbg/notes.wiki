@@ -1,5 +1,29 @@
 # best practices
 
+
+### Simple Made Easy
+
+The video is called Simple Made Easy and it is about advantages of simplicity and examples how that applies in software development. 
+
+The speaker in the video is trying to show/give the auditorium ideas and mindset on how to focus more on simplicity and not to mix simple with easy.
+
+Most of the talk in the video is in the context of software development and how to apply simplicity in software development cycle which will lead to more reliable and better systems.
+
+Software developers should focus on the quality of the software, if the software is doing what it suppose to be doing and if the software requirements can change over time.
+
+All these things should be much more important than how the code looks like and what are the cultural indications.
+
+There are many benefits when simplicity is implemented in software development, such as: easy understanding of the code, it is easy to change the code, more flexibility and it is easy to debug.
+
+The speaker discusses how to build simpler systems by answering fundamental questions like what, who, when, where, why and how.
+
+First software developer/s need to ask what needs to be accomplished, divide what needs to be accomplished into small parts, name all those parts, make specifications of those small parts, do not implement anything ate this point and think about how to be done later on.
+
+Next developers needs to answer the who and how questions by deciding who gets to work on the software, how the implementation is done and who is involved in the implementation process.
+
+Finally the speaker mentions that simplicity is a choice and software developers have a culture of complexity. They should try not to use tools that have complex outputs and if they find/see complexity in software development they should try to avoid it. 
+
+--------------------------------------------------------------------------------------------------------------
 ### Ask What, Why, and How to gain Purpose and Perspective
 
 The article is about a strategy for understanding purpose, perspective and impact. The author gives an example with software development where individuals or teams should ask three main questions before they start working on a project: 
