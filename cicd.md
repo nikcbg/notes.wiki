@@ -68,6 +68,20 @@ If for example you have the green environment live, you can use the blue environ
 A big advantage of this approach is that you have two easily switchable environments and you test your disaster recovery every time you do a new release.
 
 The blue-green approach is been known for long time but it is not used very often.
+-----------------------------------------------------------------------------------------------------------
+### Continuous Delivery vs Continuous Deployment
+
+The article is about the difference between continuous delivery and continuous deployment. 
+
+According to the article continuous deployment is deploying every software change that passes automate tests. 
+
+Continuous delivery is the process in which the business organization has has a control over IT in the release schedule. Continuous delivery also make sure that the software can be released extremely fast at any given time through automated process.
+
+With continuous delivery approach developers are more engaged with the development cycle. They need to make sure that the code is working in production not only when it passes QA tests. 
+
+Before doing continues delivery developers need to make sure that all tests have passed and the release is delivering business value. 
+
+Developers can use the blue-green approach before releasing their software to the customer/s by testing the software in environment identical to production.
 
 --------------------------------------------------------------------------------------------------------------
 ### Travis - continuous integration (CI)
