@@ -28,6 +28,7 @@ Also JSON has an advantage when you want to load RSS feed to a website and if th
 JSON can be loaded into a web application for example by using `$.ajax()` method in jQuery library. For example you can load photos from Flickr using jQuery by creating AJAX (set of web development technologies) request, then processing JSON data and at the end we create function that  pulls photos form Fliclr stream without page refresh.
 
 JSON is mainly used to transmit data between server and web application, it is portable and can be integrated with other languages different than JavaScript. JSON is alternative to XML data format and it is preferred because  of its lightweight and portability. 
+
 -----------------------------------------------------------------------------------------------------
 
 ### packer repo structure 
