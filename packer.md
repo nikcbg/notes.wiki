@@ -49,49 +49,6 @@ vagrantfile
 - you should be in `packer` folder/directory to be able to execute `packer` commands.
 
 ----------------------------------------------------------------------------------------------------------
-# packer_AWS
-
-### Purpose of the repository 
-- The repository creates Ubuntu box in AWS with `nginx` installed.
-
-#### List of files in the repository
-
-File name                            | File description 
------------------------------------- | --------------------------------------------------------------
-`template.json` | template with code for `packer` tool to create AWS image and installs `nginx`.
-
-### How to use this repository. 
-- Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html).
-- Clone the repository to your local computer: `git clone git@github.com:nikcbg/packer_AWS.git`.
-- Go to the cloned repo on your computer: `cd packer_AWS`.
-
-### Creating and configuring the AWS box.
-### Note: NEVER make your AWS access keys public so you can prevent your account been compromised.
-- To be able to connect to your AWS account without compromising your credentials you need to use environment variables.
-- You need to get your secret access and access keys form your AWS account, you can follow this [instructions](https://docs.aws.amazon.com/general/latest/gr/managing-aws-access-keys.html)
-- Execute `export AWS_ACCESS_KEY_ID=your_access_key_here` 
-- Execute `export AWS_SECRET_ACCESS_KEY=your_secret_access_key_here` 
-- Execute `packer validate template.json` to validate the template.
-- Execute `packer build template.json` to start building the AWS image, successful build output will display the following:
-```
-==> amazon-ebs: Waiting for AMI to become ready...
-==> amazon-ebs: Terminating the source AWS instance...
-==> amazon-ebs: Cleaning up any extra volumes...
-==> amazon-ebs: No volumes to clean up, skipping
-==> amazon-ebs: Deleting temporary security group...
-==> amazon-ebs: Deleting temporary keypair...
-Build 'amazon-ebs' finished.
-
-==> Builds finished. The artifacts of successful builds are:
---> amazon-ebs: AMIs were created:
-us-east-2: ami-0a0b0c0d0e0f0 (note this ami is made up for security purposes, you shoudl see your real ami here)
-
-```
-- Once the box is ready you need to set up your testing environment.
-
-
-### TO DO:
-- Check if `nginx` server is installed and running. 
 
 
 
@@ -492,6 +449,48 @@ The push refers to a repository [docker.io/nikcbg/nginx64]
 
 -------------------------------------------------------------------------------------------------------------
 
+# packer_AWS
+
+### Purpose of the repository 
+- The repository creates Ubuntu box in AWS with `nginx` installed.
+
+#### List of files in the repository
+
+File name                            | File description 
+------------------------------------ | --------------------------------------------------------------
+`template.json` | template with code for `packer` tool to create AWS image and installs `nginx`.
+
+### How to use this repository. 
+- Install `packer` by following this [instructions](https://www.packer.io/intro/getting-started/install.html).
+- Clone the repository to your local computer: `git clone git@github.com:nikcbg/packer_AWS.git`.
+- Go to the cloned repo on your computer: `cd packer_AWS`.
+
+### Creating and configuring the AWS box.
+### Note: NEVER make your AWS access keys public so you can prevent your account been compromised.
+- To be able to connect to your AWS account without compromising your credentials you need to use environment variables.
+- You need to get your secret access and access keys form your AWS account, you can follow this [instructions](https://docs.aws.amazon.com/general/latest/gr/managing-aws-access-keys.html)
+- Execute `export AWS_ACCESS_KEY_ID=your_access_key_here` 
+- Execute `export AWS_SECRET_ACCESS_KEY=your_secret_access_key_here` 
+- Execute `packer validate template.json` to validate the template.
+- Execute `packer build template.json` to start building the AWS image, successful build output will display the following:
+```
+==> amazon-ebs: Waiting for AMI to become ready...
+==> amazon-ebs: Terminating the source AWS instance...
+==> amazon-ebs: Cleaning up any extra volumes...
+==> amazon-ebs: No volumes to clean up, skipping
+==> amazon-ebs: Deleting temporary security group...
+==> amazon-ebs: Deleting temporary keypair...
+Build 'amazon-ebs' finished.
+
+==> Builds finished. The artifacts of successful builds are:
+--> amazon-ebs: AMIs were created:
+us-east-2: ami-0a0b0c0d0e0f0 (note this ami is made up for security purposes, you shoudl see your real ami here)
+
+```
+- Once the box is ready you need to set up your testing environment.
+
+
+-----------------------------------------------------------------------------------------------------------
 # kitchen_packer_AWS
 
 ### Purpose of the project
