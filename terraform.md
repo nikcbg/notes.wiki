@@ -608,7 +608,7 @@ Command execution                    | Command outcome
   - `"${module.<name of module variable>.<name of the output source variable that we are using in the module>}"` 
 ----------------------------------------------------------------------------------------------------------------
 
-# terraform_EC2_kitchen
+# terraform_extensive_kitchen
 
 ### Purpose of the repository 
 - The repository creates EC2 Ubuntu and CentOS instances in AWS and test those instances with `kitchen` framework.
