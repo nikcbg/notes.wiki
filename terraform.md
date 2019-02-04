@@ -1261,3 +1261,34 @@ commands will detect it and remind you to do so if necessary.
 - Finaly you can check your copied state in TFE by goign to Workspaces -> your_workspace_name -> States.
 
 ---------------------------------------------------------------------------------------------------------------
+### The Core Terraform Workflow
+
+The document is about the core Terraform workflow which consist of three main steps:
+write - create/write the infrastructure as code
+plan - examine the changes before applying them 
+apply - provision the infrastructure with Terraform
+
+All the three steps are applied in three different cases such as: individual use, team use and use with Terraform Enterprise.
+
+When working with Terraform(TF) as an individual user you can write TF configuration code as you are writing any other code. You can use code editor you like or you are familiar with and you can store your code in version control system such as GitHub. 
+
+It is a good practice to execute `terraform plan` command to check for any errors and examine the desired changes you want to make. The command generates an execution plan and displays it for final review before proceeding with applying the desired changes.
+
+The next step after the final review is executing `terraform apply` command which creates real infrastructure and it displays how many resources have been added, changed or destroyed.
+
+When working as team, each member of the team writes TF configuration code and saves it in branches of the version control system to avoid code conflicts and incompatible changes. To avoid security issues TF teams adopt shared Continuous Integration solution so the members of the team do not have to deal with sensitive inputs on their local machines.
+
+For teams to be able to find mistakes and risks before any real changes are made they execute `terraform plan` command so they can check each others work. If any of the team members discovers any issues, they can stop  merging a pull request until they fix the issue.
+
+Before the apply command is executed team members can discuss the potential results when changes are applied, what could be fail or break if the changes are applied, what part of the systems should be monitored and who should be notified about the changes. 
+
+The last section of the article is about Terraform Enterprice(TFE) which is designed to enhance the core workflow for small teams to big organizations.
+
+Terraform Enterprice allows for centralized location to store variables and state file in secure manner. Team members can interact with TFE by setting up remote backend. Team members then are able to change and configure the latest version of the state file and remotely stored variables. 
+
+When it comes to pull request TFE makes it very easy for team members to review and approve them. Any planned changes such as add, change or destroy are displayed on pull request page. Team members can review a full plan details and see if the plan matches the desired changes.
+
+After the pull request is merged, the team can confirm and apply the changes and watch the progress in TFE web page. 
+
+Terraform is designed to work for individuals, teams and big organizations and can solve the unique problems of each group of users. 
+----------------------------------------------------------------------------------------------------------------
