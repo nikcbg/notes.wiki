@@ -1366,8 +1366,7 @@ main.tf	| Terraform configuration file.
 - Clone the repository to your local computer: `git clone git@github.com:nikcbg/tfe_null_remote_pet`.
 - Go to the cloned repo on your computer: `cd tfe_null_remote_pet`.
 - Next you need to authenticate to your TFE so you can use the remote state in TFE that was created previously in phase 1:
-
-  -go to TFE website and click on user settings in upper right corner.
+  - go to TFE website and click on user settings in upper right corner.
   - then click on tokens on the left pane.
   - next name your token and click generate token.
   - make sure you copy and download your token and save it in secure place for future use.
