@@ -8,3 +8,4 @@
 - We were not going to be able to move fast enough and remain competitive if we run our own infrastructure.
 - Building and managing applications that scale up and down automatically through code requires skills that cross the boundaries of software development, system administration, database administrations, network engineering and others.
 - DevOps practices is the best practices of software development (Dev) with productions operations (Ops). It is more of a culture rather than a specific group of people. 
+- 
