@@ -16,9 +16,20 @@
 - I am proud of the financial results but the thing that I am most proud of is the evolution and the change of our company culture. 
 - The software release process went from 8-10 releases a month to several hundred releases a month - all of which were fully automated and involved only the developer making the change.
 - We also faced many challenges and difficulties. All these changes were hard, I question our approach, I was thinking I would be fired and thinking to just give up. All in all, it was good learning experience for everyone in the organization. 
+- When companies are doing anything meaningful with the cloud, they are doing it because of financial, innovation or cultural reasons and very rarely for technology reasons. 
+
+#### Stages of Adoption
+- Stages of adoption represents the pattern that happens in large organization during the course of becoming cloud cloud company.
+
+##### Stage 1: Project (Chapter 2)
 - 
-
  
+##### Stage 2: Project (Chapter 3)
 
+
+##### Stage 3: Project (Chapters 4-9)
+
+
+##### Stage 4: Project (Chapters 10)
 
 
