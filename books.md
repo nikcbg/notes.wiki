@@ -19,17 +19,16 @@
 - When companies are doing anything meaningful with the cloud, they are doing it because of financial, innovation or cultural reasons and very rarely for technology reasons. 
 
 #### Stages of Adoption
-- Stages of adoption represents the pattern that happens in large organization during the course of becoming cloud cloud company.
+- Stages of adoption represents the pattern that happens in large organization during the course of becoming cloud company.
 
 ##### Stage 1: Project (Chapter 2)
-- 
+- Pick a project that will get you started in the cloud. Project that is important enough that people will care and also there is appetite for learning (don't pick project that will get you fired).  
  
-##### Stage 2: Project (Chapter 3)
+##### Stage 2: Foundation (Chapter 3)
+- In this stage you make some foundational investments to scale the new cloud capabilities throughout the organization. Create cross-functional team dedicated to the deployment of the cloud.
 
+##### Stage 3: Migration (Chapters 4-9)
+- At this stage organizations develop business case to quantify the benefits they can achieve by migrating their systems to the cloud.
 
-##### Stage 3: Project (Chapters 4-9)
-
-
-##### Stage 4: Project (Chapters 10)
-
-
+##### Stage 4: Reinvention (Chapters 10)
+- When organizations move from on-premises to the cloud, they are in better position to optimize their IT cost and business services. After they migrated to the cloud and the expertise they gained, organizations feel that they reinvented themselves and start applying their newfound capabilities to the entire business. 
