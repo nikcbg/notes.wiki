@@ -35,5 +35,6 @@
 
 ---------------------------------------------------------------------------------------------------------
 ### Chapter 2
-
+- The process of moving an organization to the cloud is more of a leadership and change management exercise than a technical exercise.
+- 
 
