@@ -32,3 +32,8 @@
 
 ##### Stage 4: Reinvention (Chapters 10)
 - When organizations move from on-premises to the cloud, they are in better position to optimize their IT cost and business services. After they migrated to the cloud and the expertise they gained, organizations feel that they reinvented themselves and start applying their newfound capabilities to the entire business. 
+
+---------------------------------------------------------------------------------------------------------
+### Chapter 2
+
+
