@@ -8,4 +8,17 @@
 - We were not going to be able to move fast enough and remain competitive if we run our own infrastructure.
 - Building and managing applications that scale up and down automatically through code requires skills that cross the boundaries of software development, system administration, database administrations, network engineering and others.
 - DevOps practices is the best practices of software development (Dev) with productions operations (Ops). It is more of a culture rather than a specific group of people. 
+- When people transitioned from traditional IT roles (system admins, network engineer, etc.) into DevOps, intentionally their old roles were not filled. This way DevOps capacity increased and traditional IT capacity decreased. 
+- Exploring lift-and-shift approach to migrate a single data center. Lift-and-shift is an approach for migrating apps to the cloud. It means moving an application and its associated data to a cloud platform without redesigning the app.
+- Using lift-and-shift approach to migrate the data center saved the company 30%.
+- After successfully migrating one data center to the cloud we decided to do mass migration - move all the data centers of Dow Jones company and the other 6 companies from News Corp family to the cloud, more than 50 data centers around the world.
+- After migrating little over 60% of the IT infrastructure to the cloud and after 2 years of the migration, more than $100 million were relocated toward revenue-generating activities. 
+- I am proud of the financial results but the thing that I am most proud of is the evolution and the change of our company culture. 
+- The software release process went from 8-10 releases a month to several hundred releases a month - all of which were fully automated and involved only the developer making the change.
+- We also faced many challenges and difficulties. All these changes were hard, I question our approach, I was thinking I would be fired and thinking to just give up. All in all, it was good learning experience for everyone in the organization. 
 - 
+
+ 
+
+
+
