@@ -36,5 +36,8 @@
 ---------------------------------------------------------------------------------------------------------
 ### Chapter 2
 - The process of moving an organization to the cloud is more of a leadership and change management exercise than a technical exercise.
+- Organizations should pick their first cloud projects that they can get results from in a few weeks. Also the project should deliver value to the business and it shouldn't be so important that there is not interest in it.
+- There is a rate at which organizations can handle change and that rate will be unique to every organization. 
+- "There is no glory being alone at the finish line."  
 - 
 
