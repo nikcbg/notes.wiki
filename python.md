@@ -1,7 +1,7 @@
 # python 3.6 
 
 Name | Description | Example/s
-----------------------------------
+------------------------------------------------------------------------------------------
 print | display results | print('hello') = hello
 abs | absolute value of a number | abs(-9), abs(3), abs(1.2)
 pow | X to the power of Y | pow(2, 3) = 2**3 = 8
