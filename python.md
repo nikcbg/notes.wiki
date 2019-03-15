@@ -7,3 +7,5 @@ abs | absolute value of a number | abs(-9), abs(3), abs(1.2)
 pow | X to the power of Y | pow(2, 3) = 2**3 = 8
 round | rounds number after decimal point| round(2.3) = 2
 id | returns ID of an object | 
+len | return the length of object | len('abc') = 3
+
