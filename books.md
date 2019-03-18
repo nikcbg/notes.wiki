@@ -39,5 +39,12 @@
 - Organizations should pick their first cloud projects that they can get results from in a few weeks. Also the project should deliver value to the business and it shouldn't be so important that there is not interest in it.
 - There is a rate at which organizations can handle change and that rate will be unique to every organization. 
 - "There is no glory being alone at the finish line."  
-- 
+- Attitude maters - support/promote people who are positive about change.
+- Cloud has become the new normal.
+------------------------------------------------------------------------------------------------
+### Chapter 3
+- Create cloud center of excellence team 
+- Create a culture of experimentation 
+- Evolve your operation model 
+- Educate your staff and give them chance to learn
 
