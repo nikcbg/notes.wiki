@@ -80,14 +80,14 @@ ssh username@ipadress - to access remote system over secure shell
 - 775 -> -rwx-rwx-rx
 - 750 -> -rwx-r-x
 
-umask - variable you set to override default permissions on files and directories 
+- umask - variable you set to override default permissions on files and directories 
 
-default for file - 666
-default for directory - 777
+- default for file - 666
+- default for directory - 777
 
-default umask permissions 
-file -> 666 - 026 = 640
-directories -> 777 - 027 = 750    
+- default umask permissions 
+- file -> 666 - 026 = 640
+- directories -> 777 - 027 = 750    
      
 ----------------------------------------------------------------------------------------------
 - .bash_history - hidden file with logs of commands previously entered
