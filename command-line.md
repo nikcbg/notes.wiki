@@ -87,7 +87,8 @@ default for directory - 777
 
 default umask permissions 
 file -> 666 - 026 = 640
-directories -> 777 - 027 = 750         
+directories -> 777 - 027 = 750    
+     
 ----------------------------------------------------------------------------------------------
 - .bash_history - hidden file with logs of commands previously entered
 - cat <file name> - prints content of a file on the screen 
