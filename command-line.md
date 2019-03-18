@@ -12,7 +12,10 @@ ssh username@ipadress - to access remote system over secure shell
 - ls <directory name> - view directory by specifying name
 - ls -R shows directory within directory 
 - ls -lt - sort by last time modified 
-
+- ls *.txt - lists all files with .txt extension 
+- ls test* - lists all files that have the name test in it 
+- ls -altrc - list files by time stamp and permissions 
+------------------------------------------------------------------------------
 - env - list all environment variables set for current shell environment
 - echo $PATH - displays content of PATH variable 
 - . - represents current directory 
@@ -34,9 +37,9 @@ ssh username@ipadress - to access remote system over secure shell
 - shutdown -h - halt system 
 - shutdown -r - reboot the system 
 - top - displays top running processes near real time 
-- top and then h key sorts running processes 
-q key exits from top command 
-
+- top and then h key sorts running processes, q key exits from top command  
+- rm -rf - removes file/folder with the files inside the folder
+-------------------------------------------------------------------------------------------------------------
 - uname - print name of kernel 
 - uname -s - print name of kernel
 - uname -r - release of kernel 
@@ -45,34 +48,65 @@ q key exits from top command
 - uname -p - shows processor information
 - uname -o - displays name of operating system
 - uname -a - displays all info that uname command can show 
-
+----------------------------------------------------------------------------------------------
 - pwd- print currently working directory
 - cd - change to home directory 
 - cd -  -returns to last directory 
 - cd ~  - goes to home directory of current logged in user
 - cd ..  - go up one directory 
+-------------------------------------------------------------------------------------------------
+- in file/s, x -> run full execute
+- in directories, x -> list content of directory 
 
+- 4r - read
+- 2w - write
+- 1x - excute 
 
+- rwx -> 426 = 7
+- rx -> 41 = 5
+- rw -> 42 = 6
+- r -> 4 = 4
+- w -> 2 = 2
+- x -> 1 = 1
+
+-files:
+- 666 -> -rw-rw-rw - not very secure 
+- 660 -> -rw-rw--- - more secure
+- 664 -> -rw-rw-r - more secure
+- 640 -> -rw-r--- - 2019 standard 
+
+- directories:
+- 777 -> -rwx-rwx-rwx
+- 775 -> -rwx-rwx-rx
+- 750 -> -rwx-r-x
+
+umask - variable you set to override default permissions on files and directories 
+
+default for file - 666
+default for directory - 777
+
+default umask permissions 
+file -> 666 - 026 = 640
+directories -> 777 - 027 = 750         
+----------------------------------------------------------------------------------------------
 - .bash_history - hidden file with logs of commands previously entered
 - cat <file name> - prints content of a file on the screen 
 - echo $HISTFILESIZE - displays how many lines of history to keep 
 - echo $HISTCONTROL - modifies bash history behavior 
 - TAB key - command competition 
-
+-------------------------------------------------------------------------------------------
 - /etc/bashrc - system wide functions and aliases
 - /etc/profiel -  system wide environment and startup programs used during login
 - .bash_profile - set user specific shell environment preferences
 - .bash_logout - when user logs out of login shell
 - .bashrc - non login file that stores user specific functions and allies 
-
+------------------------------------------------------------------------------------------------------------
 - env - lists environmental variables of current logged in shell
 - echo $VARIABLE - prints the value of VARIABLE to the screen 
 - set - list all environment variables in alphabetical order
 - VARIABLENAME=value - format for declaring new variable in bash
 - export VARIABLE - exports variables and its value to shell
-
-- ls *.txt - lists all files with .txt extension 
-- ls test* - lists all files that have the name test in it 
+--------------------------------------------------------------------------------------
 
 - locate <directory name criteria> - searches a local database of files and folders looking for items that match the search criteria 
 - find <directory name criteria> - 
