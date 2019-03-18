@@ -75,7 +75,7 @@ ssh username@ipadress - to access remote system over secure shell
 - 664 -> -rw-rw-r - more secure
 - 640 -> -rw-r--- - 2019 standard 
 
-- directories:
+-directories:
 - 777 -> -rwx-rwx-rwx
 - 775 -> -rwx-rwx-rx
 - 750 -> -rwx-r-x
