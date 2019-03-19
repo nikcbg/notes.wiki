@@ -10,4 +10,4 @@ id | returns ID of an object |
 len | return the length of object | len('abc') = 3
 sorted | sorts list of arguments | a = [5, 4, 7, 3, 2], sorted(a) = [2, 3, 4, 5, 7]
 input | prompt to enter input from keyboard | 
-
+range | produces an object that will generate a sequence of integers
