@@ -112,9 +112,9 @@ ssh username@ipadress - to access remote system over secure shell
 - find 'directory name criteria' - search for files in a directory hierarchy
 - whereis 'directory name criteria' - locate the binary, source, and manual page files for a command
 - man 'command' - manual pages command, shows command and description of the command what id does 
-- whatis 'command' - short description of command and what it does
-- apropos 'command' - searches all manual pages and show description of command, used when don’t know full name of command 
-- info 'command' - displays info about command with links to other commands
+- whatis 'command name' - short description of command and what it does
+- apropos 'command name' - searches all manual pages and show description of command, used when don’t know full name of command 
+- info 'command name' - displays info about command with links to other commands
 ---------------------------------------------------------------------------------------------------------------
 #### Linux File System Hierarchy
 - / - root of file system in Linux  
