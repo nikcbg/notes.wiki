@@ -61,7 +61,7 @@ ssh username@ipadress - to access remote system over secure shell
 - 2-w - write
 - 1-x - excute 
 
-- rwx -> 426 = 7
+- rwx -> 421 = 7
 - rx -> 41 = 5
 - rw -> 42 = 6
 - r -> 4 = 4
