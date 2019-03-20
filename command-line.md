@@ -1,4 +1,3 @@
-To Do:
 
 ssh username@ipadress - to access remote system over secure shell 
 
