@@ -49,17 +49,17 @@
 - Educate your staff and give them chance to learn
 
 ----------------------------------------------------------------------------------------------
-Chapter 4
+### Chapter 4
 - Operational cost went down by 30% for News Corp and saved over $100 millions.
 - Every organization is unique and should take unique approach when migrating to the cloud.
 
 --------------------------------------------------------------------------------------------------------
-Chapter 5 
+### Chapter 5 
 - Opportunity evaluation - establish a good business case that will drive your migration.
 - Planning - make a good plan on what to migrate first, how to migrate it and start with least complex application.
 
 --------------------------------------------------------------------------------------------------------
-Chapter 6
+### Chapter 6
 - Rehosting using lift-and-shift is an approach for migrating apps to the cloud. It means moving an application and its associated data to a cloud platform without redesigning the app.
 - Replatforming is a variation of lift and shift, involving some further adjustments to achieve some benefits.
 - Repurchasing is moving to a different product, usually move to SaaS.
@@ -68,7 +68,7 @@ Chapter 6
 - retain is usually revisit or do nothing. You should migrate what make sense for the business.
 
 ------------------------------------------------------------------------------------------------------
-Chapter 7
+### Chapter 7
 
 
 
