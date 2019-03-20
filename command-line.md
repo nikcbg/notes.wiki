@@ -57,9 +57,9 @@ ssh username@ipadress - to access remote system over secure shell
 - in file/s, x -> run full execute
 - in directories, x -> list content of directory 
 
-- 4r - read
-- 2w - write
-- 1x - excute 
+- 4-r - read
+- 2-w - write
+- 1-x - excute 
 
 - rwx -> 426 = 7
 - rx -> 41 = 5
