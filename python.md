@@ -11,3 +11,11 @@ len | return the length of object | len('abc') = 3
 sorted | sorts list of arguments | a = [5, 4, 7, 3, 2], sorted(a) = [2, 3, 4, 5, 7]
 input | prompt to enter input from keyboard | 
 range | produces an object that will generate a sequence of integers
+open | opens file and return a corresponding file object
+open 'r' | open file for reading (default)
+open 'w' | open file for writing, truncating the file first
+open 'x' | open file for exclusive creation, failing if the file already exists
+open 'a' | open file for writing, appending to the end of the file if it exists
+open 'b' | binary mode
+open 't' | text mode (default)
+open '+' | open a disk file for updating (reading and writing)
