@@ -138,10 +138,10 @@ ssh username@ipadress - to access remote system over secure shell
 - usr- has its own set of directory tree with sys docs, config files
 - var- files with different size log, print and emails files
 ----------------------------------------------------------------------------------------------------------
-absolute path- full path name to folder or file, always begin with / 
+absolute path - full path name to folder or file, starts at the root of the file system always begin with / 
 
 
-relative path- 
+relative path - defined as path related to the current working directory
 
 put 
 
