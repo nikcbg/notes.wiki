@@ -63,13 +63,13 @@
 - Rehosting using lift-and-shift is an approach for migrating apps to the cloud. It means moving an application and its associated data to a cloud platform without redesigning the app.
 - Replatforming is a variation of lift and shift, involving some further adjustments to achieve some benefits.
 - Repurchasing is moving to a different product, usually move to SaaS.
-- Refactoring/Rearchitecting/Reimagining is hpw teh application is architected and developed, usually using cloud-native features.
+- Refactoring/Rearchitecting/Reimagining is how the application is architect ed and developed, usually using cloud-native features.
 - Retire is getting rid of IT portfolio services and applications.
 - retain is usually revisit or do nothing. You should migrate what make sense for the business.
 
 ------------------------------------------------------------------------------------------------------
 ### Chapter 7
-
+- 
 
 
 
