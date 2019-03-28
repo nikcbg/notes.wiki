@@ -20,7 +20,7 @@ open  'b'   | binary mode
 open  't'   | text mode (default)
 open  '+'   | open a disk file for updating (reading and writing)
 strip | returns a copy of a string that has leading and trailing whitespace characters (spaces, tabs, and newlines) stripped away
-set | collection of objects, only one is kept | example {'a', 'b', 'c', 'd'} -> print(example) -> {'a', 'b', 'c', 'd'}
+set | collection of objects, only one is kept of each object| example {'a', 'b', 'c', 'd'} -> print(example) -> {'a', 'b', 'c', 'd'}
 
 
 
