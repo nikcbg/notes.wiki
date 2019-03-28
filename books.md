@@ -69,7 +69,15 @@
 
 ------------------------------------------------------------------------------------------------------
 ### Chapter 7
-- 
+- There is no one-size-fits-all approach so you need to choose the right and best strategy that will bring the most benefit for your organization.
+
+---------------------------------------------------------------------------------------------------------- 
+### Chapter 8
+- Cloud providers like AWS offers wide range of services that organizations cannot receive from their data centers.
+- Make better technology decisions by choosing the best technology for the given use case versus going with what people know or are comfortable with. 
+
+
+
 
 
 
