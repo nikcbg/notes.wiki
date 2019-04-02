@@ -14,8 +14,28 @@
 
 - To the extent that a man defaults on the responsibility of thinking, he is, in significant measure, "the product of his environment." But such is not the nature of man. It is an instance of pathology.
 
-- According to the view prevalent today, man is only a walking recorder into which hisparents, teachers, and neighbors dictate what they please—such parents, teachers, and neighbors themselves being only walking recorders carrying the dictations of other, earlier recorders, and so on. As to the question of where new ideas, concepts, and values come from, it is left unanswered; the helpless chunk of putty, which allegedly is man, produces them by virtue of some chance concatenation of unknown forces.
+- According to the view prevalent today, man is only a walking recorder into which his parents, teachers, and neighbors dictate what they please—such parents, teachers, and neighbors themselves being only walking recorders carrying the dictations of other, earlier recorders, and so on. As to the question of where new ideas, concepts, and values come from, it is left unanswered; the helpless chunk of putty, which allegedly is man, produces them by virtue of some chance concatenation of unknown forces.
 
 - "Free will"—in the widest meaning of the term—is the doctrine that man is capable of performing actions which are not determined by forces outside his control; that man is capable of making choices which are not necessitated by antecedent factors.
 
 - For example, a man is free to think or not to think, but he is not free to escape the fact that if he fails to think, if he characteristically evades facing any facts or issues which he finds unpleasant, he will set in motion a complex chain of destructive psychological consequences, one of which will be a profound loss of self-esteem.
+
+- As man's tool of survival, reason has two basic functions: cognition and evaluation. The process of cognition
+consists of discovering what things are, of identifying their nature, their attributes and properties. The process of evaluation consists of man discovering the relationship of things to himself, of identifying what is beneficial to him and what is harmful, what should be sought and what should be avoided.
+
+- Like rationality, irrationality is a concept that is not applicable to animals; it is applicable only to man.
+
+- An animal's basic values and goals are biologically "programmed" by nature. An animal does not face such
+questions as: What kind of entity should I seek to become? For what purpose should I live? What should I make of
+my life? Man does—and men answer these questions in vastly different ways, depending on the quantity and
+quality of their thinking.
+
+- The degree of a man's self-confidence or lack of it, and the extent to which he regards the universe as open or
+closed to his understanding and action—will necessarily affect the goals he will set for himself, the range of his ambition, his choice of friends, the kind of art he will enjoy, etc.
+
+- Man past knowledge (provided it has been properly assimilated) can be instantly available
+to man, while his conscious mind is left free to deal with the new.
+
+- Once, a man needed his full mental attention to learn to walk; then the knowledge became automatized—and he was free to pursue new skills. Once, a man needed his full mental attention to learn to speak; then the knowledge became automatized—and he was enabled to go forward to higher levels of accomplishment. Man moves from knowledge to more advanced knowledge, automatizing his identifications and discoveries as he proceeds—turning his brain into an ever more efficacious instrument, if and to the extent that he continues the growth process.
+
+- 
