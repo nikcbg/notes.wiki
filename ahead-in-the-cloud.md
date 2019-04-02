@@ -94,4 +94,6 @@
 - Technology can no longer be viewed as something that supports the business.
 - IT executives needs to play the role of Chief Change Management Officer(CCMO) 
 
-
+--------------------------------------------------------------------------------------------------------------
+### Chapter 12
+- 
