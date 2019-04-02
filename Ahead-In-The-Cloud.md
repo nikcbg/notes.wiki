@@ -76,8 +76,22 @@
 - Cloud providers like AWS offers wide range of services that organizations cannot receive from their data centers.
 - Make better technology decisions by choosing the best technology for the given use case versus going with what people know or are comfortable with. 
 
+-------------------------------------------------------------------------------------------------------------
+### Chapter 9
+- You can migrate your mainframe to the cloud, there are 3 main approaches to mainframe migration:
+ - re-hosting - runs mainframe applications on Amazon EC2 instance using mainframe emulator.
+ - batch job migration - move batch of critical applications from mainframe to the cloud. 
+ - re-engineering - when existing mainframe application is no longer able to meet business needs.
 
+-----------------------------------------------------------------------------------------------------------
+### Chapter 10
+- Cloud adoption is more about business and cultural transformation than it is about technology adoption.
+- Organizations that are investing in cloud-first strategies are constantly evolving their business. 
 
-
+--------------------------------------------------------------------------------------------------------
+### Chapter 11
+- The cloud is not about changing your organization technology, it is about changing the way your IT department delivers technology and adds business value.
+- Technology can no longer be viewed as something that supports the business.
+- IT executives needs to play the role of Chief Change Management Officer(CCMO) 
 
 
