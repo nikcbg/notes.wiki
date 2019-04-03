@@ -38,4 +38,12 @@ to man, while his conscious mind is left free to deal with the new.
 
 - Once, a man needed his full mental attention to learn to walk; then the knowledge became automatized—and he was free to pursue new skills. Once, a man needed his full mental attention to learn to speak; then the knowledge became automatized—and he was enabled to go forward to higher levels of accomplishment. Man moves from knowledge to more advanced knowledge, automatizing his identifications and discoveries as he proceeds—turning his brain into an ever more efficacious instrument, if and to the extent that he continues the growth process.
 
+- One of the chief characteristics of mental illness is the policy of letting one's feelings—one's wishes and fears—determine one's thinking, guide one's actions and serve as one's standard of judgment. This is more than a symptom of neurosis, it is a prescription for neurosis. It is a policy that involves the wrecking of one's rational faculty.
+
+- A man's values are a product of the quantity and quality of his thinking.
+
+- Man's evaluative process may be distorted by internal pressures and conflicts that are irrelevant to the issue confronting him. Or he may not recognize that his past thinking and conclusions are inadequate to a judgment of the present situation, which contains new and unfamiliar elements.
+
+- Nature and reality always have the last word.
+
 - 
