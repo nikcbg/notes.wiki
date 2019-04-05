@@ -155,6 +155,8 @@ Mastering The Linux Command Line
 - export PWD whatever - creates environment variable
 - mkdir -p /custom/log - creates custom and log directories 
    - p allows for creation of multiple directories at once 
-- grep <name of word i am searching for> <name of file i am searching in>
-- example grep hello test
+- grep <name of word you are searching for> <name of file you are searching in>, example grep hello test.sh
 - grep [abcdefg] test - search for letter/s in parentheses 
+- trap -  defines and activates handlers to be run when the shell receives signals or other special conditions.
+- bash -x file.sh - debug bash script 
+- 
