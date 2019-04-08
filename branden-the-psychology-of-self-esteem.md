@@ -70,3 +70,7 @@ inevitably, he achieves the opposite. Repression leads to increased frustration 
 - The details of the process of de-repression are outside the scope of this discussion. It must be noted, however, that the process can be extremely difficult. Sometimes, such complexities are involved that a man may require the aid of a competent psychotherapist.
 
 - In order to avoid repression—or in order to de-repress—it is imperative that a man adopt the policy of being aware of his emotions: that he take note of and conceptualize his emotional reactions and that he identify their reasons. This policy, practiced consistently, makes repression almost impossible; the chief reason why it is often so easy for men to repress is their policy of unconcern with, and obliviousness to, their own mental states and processes. If his emotions are to be a source of pleasure to man, not a source of pain, he must learn to think about them. Rational awareness is not the "cold hand" that kills; it is the power that liberates.
+
+- Since behavior which is regarded as healthy or normal in one culture may be regarded as neurotic or aberrated in another, all criteria are a matter of "cultural bias."
+
+- 
