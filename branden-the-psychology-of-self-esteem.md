@@ -46,4 +46,25 @@ to man, while his conscious mind is left free to deal with the new.
 
 - Nature and reality always have the last word.
 
-- 
+- Unresolved contradictions in a man's values lead to psychologically destructive consequences. The action tendency inherent in emotional responses is pertinent to an understanding of this issue.
+
+- Contradictions cannot exist in reality. But a man can hold ideas, beliefs, values which, with or without his
+knowledge, are contradictory. Contradictory ideas cannot be integrated; they sabotage the integrative function of
+man's mind and undercut the certainty of his knowledge in general.
+
+- Repression is a subconscious mental process that forbids certain ideas, memories, identifications, and evaluations to enter conscious awareness.
+
+- Among the various factors that may cause a man to feel alienated from his own emotions, repression is the most formidable and devastating.
+
+- Man is a self-programmer. To an extent immeasurably greater than any other living species, he has the ability to retain, integrate, and automatize knowledge.
+
+- Many people believe that if one feels an emotion or desire, one will and must act on it.
+
+- A rational man neither represses his feelings nor acts on them blindly. One of the strongest protections against repression is a man's conviction that he will not act on an emotion merely because he feels it; this allows him to identify his emotions calmly and to determine their justifiability without fear or guilt.
+
+- When a person represses, his intention is to gain an increased sense of control over his life; invariably and
+inevitably, he achieves the opposite. Repression leads to increased frustration and suffering, not to their amelioration. Whether a person's motive is noble or ignoble, facts cannot be wiped out by self-made blindness; the person who attempts it merely succeeds in sabotaging his own consciousness.
+
+- Repression devastates more than a man's emotions; it has disastrous effects on the clarity and efficiency of his thinking.When a man tries to consider any problem in an area touched by his repression, he finds that his mind tends to be unwieldy and his thinking distorted. His mind is straightjacketed; it is not free to consider all possibly relevant facts; it is denied access to crucial information. As a consequence, he feels helpless to arrive at conclusions, or the conclusion she reaches are unreliable.
+
+This does not mean that, once a man has repressed certain thoughts or feelings, he is permanently incapacitated: with sustained effort, it is possible for him, to de-repress. Since the represser's mind is only partially disabled by blocks, the unobstructed area of his mind retains the capacity to work at removing them.
