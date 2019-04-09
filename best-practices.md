@@ -189,6 +189,7 @@ The method suggest that development and production should not be using different
 The next factor is logs, which are used to keep track of an app performance. When an app is running it generate logs which are stored in text format and it shows events about the running app in a timely manner.
 The last factor of the list is admin processes. These processes should be run and tested in exact same environment as the regular processes. For example when running database migration, console or one time scripts, admin processes are run to perform maintenance tasks for an app. Admin processes are also run against an app release using the same repository as any regular process runs against that release.
 
+-----------------------------------------------------------------------------------------------------------
 ### Cloud-computing-is-now-a-complex-beast
 
 The article is about how cloud computing evolved over the years and what are the new challenges that organizations are facing. 
@@ -201,3 +202,14 @@ To be able to solve some of this complex issues business and IT leaders need to 
 Perfect example of complexity is when an organization is using multiple cloud vendors and also has private infrastructure. Such organization needs to look on all of those infrastructures as a centralize group of infrastructures instead of looking on them as one by one, this way the organization can use  a similar tool to manage all those infrastructures as one. 
 
 Organizations also need to establish a clear business and IT strategies on what is the goal of adopting the cloud, why do we need the cloud and how are we going to implement and manage the cloud infrastructure.
+
+---------------------------------------------------------------------------------------------------------
+### Crossing the River by Feeling the Stones - Simon Wardley
+
+The author of the video Crossing the River by Feeling the Stones talks about when a person or company is exploring a new field/idea without having any prior experience or knowledge about the field/idea. In cases like this we do not know if the direction we are taking is right or wrong and we do know where it will lead us to. It is like crossing a river for first time and you do not know how deep it is and what is on the bottom of the river.
+
+For example if a company wants to adopt new IT practices and policies they should have a clear strategy how to adopt those new IT practices and policies. They should also be aware of the new trends, techniques and technologies in the market and take the right approach how to implement new IT practices and policies.
+
+Companies need to constantly evolve to stay competitive in the market they are operating in. They need to have direction where they are going and where they want to be in couple of years. They need to set up a time frame to accomplish their strategic goals and what methods to use for accomplishing those goals. 
+
+The author also talks about situational awareness and how it applies to technology. Companies need to identify their strengths, opportunities, weaknesses and threads so they can learn patterns of change and be able to accomplish their goals. 
