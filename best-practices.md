@@ -213,3 +213,26 @@ For example if a company wants to adopt new IT practices and policies they shoul
 Companies need to constantly evolve to stay competitive in the market they are operating in. They need to have direction where they are going and where they want to be in couple of years. They need to set up a time frame to accomplish their strategic goals and what methods to use for accomplishing those goals. 
 
 The author also talks about situational awareness and how it applies to technology. Companies need to identify their strengths, opportunities, weaknesses and threads so they can learn patterns of change and be able to accomplish their goals. 
+
+------------------------------------------------------------------------------------------------------------
+### Complexity Bias: Why we prefer complicated to simple 
+
+The author of the article talks about complexity bias, why people prefer complexity over simplicity and how to understand complexity bias. 
+
+To be able to understand complexity bias the author suggest that a person needs to be familiar with three terms that are associated with it complexity, simplicity and chaos.                             
+
+Cambridge dictionary defines complexity as "the state of having many parts and being difficult to understand and find an answer to." Simplicity is "something that is easy to understand or do." Chaos is "state of total confusion with no order."
+
+People usually have the tendency to face complex problems than simple ones, meaning that they tend to turn simple tasks/questions/problems into complex ones. Usually this happens because of the way a person thinks. If a person thinks something is hard and complex but at the same time it is not, then that something becomes hard and complex because we already told our mind to see it as hard and complex. The whole point is that it all depends on your attitude and approach towards the problem or task.
+
+The author suggest that very often when a person understands the basics of a particular task, it will get most of the task done just by understanding those basics. 
+ 
+Another good point that the author makes is that when people face randomness they see it as complexity. This is because psychologists discovered that people prefer middle level of complexity. They do not like too simple things because it makes them bored and at the same time they do not like too complex things because it makes them confused.
+
+The best level of complexity according to the psychologists is a moving/flexible level of complexity. This means that the more familiar a person becomes with certain subject the more complexity that person prefers from the subject.
+
+The author also talks about how politicians mix complexity and language so they can sound smarter and purposefully confuse people.  For example politicians use technical and complex terms when they can use simpler ones so their audience do not question them for fear of looking stupid. Complexity bias is a serious issue in politics which is used to prevent people from criticizing politicians and keep them accountable for their mistakes.  
+
+The last part of the article is about how to overcome complexity bias. The author suggest that the most effective way to do that is to use Occam's razor which is a problem solving principle used to eliminate unlikely options in given situation. Occam's razor suggest that the simplest solution is usually the correct one.
+
+--------------------------------------------------------------------------------------------------------------
