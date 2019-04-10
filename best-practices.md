@@ -236,3 +236,12 @@ The author also talks about how politicians mix complexity and language so they 
 The last part of the article is about how to overcome complexity bias. The author suggest that the most effective way to do that is to use Occam's razor which is a problem solving principle used to eliminate unlikely options in given situation. Occam's razor suggest that the simplest solution is usually the correct one.
 
 --------------------------------------------------------------------------------------------------------------
+### The Rule of Seven
+
+The article Rule of Seven is about an old marketing concept, which states that potential buyers should see or hear the marketing message at least seven times before they buy it. The important thing in this rule is not the number, but the message. 
+
+People will not buy something from you from the first time because they do not know you and they cannot trust you. That is why it is important to to be repetitive and consistent when sending your message to potential buyers. 
+
+These days we live in a world with a lot of information that is coming in our way and very often we get overloaded with that information. To be able to pass your marketing message these days you need to come up with some special strategies and repeat your marketing message until you get the attention of your potential buyers.
+
+Sometime customers may not need the product you are selling them so you need to keep your marketing message visible and available to them all the time. Another time the price might be too high so you will need to convince your customers that the price is right and show them a value in your product. Also the more people hear about your product the more they know you and more likely they will buy your product.
