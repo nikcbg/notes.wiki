@@ -73,4 +73,32 @@ inevitably, he achieves the opposite. Repression leads to increased frustration 
 
 - Since behavior which is regarded as healthy or normal in one culture may be regarded as neurotic or aberrated in another, all criteria are a matter of "cultural bias."
 
+- Just as medical science evaluates a man's body by the standard of whether or not his body is functioning as man's life requires, so the science of psychology must employ the same standard in appraising the health or disease of a man's mind. The health of a man's mind must be judged by how well that mind performs its biological function. What is the biological function of mind? Cognition—evaluation—and the regulation of action. The basic function of man's consciousness is cognition, i.e., awareness and knowledge of the facts of reality. Since man must act, his survival requires that he apprehend reality, so that he may regulate his behavior accordingly.
+
+- The crucial connecting link between cognition and the regulation of action is evaluation. Evaluation is the process of identifying the beneficial or harmful relationship of some aspect of reality to oneself. Evaluations underlie and generate desires, emotions, and goals. His judgments of what is for him or against him determine the ends a man sets himself, as well as the means by which he seeks to achieve them.
+
+- If a man's values and goals are in conflict with the facts of reality and with his own needs as a living organism, then he unwittingly moves toward self-destruction. Thus, man's survival requires that the evaluative function of consciousness be ruled by the cognitive function—i.e., that his values and goals be chosen in the full context of his rational knowledge and understanding.
+
+- The concept of "psycho-epistemology" is crucially important, not only to the problem of mental health, but to the entire subject-matter of this book. As a field of scientific study, psycho-epistemology should be classified as a branch of psychology. It may be described as the psychology of thinking (or of cognition).
+
+- Epistemology, of course, is a branch of philosophy; it is the science that studies the nature and means of human knowledge. Its primary purpose is to establish the criteria of knowledge, to define principles of evidence and proof, to enable man to distinguish between that which he may and may not regard as knowledge.
+
+- Mental processes may be conscious or subconscious, and volitional or automatic. In any act of thinking, there is constant interaction between conscious, volitional operations and subconscious, automatic ones. For example, the goal of solving a certain problem is chosen consciously, and knowledge retained on a subconscious level is
+instantly activated and made an integral part of the thinking that ensues. On the conscious level, the mind sets
+goals, breaks problems into sub-problems, monitors the thinking process for consistency, relevance, etc.; on the
+subconscious level, the mind's vast integrative machinery, utilizing previously acquired knowledge, memories,
+observations, associations, etc., works to provide the material which will lead to the achievement of those chosen goals.
+
+- Psycho-epistemology is the study of the nature of, and the relationship between, the conscious, goal-setting, self-regulatory operations of the mind, and the subconscious, automatic operations.
+
+- Mental health is the unobstructed capacity for reality-bound cognitive functioning—and the exercise of this capacity. Mental illness is the sustained impairment of this capacity.
+
+- Cognition is the primary function of consciousness—the function that, properly, controls the other mental functions—and, therefore, any operations or practices that are inimical to this basic task, are agents or causes of psychological illness.
+
+- Mental illness is, fundamentally, psycho-epistemological; a mental disorder is a thinking disorder.
+
+- Consider, for example, a case of pathological depression. A secretary is asked by her employer to make certain that she finishes some office reports by the end of the day; she hears this request as a declaration of her incompetence and worthlessness—and she collapses in acute depression. It is misleading to say that she suffers from "an emotional disorder." She suffers from a psycho-epistemological disorder. Her problem lies in the mental processes by which she interprets the things she perceives and hears. Her problem lies in the mental processes generating her emotions.
+
+- When a child or an adult is confronted by irrationality and injustice on the part of those around him, his mental health can depend on his identifying the facts of the situation consciously and clearly. If he represses his judgment, if he represses his horror or disapproval—in order to alleviate his suffering or to achieve "social harmony"—the corruption of his consciousness is the price he pays for his "adjustment."
+
 - 
