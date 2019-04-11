@@ -160,7 +160,7 @@ Mastering The Linux Command Line
 - trap -  defines and activates handlers to be run when the shell receives signals or other special conditions.
 - bash -x file.sh - debug bash script 
 ---------------------------------------------------------------------------------------------------------
-install Terraform command line
+Install Terraform command line
 - download Terraform 
 - unzip terraform_0.11.0_linux_amd64.zip.
 - sudo mv terraform /usr/local/bin/
