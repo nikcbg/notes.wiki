@@ -7,9 +7,9 @@
 - generate `ssh key` from local computer and add it to GitHub 
 - `ssh-keygen -t rsa` - command that creates `ssh key` in Ubuntu 
 - `cat ~/.ssh/id_rsa.pub` - displays public key in terminal 
-- `ls ~/.ssh/*pub - list existing key in terminal
+- `ls ~/.ssh/*pub` - list existing key in terminal
 - clone repo to local pc 
-- `git clone git@github.com:nikcbg/test.git`
+- `git clone git@github.com:username/test.git`
 - GitHub - user
 - git - lcoal pc 
 - in unix/linux there is no file extensions, it is used for reading/explaining to the person
@@ -31,7 +31,7 @@
 - create repo in the GitHub organization 
 - fork organization repo to user repo -this way you have a copy of the organization repo to your user github 
 - clone repo from your user to local pc - this way you have a copy of the organization repo to your pc 
-- `git clone git@github.com:nikcbg/test.git`
+- `git clone git@github.com:username/test.git`
 - create a new branch (always create new branch) in your pc cloned repo
 - `git checkout -b newbranch`
 - do changes to the repo like creating new file/s or updating file/s 
@@ -50,7 +50,7 @@
 - `git pull upstream master` - downloads the changes from org/repo to local pc
 - `git push origin master` - pushes changes from local pc to user/repo
 
-- origin always points to user/repo - https://github.com/nikcbg/test.git
+- origin always points to user/repo - https://github.com/username/test.git
 - upstream points to org/repo -  https://github.com/nikorganization/test.git
 
 --------------------------------------------------------------------------------------------------------------
