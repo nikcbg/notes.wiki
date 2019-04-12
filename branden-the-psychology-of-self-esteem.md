@@ -101,4 +101,21 @@ observations, associations, etc., works to provide the material which will lead 
 
 - When a child or an adult is confronted by irrationality and injustice on the part of those around him, his mental health can depend on his identifying the facts of the situation consciously and clearly. If he represses his judgment, if he represses his horror or disapproval—in order to alleviate his suffering or to achieve "social harmony"—the corruption of his consciousness is the price he pays for his "adjustment."
 
+- The first and basic index of psychological maturity is the ability to think in principles.
+
+-------------------------------------------------------------------------------------------------------
+### The Nature and Source of Self-Esteem
+
+- There is no value-judgment more important to man—no factor more decisive in his psychological development and
+motivation—than the estimate he passes on himself.
+
+- This estimate is ordinarily experienced by him, not in the form of a conscious, verbalized judgment, but in the form of a feeling, a feeling that can be hard to isolate and identify because he experiences it constantly: it is part of every other feeling, it is involved in his every emotional response.
+
+- The nature of his self-evaluation has profound effects on a man's thinking process, emotions, desires, values, and goals. It is the single most significant key to his behavior. To understand a man psychologically, one must
+understand the nature and degree of his self-esteem, and the standards by which he judges himself.
+
+- If and to the extent that men lack self-esteem, they feel driven to fake it, to create the illusion of self-esteem— condemning themselves to chronic psychological fraud—moved by the desperate sense that to face the universe without self-esteem is to stand naked, disarmed, delivered to destruction.
+
+- Self-esteem has two interrelated aspects: it entails a sense of personal efficacy and a sense of personal worth. It is the integrated sum of self-confidence and self-respect. It is the conviction that one is competent to live and worthy of living.
+
 - 
