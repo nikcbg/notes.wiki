@@ -118,4 +118,11 @@ understand the nature and degree of his self-esteem, and the standards by which 
 
 - Self-esteem has two interrelated aspects: it entails a sense of personal efficacy and a sense of personal worth. It is the integrated sum of self-confidence and self-respect. It is the conviction that one is competent to live and worthy of living.
 
+- Man is the only living species able to reject, sabotage, and betray his own means of survival, his mind. He is the only living species who must make himself competent to live—by the proper exercise of his rational faculty. It is his primary responsibility as a living organism. How a man chooses to deal with this issue is, psychologically, the most significant fact about him—because it lies at the very core of his being as a biological entity.
+
+- To think or not to think, to focus his mind or to suspend it, is man's basic act of choice, the one act directly within his volitional power. This choice is involved in three fundamental psycho-epistemological alternatives—alternatives in his basic pattern of cognitive functioning. They reflect the status that reason, understanding, and reality occupy in a man's mind.
+ - 1. A man can activate and sustain a sharp mental focus, seeking to bring his understanding to an optimal level of precision and clarity—or he can keep his focus to the level of blurred approximation, in a state of passive, undiscriminating, goalless mental drifting.
+ - 2. A man can differentiate between knowledge and feelings, letting his judgment be directed by his intellect, not his emotions—or he can suspend his intellect under the pressure of strong feelings (desires or fears), and deliver himself to the direction of impulses whose validity he does not care to consider.
+ - 3. A man can perform an independent act of analysis, in weighing the truth or falsehood of any claim, or the right or wrong of any issue—or he can accept, in uncritical passivity, the opinions and assertions of others, substituting their judgment for his own.
+
 - 
