@@ -121,8 +121,42 @@ understand the nature and degree of his self-esteem, and the standards by which 
 - Man is the only living species able to reject, sabotage, and betray his own means of survival, his mind. He is the only living species who must make himself competent to live—by the proper exercise of his rational faculty. It is his primary responsibility as a living organism. How a man chooses to deal with this issue is, psychologically, the most significant fact about him—because it lies at the very core of his being as a biological entity.
 
 - To think or not to think, to focus his mind or to suspend it, is man's basic act of choice, the one act directly within his volitional power. This choice is involved in three fundamental psycho-epistemological alternatives—alternatives in his basic pattern of cognitive functioning. They reflect the status that reason, understanding, and reality occupy in a man's mind.
- - 1. A man can activate and sustain a sharp mental focus, seeking to bring his understanding to an optimal level of precision and clarity—or he can keep his focus to the level of blurred approximation, in a state of passive, undiscriminating, goalless mental drifting.
- - 2. A man can differentiate between knowledge and feelings, letting his judgment be directed by his intellect, not his emotions—or he can suspend his intellect under the pressure of strong feelings (desires or fears), and deliver himself to the direction of impulses whose validity he does not care to consider.
- - 3. A man can perform an independent act of analysis, in weighing the truth or falsehood of any claim, or the right or wrong of any issue—or he can accept, in uncritical passivity, the opinions and assertions of others, substituting their judgment for his own.
+  - 1. A man can activate and sustain a sharp mental focus, seeking to bring his understanding to an optimal level of precision and clarity—or he can keep his focus to the level of blurred approximation, in a state of passive, undiscriminating, goalless mental drifting.
+  - 2. A man can differentiate between knowledge and feelings, letting his judgment be directed by his intellect, not his emotions—or he can suspend his intellect under the pressure of strong feelings (desires or fears), and deliver himself to the direction of impulses whose validity he does not care to consider.
+  - 3. A man can perform an independent act of analysis, in weighing the truth or falsehood of any claim, or the right or wrong of any issue—or he can accept, in uncritical passivity, the opinions and assertions of others, substituting their judgment for his own.
+
+- A man's character is the sum of the principles and values that guide his actions in the face of moral choices.
+
+- Man cannot exempt himself from the realm of values and value-judgments. Whether the values by which he judges
+himself are conscious or subconscious, rational or irrational, consistent or contradictory, life-serving or life-
+negating—every human being judges himself by some standard; and to the extent that he fails to satisfy that
+standard, his sense of personal worth, his self-respect, suffers accordingly.
+
+- Man needs self-respect because he has to act to achieve values—and in order to act, he needs to value the
+beneficiary of his action.
+
+- If man is to achieve and maintain self-esteem, the first and fundamental requirement is that he preserve an
+indomitable will to understand. The desire for clarity, for intelligibility, for comprehension of that which falls within the range of his awareness, is the guardian of man's mental health and the motor of his intellectual growth.
+
+- Without a process of integration, understanding is impossible—and without concepts and principles,
+integration is impossible.
+
+- The policy of conceptualizing—of thinking in principles—is the basic characteristic of psychological maturity. It is an invariable concomitant of a fully achieved self-esteem.
+
+- One of the most important things a child must learn is that emotions are not adequate guides to action. Emotions are not tools of cognition nor criteria of judgment.
+
+- The ability to distinguish between knowledge and feelings is an essential element in the process of a mind's healthy maturation. It is vital for the achievement and preservation of self-esteem.
+
+- To subvert the authority of one's rational understanding—to sacrifice one's mind in favor of feelings one cannot justify or defend—is to subvert one's self-esteem.
+
+- To judge the appropriateness or validity of his emotional responses is one of the proper tasks of man's reason. If the authority of his reason is abnegated, if a man permits himself to be carried along passively by feelings he does not judge, he loses the sense of control over his existence: he loses the sense of self-regulation that is essential to self-esteem.
+
+- The majority of men, as adults, suffer from a significant deficit of self-esteem. The senseless tragedy of their lives is that most of them betrayed their mind, not for the sake of gratifying some violent if irrational passion, but for the sake of indulging meaningless or senseless whims that they can no longer remember, for the sake of being free to act on the impulse or spur of the moment, without the responsibility of awareness or thought.
+
+- If it is psychologically disastrous to reject one's mind under the pressure of irrational desires, there is another practice which is, perhaps, more disastrous still: rejecting one's mind under the pressure of fear.
+
+- In many instances, fear has a definite value: it can activate man to cope with some danger. What is crucial for man's psychological well-being is his attitude toward fear, his method of dealing with it.
+
+- The same principles apply on an adult level. If, for example, a man remains silent and passively unprotesting when things which he values are being attacked, through fear of not "belonging" or not being "accepted"; or if a man retreats from the challenges of life and buries himself in the "safety" of the routine, the familiar, the undemanding, through fear of failure or of making mistakes; or if a man is compulsively driven to the pursuit of meaningless sexual adventures, through fear of being regarded (or of regarding himself) as "unmasculine"; or if a woman conceals and represses her desire for a career, through fear of being considered ''unfeminine"; or if a woman blinds herself to any defect in her husband, through fear of damaging their relationship—the result, necessarily, is a profound sense of humiliation, of self-abasement, of self-renunciation, which means: a profound loss of self-esteem.
 
 - 
