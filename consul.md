@@ -18,7 +18,7 @@ Consul can also be used in data center environments located in different regions
 
 ### SWIM protocol 
 
-Scalable Weakly-consistent Infection-style Process Group Membership Protocol that allows nodes in distributed system to collaborate and send messages to each other. 
+Scalable Weakly-consistent Infection-style Process Group Membership Protocol is a protocol that allows nodes in distributed network to collaborate and send messages to each other. 
 
 Scalable - means that the protocol is designed for large networks that have thousands of nodes that can handle large amount of messages that are sent between them.
 
