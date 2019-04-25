@@ -1,6 +1,4 @@
-Intro to consul
-
-Intro to Consul 
+### Intro to consul 
 
 HashiCorp Consul is a tool that provides solution to connect and discover applications across dynamic infrastructure. 
 
@@ -17,3 +15,18 @@ Service segmentation enables secure service to service  communication with autom
 Consul can also be used in data center environments located in different regions.
 
 --------------------------------------------------------------------------------------------------------------
+
+### SWIM protocol 
+
+Scalable Weakly-consistent Infection-style Process Group Membership Protocol that allows nodes in distributed system to collaborate and send messages to each other. 
+
+Scalable - means that the protocol is designed for large networks that have thousands of nodes that can handle large amount of messages that are sent between them.
+
+Weakly Consistent - means that every node will have different view of its surrounding environment which expected to change over time as nodes exchange information.
+
+Infection Style - means that each node is expected to exchange information with a subset of its peers, so information flows in the network similar to the spread of an epidemic in the general population.
+
+Membership Protocol means that SWIM protocol should answer the question - who are my live peers. 
+
+--------------------------------------------------------------------------------------------------------------
+
