@@ -164,3 +164,29 @@ Install Terraform command line
 - download Terraform 
 - unzip terraform_0.11.0_linux_amd64.zip.
 - sudo mv terraform /usr/local/bin/
+
+-----------------------------------------------------------------------
+- How to check the kernel version and other system information of a Linux system?
+ - uname -a
+
+- How to see the current IP address on Linux?
+ - ifconfig
+ - ip a
+
+- How to check for free disk space in Linux?
+ - df -h shows disk space in human-readable format
+
+- How to see if a Linux service is running?
+ - service name status
+
+- How to check the size of a directory in Linux?
+ - du -h directory_name
+
+- How to check for open ports in Linux?
+ - netstat -l, -atu
+ - lsof -i
+
+- How to check Linux process information (CPU usage, memory, user information, etc.)?
+  - top
+
+- How to deal with mounts in Linux
