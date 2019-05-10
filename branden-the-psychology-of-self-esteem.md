@@ -166,8 +166,11 @@ significant differences in their meaning. Self-esteem pertains to a man's convic
 
 - One of the worst wrongs a man can do to himself is to accept an unearned guilt on the premise of a "somehow"— "Somehow I should know," "Somehow I should be able to do it"—when there is no cognitive content to that "somehow,'' only an empty, undefined charge supported by nothing.
 
-- The foregoing should not be taken to mean that, for the psychologically healthy man, life consists exclusively of
-problem-solving, productive work, and the pursuit of long-range goals. Leisure, recreation, love, human
-companionship are vital elements in human existence. But productive work is the process through which a man
+- The foregoing should not be taken to mean that, for the psychologically healthy man, life consists exclusively of problem-solving, productive work, and the pursuit of long-range goals. Leisure, recreation, love, human companionship are vital elements in human existence. But productive work is the process through which a man
 achieves that sense of control over his life which is the precondition of his being able fully to enjoy the other values possible to him. The man whose life lacks direction or purpose, the man who has no productive aim, necessarily feels helpless and out of control; the man who feels helpless and out of control, feels inadequate to and unfit for existence; and the man who feels unfit for existence is incapable of enjoying it. A productive purpose is a psychological need—a requirement of psychological well-being.
 
+- It is this form of pleasure that a psychologically healthy man never loses; it remains a central motive of his life. This attitude accounts for the phenomenon of the mentally active man who is young at ninety—just as the absence of this attitude accounts for the phenomenon of the mentally passive man who is old at thirty.
+
+- The scope of a person's productive ambition reflects, not only the range of his intelligence, but, most crucially, the degree of his self-esteem. The higher the level of a man's self-esteem, the higher the goals he sets for himself and the more demanding the challenges he tends to seek. (This refers, of course, to healthy, rational forms of ambition—not to the pretentious aspirations of a self-doubting individual who is struggling to evade and deny his own deficiencies.)
+
+- 
