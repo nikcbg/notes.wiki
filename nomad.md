@@ -13,3 +13,17 @@ Nomad can work with other HashiCorp tools  such as Terraform, Consul and Vault w
 The integration with other HashiCorp tools allows for simplicity, flexibility and scalability of an existing workflow and infrastructure management. 
 
 --------------------------------------------------------------------------------------------------------
+
+### Million Container Challenge (C1M)
+
+
+C1M challenge is a Nomad showcase that deploys one million Docker containers in Google Cloud to proof that Nomad can handle small and very large deployments. The test was ran on a cluster of five Nomad servers and it completed under five minutes which means that almost 3750 containers were created every second.
+
+When the test was run HashiCorp discovered a raced condition bug in Docker which was caused by starting very large number of containers in very short period of time. 
+
+Other issues like hardware failure, network issues, machine failures and more were discovered but Nomad was able to detect and resolve those issues thanks to its self-healing behavior which is very important in large clusters.
+
+Nomad is a very robust tool that can make hundreds of scheduling decisions at the same time. The C1M showcase proof the commitment and seriousness of HashiCorp when creating tolls such as Nomad. 
+
+-------------------------------------------------------------------------------------------------------------
+
