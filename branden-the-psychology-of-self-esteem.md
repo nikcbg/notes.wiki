@@ -173,4 +173,6 @@ achieves that sense of control over his life which is the precondition of his be
 
 - The scope of a person's productive ambition reflects, not only the range of his intelligence, but, most crucially, the degree of his self-esteem. The higher the level of a man's self-esteem, the higher the goals he sets for himself and the more demanding the challenges he tends to seek. (This refers, of course, to healthy, rational forms of ambition—not to the pretentious aspirations of a self-doubting individual who is struggling to evade and deny his own deficiencies.)
 
+- Just as a fondness for the familiar, the routine, the unexacting, and a fear of the new and the difficult, is a virtually unmistakable indication of a self-esteem deficiency. In the realm of his work, the primary desire of a man of self- confidence is to face challenges, to achieve and to grow; the primary desire of the man lacking in self-confidence is to be "safe."
+
 - 
