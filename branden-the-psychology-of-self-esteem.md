@@ -175,4 +175,21 @@ achieves that sense of control over his life which is the precondition of his be
 
 - Just as a fondness for the familiar, the routine, the unexacting, and a fear of the new and the difficult, is a virtually unmistakable indication of a self-esteem deficiency. In the realm of his work, the primary desire of a man of self- confidence is to face challenges, to achieve and to grow; the primary desire of the man lacking in self-confidence is to be "safe."
 
+- Man's emotional mechanism is like an electronic computer:
+man has the power to program it, but no power to change its nature—so that if he sets the wrong programming, he
+will not be able to escape the fact that the most self-destructive desires will have, for him, the emotional intensity and urgency of life-saving actions. He has, of course, the power to change the programming—but only by changing his values.
+
+- There are, broadly, five (interconnected) areas that allow man to experience the enjoyment of life: productive work, human relationships, recreation, art, sex.
+
+- A rational, self-confident man is motivated by a love of values and by a desire to achieve them. A neurotic (to the extent that he is neurotic) is motivated by fear and by a desire to escape it. This difference in motivation is reflected, not only in the things each type will seek for pleasure, but in the nature of the pleasure he will experience.
+
+- For the rational, psychologically healthy man, the desire for pleasure is the desire to celebrate his control over his existence. For the neurotic, the desire for pleasure is the desire to escape reality.
+
+- The "pleasure" of being drunk is obviously the pleasure of escaping from the responsibility of consciousness. And so are the kind of social gatherings, held for no other purpose than the expression of hysterical chaos, where the guests wander around in an alcoholic stupor, prattling noisily and senselessly, and enjoying the illusion of a universe where one is not burdened with purpose, logic, reality, or awareness.
+
+- A man of self-esteem, a man in love with himself and with life, feels an intense need to find human beings he can admire—to find a spiritual equal whom he can love. The quality that will attract him most is self-esteem—self-esteem and an unclouded sense of the value of existence. To such a man, sex is an act of celebration, its meaning is a tribute to himself and to the woman he has chosen, the ultimate form of experiencing concretely and in his own person the value and joy of being alive.
+The need for such an experience is inherent in man's nature. But if a man lacks the self-esteem to earn it, he
+attempts to fake it—and he chooses his partner (subconsciously) by the standard of her ability to help him fake it, to give him the illusion of a self-value he does not possess and of a happiness he does not feel.
+
 - 
+
