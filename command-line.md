@@ -14,6 +14,7 @@ ssh username@ipadress - to access remote system over secure shell
 - ls *.txt - lists all files with .txt extension 
 - ls test* - lists all files that have the name test in it 
 - ls -altrc - list files by time stamp and permissions 
+- which "command name" - location of application that was installed
 ------------------------------------------------------------------------------
 - env - list all environment variables set for current shell environment
 - echo $PATH - displays content of PATH variable 
