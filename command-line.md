@@ -95,6 +95,23 @@ ssh username@ipadress - to access remote system over secure shell
 - echo $HISTFILESIZE - displays how many lines of history to keep 
 - echo $HISTCONTROL - modifies bash history behavior 
 - TAB key - command competition 
+
+---------------------------------------------------------------------------------------------------------
+- less - view a text file with the ability to scroll through the pages of the file
+- head - view the first 10 lines of a file
+  - -n<number> - view the first <number> lines of a file specified
+- tail - view the last 10 lines of a file
+  - -n<number> - view the  last <number> lines of a file specified
+  - -f - follow the text file as new data is written to it in real time
+cut - remove text from file and print specified fields to screen 
+  - -d - specified delimiter to use
+  - -f - specified which filed to print 
+sort - sorts content of file alphabetically based on first character in file
+  -n - sorts content of file numerically
+wc - word count, prints number of lines, words and characters in file 
+  -l - print number of lines in file
+  -w - print number of words in file
+
 -------------------------------------------------------------------------------------------
 - /etc/bashrc - system wide functions and aliases
 - /etc/profiel -  system wide environment and startup programs used during login
