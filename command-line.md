@@ -173,6 +173,11 @@ put
 - export PWD whatever - creates environment variable
 - mkdir -p /custom/log - creates custom and log directories 
    - p allows for creation of multiple directories at once 
+- grep - show the lines in a file that match a given pattern
+  - -i - perform case-insensitive search
+  - -v - return lines that do not contain the pattern 
+  - -r - perform a recursive search
+- | - pipe character, sends output of one command as input to another command, command1|command2
 - grep <name of word you are searching for> <name of file you are searching in>, example grep hello test.sh
 - grep [abcdefg] test - search for letter/s in parentheses 
 - trap -  defines and activates handlers to be run when the shell receives signals or other special conditions.
