@@ -164,14 +164,14 @@ put
 ------------------------------------------------------------------------------------------------------------
 #### Archives and Compression
 - tar - manipulates archive files
- - -c - creates a new archive
- - -z - pass the archive through gzip compression
- - -j - pass the archive through bzip2
- - -f - file name of archive to create 
- - -x - extract and archive
- - -v - verbose output
+  - -c - creates a new archive
+  - -z - pass the archive through gzip compression
+  - -j - pass the archive through bzip2
+  - -f - file name of archive to create 
+  - -x - extract and archive
+  - -v - verbose output
 - zip - creates a new compressed file
- - -r - recursively creates a compressed file of directory and its contents 
+  - -r - recursively creates a compressed file of directory and its contents 
 - unzip - extracts a zip archive
 - gzip - create a gzip archive
 - gunzip - exteract a gzip archive
