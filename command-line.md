@@ -107,10 +107,10 @@ cut - remove text from file and print specified fields to screen
   - -d - specified delimiter to use
   - -f - specified which filed to print 
 sort - sorts content of file alphabetically based on first character in file
-  -n - sorts content of file numerically
+  - -n - sorts content of file numerically
 wc - word count, prints number of lines, words and characters in file 
-  -l - print number of lines in file
-  -w - print number of words in file
+  - -l - print number of lines in file
+  - -w - print number of words in file
 
 -------------------------------------------------------------------------------------------
 - /etc/bashrc - system wide functions and aliases
