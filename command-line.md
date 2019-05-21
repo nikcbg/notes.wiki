@@ -147,7 +147,7 @@ put
 
 --------------------------------------------------------------
 
-Mastering The Linux Command Line
+#### Mastering The Linux Command Line
 
 - ctrl k - delete everything after the cursor
 - ctrl u- deletes everything from cursor back
@@ -160,6 +160,23 @@ Mastering The Linux Command Line
 - grep [abcdefg] test - search for letter/s in parentheses 
 - trap -  defines and activates handlers to be run when the shell receives signals or other special conditions.
 - bash -x file.sh - debug bash script 
+
+------------------------------------------------------------------------------------------------------------
+#### Archives and Compression
+- tar - manipulates archive files
+ - -c - creates a new archive
+ - -z - pass the archive through gzip compression
+ - -j - pass the archive through bzip2
+ - -f - file name of archive to create 
+ - -x - extract and archive
+ - -v - verbose output
+- zip - creates a new compressed file
+ - -r - recursively creates a compressed file of directory and its contents 
+- unzip - extracts a zip archive
+- gzip - create a gzip archive
+- gunzip - exteract a gzip archive
+- bzip2 - create a bzip2 archive
+- bunzip2 - extract a bzip2 archive
 ---------------------------------------------------------------------------------------------------------
 Install Terraform command line
 - download Terraform 
