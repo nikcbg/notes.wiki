@@ -103,12 +103,12 @@ ssh username@ipadress - to access remote system over secure shell
 - tail - view the last 10 lines of a file
   - -n<number> - view the  last <number> lines of a file specified
   - -f - follow the text file as new data is written to it in real time
-cut - remove text from file and print specified fields to screen 
+- cut - remove text from file and print specified fields to screen 
   - -d - specified delimiter to use
   - -f - specified which filed to print 
-sort - sorts content of file alphabetically based on first character in file
+- sort - sorts content of file alphabetically based on first character in file
   - -n - sorts content of file numerically
-wc - word count, prints number of lines, words and characters in file 
+- wc - word count, prints number of lines, words and characters in file 
   - -l - print number of lines in file
   - -w - print number of words in file
 
