@@ -22,6 +22,9 @@ ssh username@ipadress - to access remote system over secure shell
   - -f - full format listing, including command and arguments
 - ifconfig and ip addr show - view IP address configuration settings
 - ip route show, route, netstat -r - view default gateway settings
+- ln - creates a link to files or directories 
+- ln -s - creates a symbolic link 
+- unlink - remove a link from a file or directory  
 ------------------------------------------------------------------------------
 - env - list all environment variables set for current shell environment
 - echo $PATH - displays content of PATH variable 
