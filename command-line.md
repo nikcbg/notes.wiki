@@ -36,6 +36,9 @@ ssh username@ipadress - to access remote system over secure shell
 - su <username> - changes to another user in the system 
 - su root - changes to root user in the system 
 - su -  logs in as root user 
+- who - see who is logged into the system
+- w - see who is logged into the system with more details
+- id - view user group ID of specific user, command by itself shows current user ID
 - reboot - reboots the system 
 - init 6  - reboot the system 
 - init 0 - shutdown or halt system 
