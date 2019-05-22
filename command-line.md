@@ -39,6 +39,10 @@ ssh username@ipadress - to access remote system over secure shell
 - who - see who is logged into the system
 - w - see who is logged into the system with more details
 - id - view user group ID of specific user, command by itself shows current user ID
+- groupadd - add a new group to the system
+- useradd - add new user to a system
+- passwd - set a password for a user 
+
 - reboot - reboots the system 
 - init 6  - reboot the system 
 - init 0 - shutdown or halt system 
