@@ -15,6 +15,12 @@ ssh username@ipadress - to access remote system over secure shell
 - ls test* - lists all files that have the name test in it 
 - ls -altrc - list files by time stamp and permissions 
 - which "command name" - location of application that was installed
+- ps - lists processes for specific user
+  - -u - list processes for specific user
+  - -e - list all processes running on the system  
+  - -H - list all processes with indented output, showing the hierarchy
+  - -f - full format listing, including command and arguments
+
 ------------------------------------------------------------------------------
 - env - list all environment variables set for current shell environment
 - echo $PATH - displays content of PATH variable 
