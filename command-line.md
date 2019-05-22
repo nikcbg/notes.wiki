@@ -20,7 +20,8 @@ ssh username@ipadress - to access remote system over secure shell
   - -e - list all processes running on the system  
   - -H - list all processes with indented output, showing the hierarchy
   - -f - full format listing, including command and arguments
-
+- ifconfig and ip addr show - view IP address configuration settings
+- ip route show, route, netstat -r - view default gateway settings
 ------------------------------------------------------------------------------
 - env - list all environment variables set for current shell environment
 - echo $PATH - displays content of PATH variable 
