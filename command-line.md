@@ -42,7 +42,10 @@ ssh username@ipadress - to access remote system over secure shell
 - groupadd - add a new group to the system
 - useradd - add new user to a system
 - passwd - set a password for a user 
+- /etc/skel - contents of this directory are copied into home directory of newly created users
+- /etc/shadow - file for all encrypted passwords for users on a system
 
+---------------------------------------------------------------------------------------------
 - reboot - reboots the system 
 - init 6  - reboot the system 
 - init 0 - shutdown or halt system 
