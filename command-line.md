@@ -38,6 +38,13 @@ ssh username@ipadress - to access remote system over secure shell
 - shutdown -r - reboot the system 
 - top - displays top running processes near real time 
 - top and then h key sorts running processes, q key exits from top command  
+- free - view RAM statistic for the system
+  - -m - shows output in MB
+  - -g - shows output in GB
+- dmidecode - shows details about motherboard, BIOS, processor and RAM
+- lsblk - view all block devices (hard disk) attached to the system
+- df - view free disk space on hard disk
+  - -h - shows output in human readable fiormat
 - rm -rf - removes file/folder with the files inside the folder
 -------------------------------------------------------------------------------------------------------------
 - uname - print name of kernel 
