@@ -44,7 +44,7 @@ ssh username@ipadress - to access remote system over secure shell
 - passwd - set a password for a user 
 - /etc/skel - contents of this directory are copied into home directory of newly created users
 - /etc/shadow - file for all encrypted passwords for users on a system
-
+- last - when and who logged in to the system
 ---------------------------------------------------------------------------------------------
 - reboot - reboots the system 
 - init 6  - reboot the system 
