@@ -79,12 +79,14 @@ ssh username@ipadress - to access remote system over secure shell
 - cd ~  - goes to home directory of current logged in user
 - cd ..  - go up one directory 
 -------------------------------------------------------------------------------------------------
+#### File and Directory Permissions 
+
 - in file/s, x -> run full execute
 - in directories, x -> list content of directory 
 
 - 4-r - read
 - 2-w - write
-- 1-x - excute 
+- 1-x - execute 
 
 - rwx -> 421 = 7
 - rx -> 41 = 5
