@@ -191,5 +191,10 @@ will not be able to escape the fact that the most self-destructive desires will 
 The need for such an experience is inherent in man's nature. But if a man lacks the self-esteem to earn it, he
 attempts to fake it—and he chooses his partner (subconsciously) by the standard of her ability to help him fake it, to give him the illusion of a self-value he does not possess and of a happiness he does not feel.
 
-- 
+--------------------------------------------------------------------------------------------------------
+### Pseudo-Self-Esteem
 
+- Conversely, one of the most disastrous consequences of an impaired or deficient self-esteem is that it tends to
+hamper and undercut the efficiency of a man's thinking processes—depriving him of the full strength and benefit of his own intelligence.
+
+- 
