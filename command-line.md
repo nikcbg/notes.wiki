@@ -233,7 +233,7 @@ Install Terraform command line
 - download Terraform 
 - unzip terraform_0.11.0_linux_amd64.zip.
 - sudo mv terraform /usr/local/bin/
-
+- brew upgrade terraform
 ---------------------------------------------------------------------------------------------------------------
 
 - How to check the kernel version and other system information of a Linux system?
