@@ -194,7 +194,22 @@ attempts to fake it—and he chooses his partner (subconsciously) by the standar
 --------------------------------------------------------------------------------------------------------
 ### Pseudo-Self-Esteem
 
+- The possession of self-esteem does not provide a man with automatic immunity to errors—errors about life, about
+other men, about the appropriate course of action to pursue—that may have painful emotional consequences.
+Rationality does not guarantee infallibility.
+
 - Conversely, one of the most disastrous consequences of an impaired or deficient self-esteem is that it tends to
 hamper and undercut the efficiency of a man's thinking processes—depriving him of the full strength and benefit of his own intelligence.
+
+- To the extent that a man lacks self-esteem, his consciousness is ruled by fear: fear of reality, to which he feels inadequate; fear of the facts about himself which he has evaded or repressed. Fear is the antithesis of thought.
+
+- If a man sees himself as helpless and ineffectual, his actions will tend to confirm and reinforce his negative self-image—thus setting up a vicious circle. By the same principle, a man who is confident of his efficacy will tend to function efficaciously. A man's self-appraisal has profound motivational consequences, for good or for bad. Its most immediate impact is felt in the quality and ambitiousness of his thinking.
+
+- The nature of a man's self-esteem and self-image does not determine his thinking, but it affects his emotional
+incentives, so that his feelings tend to encourage or discourage thinking, to draw him toward reality or away from it, toward efficacy or away from it.
+
+- Many men become, in effect, the psychological prisoners of their own negative self-image.
+
+- To the extent that a person fails to attain self-esteem, the consequence is a feeling of anxiety, insecurity, self-doubt, the sense of being unfit for reality, inadequate to existence. Anxiety is a psychological alarm signal, warning of danger to the organism.
 
 - 
