@@ -212,4 +212,22 @@ incentives, so that his feelings tend to encourage or discourage thinking, to dr
 
 - To the extent that a person fails to attain self-esteem, the consequence is a feeling of anxiety, insecurity, self-doubt, the sense of being unfit for reality, inadequate to existence. Anxiety is a psychological alarm signal, warning of danger to the organism.
 
+- A man's self-esteem or pseudo-self-esteem determines his abstract values, not the specific goals he will seek; the latter proceed from a number of factors, such as a man's intelligence, knowledge, premises, and personal context. For instance, a man of high self-esteem will desire intellectually challenging work; but whether he chooses to enter business or science or art depends on narrower, less fundamental considerations. Similarly, a man of pseudo-self- esteem will desire that others protect him from reality; but a variety of factors determine whether he feels more at home among the country club set or the academic set or the underworld set.
+
+- Just as a psychologically healthy man bases his self-esteem on the use of his mind, and gains an ever-increasing sense of control over his existence by choosing values that demand constant intellectual growth—so this man based his pseudo-self-esteem on his humility, counting on others to solve the problem of his survival, and chose values appropriate to this manner of existence, values intended to reassure him of the validity and safety of his course. The terror he feels when he assumes ownership of the hardware store is the terror of a man suddenly divested of his means of survival, who must act and function in reality without weapons.
+
+- The man who is obsessed with being popular, who feels driven to win the approval of every person he meets,
+who clings to the image of himself as "likeable," who, in effect, regards his appealing personality as his means of survival and the proof of his personal worth;
+
+- The man who never forms independent judgments about anything, but who seeks to compensate by making
+himself authoritatively knowledgeable concerning other men's opinions about everything;
+
+- Let a man tell himself that self-esteem is to be earned, not by the fullest exercise of his intellect, but by its abandonment in submission to faith; let him hold that efficacy is attained, not by thinking, but by conformity to the beliefs of others; let him hold that efficacy consists of gaining love; let him believe that his basic worth is to be measured by the number of women he sleeps with; or by the number of women he doesn't sleep with; or by the people he can manipulate; or by the nobility of his dreams; or by the money he gives away; or by the sacrifices he makes; let him renounce the world; let him lie on a bed of nails—but whatever he may expect to achieve, be it a moment's self-forgetfulness or a temporary illusion of virtue or a temporary amelioration of guilt, he will not achieve self-esteem. 
+The tragedy of most men's lives comes from their attempts to escape this fact.
+
+- Self-esteem is the key to man's motivation—by virtue either of its presence or of its absence. And perhaps the most eloquent testimony to the urgency of man's need of self-esteem, is the terror that haunts the lives of those who fail to achieve it, the twisted paths along which that terror drives them—and the inevitable wreckage at the end.
+
+-------------------------------------------------------------------------------------------------------------
+### Pathological Anxiety: A Crisis of Self-Esteem
+
 - 
