@@ -230,4 +230,36 @@ The tragedy of most men's lives comes from their attempts to escape this fact.
 -------------------------------------------------------------------------------------------------------------
 ### Pathological Anxiety: A Crisis of Self-Esteem
 
+- There is no object of fear more terrifying to man than fear itself—and no fear more terrifying than that for which he knows no object.
+
+- Pathological anxiety is a state of dread experienced in the absence of any actual or impending, objectively
+perceivable threat.
+
+- Pathological or subjective anxiety does not always appear in an intense or violent form. Many of its victims know
+it, not as an acute attack of panic or as a chronic sense of dread, but only as an occasional uneasiness, a diffuse sense of nervousness and apprehension, coming and going unpredictably, pursuing some incomprehensible pattern of its own. It can exist on a continuum from faint discomfort to an experience of such agony that many who have known it have sworn they would sooner die than undergo it a second time.
+
+- It is generally recognized by clinical psychologists and psychiatrists that pathological anxiety is the central and
+basic problem with which they must deal in psychotherapy—the symptom underlying the patient's other symptoms.
+Sometimes, the other symptoms represent direct physical consequences of anxiety, such as headaches, choking
+sensations, heart palpitations, intestinal ailments, dizziness, trembling, nausea, excessive perspiration, insomnia, painful bodily tensions, and chronic fatigue. Sometimes, they represent defenses against anxiety, such as hysterical paralyses, obsessions, compulsions, and passive depression. But in all cases anxiety is the motor of neurosis.
+
+- When a person suffers from this metaphysical kind of dread, the cause does not lie in the external world; it lies within himself. It is not something that reality has done to him; it is something he has done to himself. He carries the threat and danger within his own consciousness.
+
+- Confidence in oneself, as a basic attitude, is confidence in the efficacy of one's consciousness. Pathological anxiety is the antipode of this state. It is nature's alarm signal, warning a man that he is in an improper psychological condition, that his relationship to reality is wrong; it is his mind's cry of inefficacy and loss of control. It is a crisis of self-esteem.
+
+- Behind a fear which is experienced as metaphysical lies a disaster which is psycho-epistemological—a failure or
+default in the proper functioning of a man's consciousness.
+
+- Whenever a man feels fear, any kind of fear, his response reflects an estimate of some danger to him, i.e., some threat to his values. What is the value being threatened in the case of pathological anxiety? It is the sufferer's ego.
+
+- A man's ego is his mind, his faculty of awareness, his ability to think—the faculty that perceives reality, preserves the inner continuity of his own existence, and generates his sense of personal identity. "Ego" and "mind" denote the same act of reality, the same attribute of man; the difference in the use of these terms pertains to an issue of perspective: I use the term "ego" to designate man's power of awareness as he experiences it.
+
+- Any threat to a man's ego—anything which he experiences as a danger to his mind's efficacy and control—is a
+potential source of pathological anxiety. The pain of this anxiety is the most terrible that man can know—because
+the value at stake is, necessarily, the most crucial of all his values.
+
+- If, in order to escape emotions and desires which he experiences as threatening to his self-esteem or equilibrium, a man resorts to repression, if he institutes mental blocks that forbid him to know the nature of his own feelings, he does not solve his problem; he merely creates a worse one. He subverts his power of introspection and his ability to think about his problems. And he is left with the sense that somewhere within him he harbors a dangerous enemy whom he can neither face nor escape—an enemy whom he has sought to defeat by blinding himself.
+
+- The problem of anxiety is psychological, not metaphysical.
+
 - 
