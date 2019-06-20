@@ -16,4 +16,8 @@
 - Can Know - refers to domain knowledge. 
 
 ----------------------------------------------------------------------------------------------------------------
+### Imposter syndrome
 
+- Imposter syndrome - is a psychological term referring to a pattern of behavior where people doubt their accomplishments and have a persistent, often internalized fear of being exposed as a fraud.
+
+------------------------------------------------------------------------------------------------------------
