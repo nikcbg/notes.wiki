@@ -262,4 +262,28 @@ the value at stake is, necessarily, the most crucial of all his values.
 
 - The problem of anxiety is psychological, not metaphysical.
 
+- One of the worst consequences of pathological anxiety is its destructive impact on the objectivity and clarity of a man's thinking.
+
+- When a man doubts the efficacy of his mind, his tendency is to surrender to the guidance of his emotions—since
+they appear to possess a certainty and authority that his intellect lacks.
+
+- This is the form in which a man experiences
+the process of subordinating the objective to the subjective. His emotions are not a substitute for rational cognition at any time, but they are never a less reliable guide than in the midst of an anxiety state.
+
+- Depression, like anxiety, can be normal or pathological. Anxiety is a response to the threatened destruction or loss of a value; depression is a response to the accomplished destruction or loss of a value. Anxiety is anticipatory, it is directed to the future; depression is directed to the past.
+
+- To regain his mental health, the depressed person must be willing to experience anxiety—must be willing to
+relinquish the "comfort" of despair and to confront his anxiety-provoking conflicts, in order to resolve them and
+move forward.
+
+- Anxiety is still a sign of life—of conflict and struggle—therefore, of possible victory. But depression is resignation to defeat. 
+
+- Anxiety and guilt are painful, and disruptive of clear, objective thinking; and the psychotherapist strives to free his patient of their grip—just as the physician strives to free his patient of physical pain. But just as physical pain has a crucial survival-value, warning a man that his body is in danger—so anxiety and guilt have the same survival-value, and perform the same function, for man's mind and person.
+
+- A man need not have solved his every psychological problem before he can be free of anxiety and guilt. But it is necessary that he correct the base of his problems: the policy of permitting some other considerations to take
+precedence over his perception of the facts of reality. The determination to face his problems, to look at reality—to restore his ego to its proper function as a tool of cognition—is the essential first step in the process by which a man sets himself free of fear and guilt. If and to the extent that this determination is maintained and implemented, psychological liberation will follow.
+
+--------------------------------------------------------------------------------------------------------
+### Social Metaphysics
+
 - 
