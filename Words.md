@@ -1,5 +1,3 @@
-words
-
 ### What, Why, How
 
 - What - description of the work to be done.
