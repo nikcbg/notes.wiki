@@ -229,11 +229,18 @@ put
 - bzip2 - create a bzip2 archive
 - bunzip2 - extract a bzip2 archive
 ---------------------------------------------------------------------------------------------------------
-Install Terraform command line
+#### Install Terraform command line
 - download Terraform 
+- unzip packer_0.11.0_linux_amd64.zip.
+- sudo mv packer /usr/local/bin/
+- brew upgrade terraform - OS X
+
+------------------------------------------------------------------------------------------------------------
+#### Install Terraform command line
+- wget <link to of Packer latest version>
 - unzip terraform_0.11.0_linux_amd64.zip.
 - sudo mv terraform /usr/local/bin/
-- brew upgrade terraform
+- brew upgrade packer - OS X
 ---------------------------------------------------------------------------------------------------------------
 
 - How to check the kernel version and other system information of a Linux system?
