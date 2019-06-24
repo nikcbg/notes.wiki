@@ -229,17 +229,17 @@ put
 - bzip2 - create a bzip2 archive
 - bunzip2 - extract a bzip2 archive
 ---------------------------------------------------------------------------------------------------------
-#### Install Terraform command line
-- download Terraform 
-- unzip packer_0.11.0_linux_amd64.zip.
-- sudo mv packer /usr/local/bin/
+#### Install/Upgrade Terraform command line
+- wget <link of Terraform latest version>
+- unzip terraform_0.12.2._linux_amd64.zip.
+- sudo mv terraform /usr/local/bin/
 - brew upgrade terraform - OS X
 
 ------------------------------------------------------------------------------------------------------------
-#### Install Terraform command line
-- wget <link to of Packer latest version>
-- unzip terraform_0.11.0_linux_amd64.zip.
-- sudo mv terraform /usr/local/bin/
+#### Install/Upgrade Packer command line
+- wget <link of Packer latest version>
+- unzip packer_1.4.1_linux_amd64.zip.
+- sudo mv packer /usr/local/bin/
 - brew upgrade packer - OS X
 ---------------------------------------------------------------------------------------------------------------
 
