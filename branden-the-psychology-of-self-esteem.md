@@ -286,4 +286,6 @@ precedence over his perception of the facts of reality. The determination to fac
 --------------------------------------------------------------------------------------------------------
 ### Social Metaphysics
 
+- A man's "I," his ego, his deepest self, is his faculty of awareness, his capacity to think. Across his lifetime, a man's knowledge grows, his convictions may change, his emotions come and go; but that which knows, judges, and feels—that is the changeless constant within him.
+
 - 
