@@ -288,4 +288,22 @@ precedence over his perception of the facts of reality. The determination to fac
 
 - A man's "I," his ego, his deepest self, is his faculty of awareness, his capacity to think. Across his lifetime, a man's knowledge grows, his convictions may change, his emotions come and go; but that which knows, judges, and feels—that is the changeless constant within him.
 
+- A strong sense of personal identity is the product of two things: a policy of independent thinking—and the
+possession of an integrated set of values. Since it is his values that determine a man's emotions and goals, and give direction and meaning to his life, a man experiences his values as an extension of himself, as an integral part of his identity, as crucial to that which makes him himself.
+
+- Thinking requires an effort; thinking is mental work.
+
+- The evaluative errors that men make affect them personally far more often—and far more devastatingly—than do most of their cognitive errors.
+
+- Men can learn from one another, but they cannot share the act of thinking; it is an individual, solitary process, not a social one.
+
+- There is no escape from the facts of reality, no escape from man's nature or the manner of survival his nature
+requires. Every living species that possesses awareness can survive only by the guidance of its consciousness; that is the role and function of consciousness in a living organism. If (in effect) a person rejects his distinctive form of consciousness, if he decides that thinking is too much effort and/or that choosing the values needed to guide his actions is too frightening a responsibility—then, if he wants to survive and to function in the world, he can do so only by means of the minds of others: by means of their conclusions, their judgments, their values.
+
+- A man of self-esteem and sovereign consciousness deals with reality, with nature, with an objective universe of
+facts; he holds his mind as his tool of survival and develops his ability to think.
+
+- Social metaphysics is the psychological syndrome that characterizes a person who holds the minds of other men,
+not objective reality, as his ultimate psycho-epistemological frame of reference.
+
 - 
