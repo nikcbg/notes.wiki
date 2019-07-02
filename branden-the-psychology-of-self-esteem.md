@@ -306,4 +306,6 @@ facts; he holds his mind as his tool of survival and develops his ability to thi
 - Social metaphysics is the psychological syndrome that characterizes a person who holds the minds of other men,
 not objective reality, as his ultimate psycho-epistemological frame of reference.
 
+- In a culture where initiative, ambition, and business ability are held as values, he may enter business and perhaps function productively; he may even succeed in making a fortune. In a culture where these things are disvalued, he may go to Washington instead.
+
 - 
