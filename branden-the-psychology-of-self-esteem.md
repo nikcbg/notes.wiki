@@ -308,4 +308,13 @@ not objective reality, as his ultimate psycho-epistemological frame of reference
 
 - In a culture where initiative, ambition, and business ability are held as values, he may enter business and perhaps function productively; he may even succeed in making a fortune. In a culture where these things are disvalued, he may go to Washington instead.
 
+- One can manipulate uncertainty and self-doubt; one cannot manipulate self-esteem.
+
+- Faced with the question, "How am I to make my existence endurable?"—the Power-seeking social metaphysician seeks the answer in aggressive and destructive action aimed at the external object of his fear: other people.
+
+-------------------------------------------------------------------------------------------------------------
+### Self-Esteem and Romantic Love
+
+- The two sources of greatest potential happiness for man are productive work and romantic (sexual) love.
+
 - 
