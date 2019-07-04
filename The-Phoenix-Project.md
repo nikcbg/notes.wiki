@@ -1,6 +1,6 @@
 ### First Wave
 
-- WIP - or work in process, the “silent killer". Inability to control WIP is one of the root causes for chronic due-date problems and quality issues.
+- WIP - work in process, the “silent killer". Inability to control WIP is one of the root causes for chronic due-date problems and quality issues.
 - visually manage WIP so everyone can see it
 
 - business projects
