@@ -317,4 +317,6 @@ not objective reality, as his ultimate psycho-epistemological frame of reference
 
 - The two sources of greatest potential happiness for man are productive work and romantic (sexual) love.
 
+- Everyone is aware, introspectively, of the desire for companionship, for someone to talk to, to be with, to feel understood by, to share important experiences with—the desire for emotional closeness with another human being. What is the nature of the psychological need that generates this desire?
+
 - 
