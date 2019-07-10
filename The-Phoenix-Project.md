@@ -1,4 +1,4 @@
-### First Wave
+### First Way
 
 - WIP - work in process, the “silent killer". Inability to control WIP is one of the root causes for chronic due-date problems and quality issues.
 - visually manage WIP so everyone can see it
@@ -14,3 +14,8 @@
   - subordinate the constraint - set the tempo of work according to the constraint 
   - 
   - 
+- "technical debt" - it comes from making short-cuts but they make sense only in short run. Technical debt needs to be paid off otherwise the organization will be paying interest in the form of unplanned work.
+
+- learn how to say no 
+
+- 
