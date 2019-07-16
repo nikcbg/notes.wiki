@@ -319,4 +319,26 @@ not objective reality, as his ultimate psycho-epistemological frame of reference
 
 - Everyone is aware, introspectively, of the desire for companionship, for someone to talk to, to be with, to feel understood by, to share important experiences with—the desire for emotional closeness with another human being. What is the nature of the psychological need that generates this desire?
 
+- A psychologically healthy man does not depend on others for his self-esteem; he expects others to perceive his
+value, not to create it. Unlike the social metaphysician, he does not desire approval indiscriminately or for its own sake; the admiration of others is of value and importance to him only if he respects the standards by which others judge him and only if the admiration is directed at qualities which he himself regards as admirable. If other men give authentic evidence of understanding and appreciating him, they rise in his estimation; his estimate of himself does not change. He desires the experience of living in a rational and just social environment, where the responses he elicits from other men are logically related to his own virtues and achievements. He knows the truth about his own character and actions, conceptually; he wants to experience it, perceptually, through and by means of its consequences in persons who share his values.
+
+- As for social metaphysicians, it is not visibility they seek from others, but identity (plus the kind of pseudo-visibility indicated above).
+
+- If a man wishes to be authentically visible to others, he must be willing to be visible to himself.
+
+- When a man of self-esteem meets a person for the first time, his primary concern is not, "What does he think of
+me?"—but rather, "What do I think of him?" His primary concern, necessarily, is with his own judgment and
+evaluation of the facts that confront him.
+
+- But there is one relationship which is unique in the depth and comprehensiveness of the visibility it entails:
+romantic love.
+
+- Thus, sex is the ultimate form in which man experiences perceptually that he is good and that life is good.
+
+- In sex, man escapes from any malevolent feeling of life's futility or drudgery, of his own senseless servitude
+to incomprehensible ends, which, unfortunately, most men experience too often. Thus, sex is the highest form of
+selfishness in the noblest sense of that word.
+
+- In the act of sex, the participants experience a unique and intense form of self-awareness—a self-awareness that is generated both by the sex act itself and by the verbal-emotional-physical interaction between them.
+
 - 
