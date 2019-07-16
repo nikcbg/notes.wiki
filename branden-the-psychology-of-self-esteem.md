@@ -433,7 +433,9 @@ of cognition and evaluation. Just as rational thinking encourages the formation 
 
 - A person's view and estimate of himself—his self-concept and self-evaluation—are, as we have seen, the vital
 center of his psychology: they are the motor of his behavior. In attempting to understand his patient's problems and to help solve them, the psychotherapist must constantly relate psycho-epistemological and motivational (or
-emotional) disorders to the nature of the patient's sel### Self-Esteem and Romantic Love
+emotional) disorders to the nature of the patient's self-esteem.
+
+### Self-Esteem and Romantic Love
 
 - The two sources of greatest potential happiness for man are productive work and romantic (sexual) love.
 
@@ -461,7 +463,15 @@ selfishness in the noblest sense of that word.
 
 - In the act of sex, the participants experience a unique and intense form of self-awareness—a self-awareness that is generated both by the sex act itself and by the verbal-emotional-physical interaction between them.
 
-- f-esteem.
+### Psychotherapy
+
+- Psychotherapy is the treatment of mental disorders by psychological means.
+
+- When interviewing a new patient, it is my policy to tell him the following, in effect: "I see psychotherapy as
+involving three elements or forces. There is I, the psychotherapist. There is the 'you' who has a psychological
+problem. There is the 'you' who is rational enough to recognize the existence of the problem and to want to conquer it. Psychotherapy is an alliance of the therapist with the rational 'you'—against the 'you' who has the problem."
+
+- One of the first and crucially important facts a patient must learn, when he enters therapy, is the relationship between his mind and his emotions. Commonly, he suffers from the feeling that his painful emotions are incomprehensible; he feels like an impenetrable mystery to himself. Therefore, one of the therapist's first tasks is to help the patient to understand that his problems are solvable, that his emotions have intelligible causes. If the patient is led to understand the relation that exists between his emotions and his values (and between his values and his thinking or non-thinking), this understanding (even if, initially, it is only generalized and abstract) can be highly therapeutic. It can give him confidence that his problems can be solved.
 
 - Is a patient's understanding of the nature and origins of his problems all that is required to produce a cure? The answer is: No, it is not all that is required; it is essential, but it is only a first step.
 
