@@ -313,32 +313,132 @@ not objective reality, as his ultimate psycho-epistemological frame of reference
 - Faced with the question, "How am I to make my existence endurable?"—the Power-seeking social metaphysician seeks the answer in aggressive and destructive action aimed at the external object of his fear: other people.
 
 -------------------------------------------------------------------------------------------------------------
+### Pathological Anxiety: A Crisis of Self-Esteem
+
+- There is no object of fear more terrifying to man than fear itself—and no fear more terrifying than that for which he knows no object.
+
+- Pathological anxiety is a state of dread experienced in the absence of any actual or impending, objectively
+perceivable threat.
+
+- Pathological or subjective anxiety does not always appear in an intense or violent form. Many of its victims know
+it, not as an acute attack of panic or as a chronic sense of dread, but only as an occasional uneasiness, a diffuse sense of nervousness and apprehension, coming and going unpredictably, pursuing some incomprehensible pattern of its own. It can exist on a continuum from faint discomfort to an experience of such agony that many who have known it have sworn they would sooner die than undergo it a second time.
+
+- It is generally recognized by clinical psychologists and psychiatrists that pathological anxiety is the central and
+basic problem with which they must deal in psychotherapy—the symptom underlying the patient's other symptoms.
+Sometimes, the other symptoms represent direct physical consequences of anxiety, such as headaches, choking
+sensations, heart palpitations, intestinal ailments, dizziness, trembling, nausea, excessive perspiration, insomnia, painful bodily tensions, and chronic fatigue. Sometimes, they represent defenses against anxiety, such as hysterical paralyses, obsessions, compulsions, and passive depression. But in all cases anxiety is the motor of neurosis.
+
+- When a person suffers from this metaphysical kind of dread, the cause does not lie in the external world; it lies within himself. It is not something that reality has done to him; it is something he has done to himself. He carries the threat and danger within his own consciousness.
+
+- Confidence in oneself, as a basic attitude, is confidence in the efficacy of one's consciousness. Pathological anxiety is the antipode of this state. It is nature's alarm signal, warning a man that he is in an improper psychological condition, that his relationship to reality is wrong; it is his mind's cry of inefficacy and loss of control. It is a crisis of self-esteem.
+
+- Behind a fear which is experienced as metaphysical lies a disaster which is psycho-epistemological—a failure or
+default in the proper functioning of a man's consciousness.
+
+- Whenever a man feels fear, any kind of fear, his response reflects an estimate of some danger to him, i.e., some threat to his values. What is the value being threatened in the case of pathological anxiety? It is the sufferer's ego.
+
+- A man's ego is his mind, his faculty of awareness, his ability to think—the faculty that perceives reality, preserves the inner continuity of his own existence, and generates his sense of personal identity. "Ego" and "mind" denote the same act of reality, the same attribute of man; the difference in the use of these terms pertains to an issue of perspective: I use the term "ego" to designate man's power of awareness as he experiences it.
+
+- Any threat to a man's ego—anything which he experiences as a danger to his mind's efficacy and control—is a
+potential source of pathological anxiety. The pain of this anxiety is the most terrible that man can know—because
+the value at stake is, necessarily, the most crucial of all his values.
+
+- If, in order to escape emotions and desires which he experiences as threatening to his self-esteem or equilibrium, a man resorts to repression, if he institutes mental blocks that forbid him to know the nature of his own feelings, he does not solve his problem; he merely creates a worse one. He subverts his power of introspection and his ability to think about his problems. And he is left with the sense that somewhere within him he harbors a dangerous enemy whom he can neither face nor escape—an enemy whom he has sought to defeat by blinding himself.
+
+- The problem of anxiety is psychological, not metaphysical.
+
+- One of the worst consequences of pathological anxiety is its destructive impact on the objectivity and clarity of a man's thinking.
+
+- When a man doubts the efficacy of his mind, his tendency is to surrender to the guidance of his emotions—since
+they appear to possess a certainty and authority that his intellect lacks.
+
+- This is the form in which a man experiences
+the process of subordinating the objective to the subjective. His emotions are not a substitute for rational cognition at any time, but they are never a less reliable guide than in the midst of an anxiety state.
+
+- Depression, like anxiety, can be normal or pathological. Anxiety is a response to the threatened destruction or loss of a value; depression is a response to the accomplished destruction or loss of a value. Anxiety is anticipatory, it is directed to the future; depression is directed to the past.
+
+- To regain his mental health, the depressed person must be willing to experience anxiety—must be willing to
+relinquish the "comfort" of despair and to confront his anxiety-provoking conflicts, in order to resolve them and
+move forward.
+
+- Anxiety is still a sign of life—of conflict and struggle—therefore, of possible victory. But depression is resignation to defeat. 
+
+- Anxiety and guilt are painful, and disruptive of clear, objective thinking; and the psychotherapist strives to free his patient of their grip—just as the physician strives to free his patient of physical pain. But just as physical pain has a crucial survival-value, warning a man that his body is in danger—so anxiety and guilt have the same survival-value, and perform the same function, for man's mind and person.
+
+- A man need not have solved his every psychological problem before he can be free of anxiety and guilt. But it is necessary that he correct the base of his problems: the policy of permitting some other considerations to take
+precedence over his perception of the facts of reality. The determination to face his problems, to look at reality—to restore his ego to its proper function as a tool of cognition—is the essential first step in the process by which a man sets himself free of fear and guilt. If and to the extent that this determination is maintained and implemented, psychological liberation will follow.
+
+--------------------------------------------------------------------------------------------------------
+### Social Metaphysics
+
+- A man's "I," his ego, his deepest self, is his faculty of awareness, his capacity to think. Across his lifetime, a man's knowledge grows, his convictions may change, his emotions come and go; but that which knows, judges, and feels—that is the changeless constant within him.
+
+- A strong sense of personal identity is the product of two things: a policy of independent thinking—and the
+possession of an integrated set of values. Since it is his values that determine a man's emotions and goals, and give direction and meaning to his life, a man experiences his values as an extension of himself, as an integral part of his identity, as crucial to that which makes him himself.
+
+- Thinking requires an effort; thinking is mental work.
+
+- The evaluative errors that men make affect them personally far more often—and far more devastatingly—than do most of their cognitive errors.
+
+- Men can learn from one another, but they cannot share the act of thinking; it is an individual, solitary process, not a social one.
+
+- There is no escape from the facts of reality, no escape from man's nature or the manner of survival his nature
+requires. Every living species that possesses awareness can survive only by the guidance of its consciousness; that is the role and function of consciousness in a living organism. If (in effect) a person rejects his distinctive form of consciousness, if he decides that thinking is too much effort and/or that choosing the values needed to guide his actions is too frightening a responsibility—then, if he wants to survive and to function in the world, he can do so only by means of the minds of others: by means of their conclusions, their judgments, their values.
+
+- A man of self-esteem and sovereign consciousness deals with reality, with nature, with an objective universe of
+facts; he holds his mind as his tool of survival and develops his ability to think.
+
+- Social metaphysics is the psychological syndrome that characterizes a person who holds the minds of other men,
+not objective reality, as his ultimate psycho-epistemological frame of reference.
+
+- In a culture where initiative, ambition, and business ability are held as values, he may enter business and perhaps function productively; he may even succeed in making a fortune. In a culture where these things are disvalued, he may go to Washington instead.
+
+- One can manipulate uncertainty and self-doubt; one cannot manipulate self-esteem.
+
+- Faced with the question, "How am I to make my existence endurable?"—the Power-seeking social metaphysician seeks the answer in aggressive and destructive action aimed at the external object of his fear: other people.
+
+-------------------------------------------------------------------------------------------------------------
 ### Self-Esteem and Romantic Love
 
 - The two sources of greatest potential happiness for man are productive work and romantic (sexual) love.
 
 - Everyone is aware, introspectively, of the desire for companionship, for someone to talk to, to be with, to feel understood by, to share important experiences with—the desire for emotional closeness with another human being. What is the nature of the psychological need that generates this desire?
 
-- A psychologically healthy man does not depend on others for his self-esteem; he expects others to perceive his
-value, not to create it. Unlike the social metaphysician, he does not desire approval indiscriminately or for its own sake; the admiration of others is of value and importance to him only if he respects the standards by which others judge him and only if the admiration is directed at qualities which he himself regards as admirable. If other men give authentic evidence of understanding and appreciating him, they rise in his estimation; his estimate of himself does not change. He desires the experience of living in a rational and just social environment, where the responses he elicits from other men are logically related to his own virtues and achievements. He knows the truth about his own character and actions, conceptually; he wants to experience it, perceptually, through and by means of its consequences in persons who share his values.
+- It is a fact of reality that success is not automatically guaranteed to a man, not only in the pursuit of knowledge, but in the pursuit of any value. A young person comes to realize, implicitly or explicitly, that life involves a process of struggle, and struggle entails the possibility of failure and defeat. He may respond assertively and eagerly to the challenges of existence. Or he may tend to withdraw from them, regarding the necessity of struggle and the uncertainty of success as, in effect, a metaphysical tragedy.
 
-- As for social metaphysicians, it is not visibility they seek from others, but identity (plus the kind of pseudo-visibility indicated above).
+- Regardless, however, of whether a romantic relationship is healthy or neurotic (or both in part), the key to
+understanding that relationship is through an understanding of the participants' sense of life, and of the unique self-experience which the relationship affords them.
 
-- If a man wishes to be authentically visible to others, he must be willing to be visible to himself.
+- If a person wishes to identify the ultimate grounds of his romantic feeling for another human being, the questions to ask and answer are:
+What does this relationship make me feel about myself? What is the distinctive nature of the self-experience it
+produces in me? And why ? What attitudes, characteristics, and actions of the person I love are essential in giving me this experience?
 
-- When a man of self-esteem meets a person for the first time, his primary concern is not, "What does he think of
-me?"—but rather, "What do I think of him?" His primary concern, necessarily, is with his own judgment and
-evaluation of the facts that confront him.
+- The answers to these questions will tell a person a great deal, not only about the nature of his romantic feeling, but also about the nature of his self-esteem and about his deepest image of himself.
 
-- But there is one relationship which is unique in the depth and comprehensiveness of the visibility it entails:
-romantic love.
+--------------------------------------------------------------------------------------------------------------
+### Psychotherapy
 
-- Thus, sex is the ultimate form in which man experiences perceptually that he is good and that life is good.
+- Psychotherapy is the treatment of mental disorders by psychological means.
 
-- In sex, man escapes from any malevolent feeling of life's futility or drudgery, of his own senseless servitude
-to incomprehensible ends, which, unfortunately, most men experience too often. Thus, sex is the highest form of
-selfishness in the noblest sense of that word.
+- When interviewing a new patient, it is my policy to tell him the following, in effect: "I see psychotherapy as
+involving three elements or forces. There is I, the psychotherapist. There is the 'you' who has a psychological
+problem. There is the 'you' who is rational enough to recognize the existence of the problem and to want to conquer it. Psychotherapy is an alliance of the therapist with the rational 'you'—against the 'you' who has the problem."
 
-- In the act of sex, the participants experience a unique and intense form of self-awareness—a self-awareness that is generated both by the sex act itself and by the verbal-emotional-physical interaction between them.
+- Thus the patient is required to maintain a highly active role in the process of his own treatment; he is required to become, in effect, a co-psychotherapist. He is not indulged in the delusion that he can be cured while maintaining an attitude of mental passivity (the same passivity, in most cases, that was a crucial cause of his neurosis).
+
+- One of the first and crucially important facts a patient must learn, when he enters therapy, is the relationship between his mind and his emotions. Commonly, he suffers from the feeling that his painful emotions are incomprehensible; he feels like an impenetrable mystery to himself. Therefore, one of the therapist's first tasks is to help the patient to understand that his problems are solvable, that his emotions have intelligible causes. If the patient is led to understand the relation that exists between his emotions and his values (and between his values and his thinking or non-thinking), this understanding (even if, initially, it is only generalized and abstract) can be highly therapeutic. It can give him confidence that his problems can be solved.
+
+- A relationship of reciprocal causation exists between the spheres
+of cognition and evaluation. Just as rational thinking encourages the formation of rational values, and the formation of rational values encourages rational thinking—so unhealthy thinking tends to result in unhealthy values, and unhealthy values tend to result in unhealthy thinking.
+
+- A person's view and estimate of himself—his self-concept and self-evaluation—are, as we have seen, the vital
+center of his psychology: they are the motor of his behavior. In attempting to understand his patient's problems and to help solve them, the psychotherapist must constantly relate psycho-epistemological and motivational (or
+emotional) disorders to the nature of the patient's self-esteem.
+
+- Is a patient's understanding of the nature and origins of his problems all that is required to produce a cure? The answer is: No, it is not all that is required; it is essential, but it is only a first step.
+
+- Central to the science of psychology is the issue or problem of motivation. The key to motivation lies, as we have seen, in the realm of values. Within the context of his inherent needs and capacities as a specific kind of living organism, it is a man's premises—specifically his value—premises—that determine his actions and emotions.
+
+- 
 
 - 
