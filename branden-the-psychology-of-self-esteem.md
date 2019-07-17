@@ -548,3 +548,10 @@ not a sacrificial animal. As a living being, he must exist for his own sake, nei
   - Do not resort to ridicule, humiliation, or physical abuse as a means of controlling them
   - Project that they believe in the child's competence and goodness
 
+- The Six Pillars of Self-Esteem
+ - 1. The Practice of Living Consciously
+ - 2. The Practice of Self-Acceptance
+ - 3. The Practice of Self-Responsibility
+ - 4. The Practice of Self-Assertiveness
+ - 5. The Practice of Living Purposefully
+ - 6. The Practice of Integrity
