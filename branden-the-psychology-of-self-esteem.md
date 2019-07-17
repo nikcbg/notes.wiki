@@ -541,10 +541,10 @@ not a sacrificial animal. As a living being, he must exist for his own sake, nei
 - I define self-esteem as the experience of being competent to cope with the basic challenges of life and of being worthy of happiness. It consists of two components: (1) self-efficacy—confidence in one's ability to think, learn, choose, and make appropriate decisions, and, by extension, to master challenges and manage change—and (2) self- respect—confidence in one's right to be happy and, by extension, confidence that achievement, success, friendship, respect, love, and fulfillment are appropriate for oneself.
 
 - Children who have the best chance of acquiring the foundation for healthy self-esteem tend to have parents who
-• Raise them with love and respect
-• Allow them to experience consistent and benevolent acceptance
-• Give them the supporting structure of reasonable rules and appropriate expectations
-• Do not assail them with contradictions
-• Do not resort to ridicule, humiliation, or physical abuse as a means of controlling them
-• Project that they believe in the child's competence and goodness
+  - Raise them with love and respect
+  - Allow them to experience consistent and benevolent acceptance
+  - Give them the supporting structure of reasonable rules and appropriate expectations
+  - Do not assail them with contradictions
+  - Do not resort to ridicule, humiliation, or physical abuse as a means of controlling them
+  - Project that they believe in the child's competence and goodness
 
