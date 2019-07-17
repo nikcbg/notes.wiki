@@ -543,13 +543,7 @@ not a sacrificial animal. As a living being, he must exist for his own sake, nei
 - Children who have the best chance of acquiring the foundation for healthy self-esteem tend to have parents who
   - Raise them with love and respect
   - Allow them to experience consistent and benevolent acceptance
-  - Give them the supportThe Six Pillars of Self-Esteem
-1. The Practice of Living Consciously
-2. The Practice of Self-Acceptance
-3. The Practice of Self-Responsibility
-4. The Practice of Self-Assertiveness
-5. The Practice of Living Purposefully
-6. The Practice of Integritying structure of reasonable rules and appropriate expectations
+  - Give them the supporting structure of reasonable rules and appropriate expectations
   - Do not assail them with contradictions
   - Do not resort to ridicule, humiliation, or physical abuse as a means of controlling them
   - Project that they believe in the child's competence and goodness
@@ -561,3 +555,7 @@ not a sacrificial animal. As a living being, he must exist for his own sake, nei
   4. The Practice of Self-Assertiveness
   5. The Practice of Living Purposefully
   6. The Practice of Integrity
+
+- All of us have more knowledge than we normally are aware of; we have more wisdom than we use and more potential than is typically displayed in our behavior.
+
+- 
