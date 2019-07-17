@@ -477,6 +477,74 @@ problem. There is the 'you' who is rational enough to recognize the existence of
 
 - Central to the science of psychology is the issue or problem of motivation. The key to motivation lies, as we have seen, in the realm of values. Within the context of his inherent needs and capacities as a specific kind of living organism, it is a man's premises—specifically his value—premises—that determine his actions and emotions.
 
-- 
+- A code of ethics or morality is a code of values to guide one's choices and actions.
 
-- 
+- Given the appropriate conditions, the appropriate physical environment, all living organisms—with one exception—are set by their nature to originate automatically the actions required to sustain their survival. The exception is man.
+
+- Man, like a plant or an animal, must act in order to live; man, like a plant or an animal, must gain the values his life requires. But man does not act and function by automatic chemical reactions or by automatic sensory reactions; there is no physical environment on earth in which man could survive by the guidance of nothing but his involuntary sensations. And man is born without innate ideas; having no innate knowledge of what is true or false, he can have no innate knowledge of what is good for him or evil. Man has no automatic means of survival.
+
+- Man's basic means of survival is his mind, his capacity to reason. " Reason is the faculty that identifies and
+integrates the material provided by man's senses."
+
+- For man, survival is a question—a problem to be solved. The perceptual level of his consciousness—the level of
+passive sensory awareness, which he shares with animals—is inadequate to solve it. To remain alive, man must think—which means: he must exercise the faculty which he alone, of all living species, possesses: the faculty of abstractions, of conceptualizing. The conceptual level of consciousness is the human level, the level required for man's survival. It is upon his ability to think that man's life depends.
+
+- Reason does not work automatically; thinking is not a mechanical process; the connections of logic are not made by instinct.
+
+- The function of your stomach, lungs or heart is automatic; the function of your mind is not.
+
+- You are not free to escape from your nature, from the fact that reason is your means of survival—so that for you, who are a human being, the question "to be or not to be" is the question "to think or not to think."
+
+- Man needs a moral code in order to live; that is the purpose of morality—for every man as an individual.
+
+- To live, man must think, he must act, he must produce the values his life requires. This, metaphysically, is the human mode of existence.
+
+- Evasion, the refusal to think, the willful rejection of reason, the willful suspension of consciousness, the willful defiance of reality, is man's basic vice—the source of all his evils.
+
+- Man's life depends on thinking, not on acting blindly; on achievement, not on destruction; nothing can change that fact. 
+
+- Mindlessness, passivity, parasitism, brutality are not and cannot be principles of survival; they are merely the policy of those who do not wish to face the issue of survival.
+
+- To live, man must hold three things as the supreme and ruling values of his life: Reason—Purpose—Self-esteem. Reason, as his only tool of knowledge—Purpose, as his choice of the happiness which that tool must proceed to achieve—Self-esteem, as his inviolate certainty that his mind is competent to think and his person is worthy of happiness, which means: is worthy of living.
+
+- What are the major virtues man's survival requires, according to the Objectivist ethics? Rationality Independence—Honesty—Integrity—Justice—Productiveness—Pride.
+
+- Rationality is the unreserved commitment to the perception of reality, to the acceptance of reason as an absolute, as one's only guide of knowledge, values, and action. 
+
+- Independence is reliance upon one's own mind and judgment, the acceptance of intellectual responsibility for one's own existence. 
+
+- Honesty is the refusal to seek values by faking reality, by evading the distinction between the real and the unreal. 
+
+- Integrity is loyalty in action to the judgment of one's consciousness. 
+
+- Justice is the practice of identifying men for what they are, and treating them accordingly—of rewarding the actions and traits of character in men which are pro-life and condemning those which are anti-life. 
+
+- Productiveness is the act of supporting one's existence by translating one's thought into reality, of setting one's goals and working for their achievement, of bringing knowledge or goods into existence. 
+
+- Pride is moral ambitiousness, the dedication to achieving one's highest potential, in one's character and in one's life—and the refusal to be sacrificial fodder for the goals of others.
+
+- The Objectivist ethics holds that man—every man—is an end in himself, not a means to the ends of others. He is
+not a sacrificial animal. As a living being, he must exist for his own sake, neither sacrificing himself to others not sacrificing others to himself. The achievement of his own happiness is man's highest moral purpose.
+
+- There is only one reality—the reality knowable to reason. And if man does not choose to perceive it, there is nothing else for him to perceive; if it is not of this world that he is conscious, then he is not conscious at all.
+
+- Intellectual pride is not—as the mystics imply it to be—a pretense at omniscience or infallibility. On the contrary, precisely because man must struggle for knowledge, precisely because the pursuit of knowledge requires an effort, the men who assume this responsibility properly feel pride.
+
+- motivation + hard work = satisfaction
+
+- Pride has to be earned; it is the reward of effort and achievement; but to gain the virtue of humility, one has only to abstain from thinking—nothing else is demanded—and one will feel humble quickly enough.
+
+- A sacrifice means the surrender of a higher value in favor of a lower value or of a non-value. If one gives up that which one does not value in order to obtain that which one does value—or if one gives up a lesser value in order to obtain a greater one—this is not a sacrifice, but a gain.
+
+- Obviously, patients do not normally die from a deficiency of self-esteem (although sometimes they do, as in suicide or other forms of self-destruction), but the extent of that deficiency is the extent of their inability to live. That ability or inability is measured in terms of a man's capacity to optimize his intellectual and creative potential, to translate that potential into productive achievement, to function effectively and unimpededly on the emotional as well as on the intellectual level, to love and to give objective expression to his love, to explore the challenges and reap the rewards that human existence offers to man.
+
+- I define self-esteem as the experience of being competent to cope with the basic challenges of life and of being worthy of happiness. It consists of two components: (1) self-efficacy—confidence in one's ability to think, learn, choose, and make appropriate decisions, and, by extension, to master challenges and manage change—and (2) self- respect—confidence in one's right to be happy and, by extension, confidence that achievement, success, friendship, respect, love, and fulfillment are appropriate for oneself.
+
+- Children who have the best chance of acquiring the foundation for healthy self-esteem tend to have parents who
+• Raise them with love and respect
+• Allow them to experience consistent and benevolent acceptance
+• Give them the supporting structure of reasonable rules and appropriate expectations
+• Do not assail them with contradictions
+• Do not resort to ridicule, humiliation, or physical abuse as a means of controlling them
+• Project that they believe in the child's competence and goodness
+
