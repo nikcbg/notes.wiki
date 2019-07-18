@@ -95,5 +95,3 @@
 - IT executives needs to play the role of Chief Change Management Officer(CCMO) 
 
 --------------------------------------------------------------------------------------------------------------
-### Chapter 12
-- 
