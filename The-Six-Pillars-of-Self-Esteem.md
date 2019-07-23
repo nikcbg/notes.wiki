@@ -8,3 +8,28 @@
 ---------------------------------------------------------------------------------------------------------------
 ### PART I: Self-Esteem:Basic Principles
 ### Chapter 1: Self-Esteem: The Immune System of Consciousness
+
+- Self-esteem is:
+   - confidence in our ability to think, confidence in our ability to cope with the basic challenges of life
+   - confidence in our right to be successful and happy, the feeling of being worthy, deserving, entitled to assert our needs and wants, achieve our values, and enjoy the fruits of our efforts.
+- To trust one's mind and to know that one is worthy of happiness is the essence of self-esteem.
+- There is a continuous feedback loop between our actions in the world and our self-esteem, the level of our self-esteem influences how we act, and how we act influences the level of our self-esteem.
+- Healthy self-esteem correlates with rationality, realism, intuitiveness, creativity, independence, flexibility, ability to manage change, willingness to admit (and correct) mistakes, benevolence, and cooperativeness.
+- Poor self-esteem correlates with irrationality, blindness to reality, rigidity, fear of the new and unfamiliar, inappropriate conformity or inappropriate rebelliousness, defensiveness, overcompliant or overcontrolling behavior, and fear of or hostility toward others.
+- The more solid our self-esteem, the better equipped we are to cope with troubles that arise in our personal lives or in our careers; the quicker we are to pick ourselves up after a fall; the more energy we have to begin anew. (An extraordinarily high number of successful entrepreneurs have two or more bankruptcies in their past; failure did not stop them.)
+- We tend to feel most comfortable, most "at home," with persons whose self-esteem level resembles our own.
+- There is no greater barrier to romantic happiness than the fear that I am undeserving of love and that my destiny is to be hurt.
+- If you love me, obviously you are not good enough for me. Only someone who will reject me is an acceptable object of my devotion.
+- Once again we observe the basic pattern of self-destruction: If I "know" my fate is to be unhappy, I must not allow reality to confuse me with happiness.
+- It is not I who must adjust to reality, but reality that must adjust to me and to my "knowledge" of the way things are and are meant to be.
+- What Is required for many of us, paradoxical though it may sound, Is the courage to tolerate happiness without self-sabotage.
+- It would be hard to name a more certain sign of poor self-esteem than the need to perceive some other group as inferior.
+- 
+
+
+
+
+
+
+
+
