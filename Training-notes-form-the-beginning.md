@@ -52,18 +52,6 @@ git commit -m file1
 git remote -v
 git push original master
 
---------------------------------------------------------------------------------------------------------
-
-git clone git@github.com:usrname/test2.git  
-nikolay@HP:~/Downloads/test2$ git checkout -b newbranch2
-nikolay@HP:~/Downloads/test2$ touch file3
-nikolay@HP:~/Downloads/test2$ git add file3
-nikolay@HP:~/Downloads/test2$ git commit -m file3
-nikolay@HP:~/Downloads/test2$ git config --global user.email "email"
-nikolay@HP:~/Downloads/test2$ git config --global user.name "usrname"
-nikolay@HP:~/Downloads/test2$ git remote -v
-nikolay@HP:~/Downloads/test2$ git push origin newbranch2
-
 ----------------------------------------------------------------------------------------------------------
 
 create repository     public- initialize public with mit license 
