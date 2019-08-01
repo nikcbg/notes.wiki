@@ -31,6 +31,7 @@ simplicity is choice
 simplify the problem before you start 
 
 -----------------------------------------------------------------------------------------------------------------
+
 ssh-keygen -t rsa     create ssh key, permission 0700 
 cat ~/.ssh/id_rsa.pub     displays public key 
 
@@ -39,7 +40,9 @@ ls
 cat id_rsa.pub
 
 in unix/linux there is no file extensions, it is used for reading/explaining for person 
+
 -----------------------------------------------------------------------------------------------------------------
+
 sudo cat /home/nikolay/.ssh/id_rsa.pub
 git clone git@github.com:usrname/test1.git
 git checkout -b newbranch
@@ -48,7 +51,9 @@ git add file1
 git commit -m file1
 git remote -v
 git push original master
+
 --------------------------------------------------------------------------------------------------------
+
 git clone git@github.com:usrname/test2.git  
 nikolay@HP:~/Downloads/test2$ git checkout -b newbranch2
 nikolay@HP:~/Downloads/test2$ touch file3
@@ -58,22 +63,30 @@ nikolay@HP:~/Downloads/test2$ git config --global user.email "email"
 nikolay@HP:~/Downloads/test2$ git config --global user.name "usrname"
 nikolay@HP:~/Downloads/test2$ git remote -v
 nikolay@HP:~/Downloads/test2$ git push origin newbranch2
+
 ----------------------------------------------------------------------------------------------------------
+
 create repository     public- initialize public with mit license 
 need to go to travis to test the code 
 every time you do change in github     travis will check the change for errors 
 never do changes on master repository, you need to create new branch for every change 
+
 ------------------------------------------------------------------------------------------------------------
+
 travis-ci.org     continuous interrogation, test code before it is pushed to production 
 
 read about .yml extension 
 get familiar with bash syntax - need to read 
+
 --------------------------------------------------------------------------------------------------------------- 
+
 repo 
 change pull request
 enable new repo in travis
 create pull request add min configuration file that always pass
+
 -----------------------------------------------------------------------------------------------------------------
+
 the best GitHub Workflow
 
 1. user/repo master     readme and license,never change master, always create new branch(create new file)
@@ -88,7 +101,9 @@ echo hello,
 commit directly to the f-addHello.sh branch option, 
 commit new, 
 creating new file test.sh, 
+
 -----------------------------------------------------------------------------------------------------------------
+
 ./hello.sh     runs application but we have no permissions so we need to use  bash hello.sh
 bash hello.sh     run application with permission to run 
 
@@ -101,7 +116,9 @@ else,
 echo    BAD test fail   , 
 exit 1, 
 fi
+
 -----------------------------------------------------------------------------------------
+
 exit 0 - c
 exit 1 or other number - 
 $ - in shell want to see the value of a variable 
