@@ -66,3 +66,6 @@
 ### What is github history. 
 
 - `github history` button is for showing details about commits in a branch. 
+
+-------------------------------------------------------------------------------------------------------------
+git push -u - pushes only changes done to a file 
