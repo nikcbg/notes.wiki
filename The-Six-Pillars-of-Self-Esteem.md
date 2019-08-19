@@ -24,12 +24,19 @@
 - It is not I who must adjust to reality, but reality that must adjust to me and to my "knowledge" of the way things are and are meant to be.
 - What Is required for many of us, paradoxical though it may sound, Is the courage to tolerate happiness without self-sabotage.
 - It would be hard to name a more certain sign of poor self-esteem than the need to perceive some other group as inferior.
+- Self-esteem-high or low-tends to be a generator of self-fulfilling prophecies.
+- It is poor self-esteem that places us in an adversarial relationship to our well-being.
+- To say that self-esteem is a need is to say:
+    - That it makes an essential contribution to the life process .
+    - That it is indispensable to normal and healthy development.
+    - That it has survival value.
+- An inadequate self-esteem may reveal itself in a bad choice of mate, a marriage that brings only frustration, a career that never goes anywhere, aspirations that are somehow always sabotaged, promising ideas that die stillborn, a mysterious inability to enjoy successes, destructive eating and living habits, dreams that are never fulfilled, chronic anxiety or depression, persistently low resistance to illness, over dependence on drugs, an insatiable hunger for love and approval, children who learn nothing of self-respect or the joy of being.
+- Negatives have more power over us than positives. If we do not believe in ourselves-neither in our efficacy nor in our goodness-the universe is a frightening place.
+- High-self-esteem people can surely be knocked down by an excess of troubles, but they are quicker to Pick themselves up again.
+- Just as a healthy immune system does not guarantee that one will never become ill, but makes one less vulnerable to disease and better equipped to overcome it, so a healthy self-esteem does not guarantee that one will never suffer anxiety or depression in the face of life's difficulties, but makes one less susceptible and better equipped to cope, rebound, and transcend.
+- Insecure men, for instance, often feel more insecure in the presence of self-confident women.
+- The sad truth is, whoever is successful in this world runs the risk of being a target. People of low achievement often envy and resent people of high achievement. Those who are unhappy often envy and resent those who are happy.
+- Self-esteem is not a substitute for a roof over one's head or food in one's stomach, but it increases the likelihood that one will find a way to meet such needs.
+- We have reached a moment in history when self- esteem, which has always been a supremely important psychological need, has also become a supremely important economic need.
+- The greater the number of choices and decisions we need to make at a conscious level, the more urgent our need for self-esteem.
 - 
-
-
-
-
-
-
-
-
