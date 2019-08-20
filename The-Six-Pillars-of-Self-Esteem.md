@@ -39,4 +39,22 @@
 - Self-esteem is not a substitute for a roof over one's head or food in one's stomach, but it increases the likelihood that one will find a way to meet such needs.
 - We have reached a moment in history when self- esteem, which has always been a supremely important psychological need, has also become a supremely important economic need.
 - The greater the number of choices and decisions we need to make at a conscious level, the more urgent our need for self-esteem.
+-----------------------------------------------------------------------------------------------------------------
+### Chapter 2: The Meaning of Self-Esteem
+- Self-esteem has two interrelated components. One is a sense of basic confidence in the face of life's challenges: self-efficacy. The other is a sense of being worthy of happiness: self-respect.
+- Self-efficacy means confidence in the functioning of my mind, in my ability to think, understand, learn, choose, and make decisions; confidence in my ability to understand the facts of reality that fall within the sphere of my interests and needs; self-trust; self-reliance.
+- Self-respect means assurance of my value; an affirmative attitude toward my right to live and to be happy; comfort in appropriately asserting my thoughts, wants, and needs; the feeling that joy and fulfillment are my natural birthright.
+- If an individual felt inadequate to face the challenges of life, if an individual lacked fundamental self-trust, confidence in his or her mind, we would recognize a self-esteem deficiency, no matter what other assets he or she possessed.
+- Self-esteem is the disposition to experience oneself as competent to cope with the basic challenges of life and as worthy of happiness.
+- To have high self-esteem is to feel confidently appropriate to life.
+- The right use of our consciousness is not automatic, is not "wired in" by nature.
+- Mind is more than immediate explicit awareness. It is a complex architecture of structures and processes. It includes more than the verbal, linear, analytic processes popularly if misleadingly described sometimes as "left-brain" activity. It includes the totality of mental life, including the subconscious, the intuitive, the symbolic, all that which sometimes is associated with the "right brain." Mind is all that by means of which we reach out to and apprehend the world.
+- We are the one species that can formulate a vision of what values are worth pursuing and then pursue the opposite.
+- The problem and the challenge is that, although thinking is a necessity of successful existence, we are not programmed to think automatically. We have a choice.
+- The option of thinking or not thinking. This is the root of our freedom and our responsibility.
+- In a world in which the total of human knowledge is doubling about every ten years, our security can rest only on our ability to learn.
+- Self-respect entails the expectation of friendship, love, and happiness as natural, as a result of who we are and what we do.
+- Pride is the emotional reward of achievement. It is not a vice to be overcome but a value to be attained.
+------------------------------------------------------------------------------------------------------------
+### Chapter 3: The Face of Self-Esteem
 - 
