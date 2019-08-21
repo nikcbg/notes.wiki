@@ -50,7 +50,8 @@
 ### LDAP backend authentication method with Vault
 - `assuming you have LDAP server running, every LDAP server authentication with Vault is different`
 - `vault auth enable ldap` - enable LDAP backend to authenticate with Vault 
- ``` vault write auth/ldap/config \
+ ``` 
+   vault write auth/ldap/config \
      url="ldap://localhost" \
      binddn="cn=admin,dc=example,dc=org" \
      userattr="uid" \
