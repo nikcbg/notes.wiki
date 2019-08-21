@@ -50,21 +50,21 @@
 ### LDAP backend authentication method with Vault
 - `assuming you have LDAP server running, every LDAP server authentication with Vault is different`
 - `vault auth enable ldap` - enable LDAP backend to authenticate with Vault 
-- ```vault write auth/ldap/config \
+ ```vault write auth/ldap/config \
      url="ldap://localhost" \
      binddn="cn=admin,dc=example,dc=org" \
      userattr="uid" \
      bindpass='admin' \
      userdn="ou=Users,dc=example,dc=org" \
      groupdn="ou=Groups,dc=example,dc=org" \``` - allow access LDAP server
-- ```path "secret/dev/*" {
+ ```path "secret/dev/*" {
   capabilities = ["create","read","delete","update","list"]
 }
 
 path "secret/admin" {
   capabilities = ["deny"]
 }``` - policy allowing developers to create, read and delete secrets under `secret/admin` path
-- 
+ 
 
 
 
