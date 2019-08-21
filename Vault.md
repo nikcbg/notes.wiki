@@ -31,3 +31,4 @@
 - token - Interact with tokens
 
 ---------------------------------------------------------------------------------------------------------------
+- vault write auth/userpass/users/bgood password=badpassword - written to endpoint `auth/userpass/users/` and created a user `bgood` with a password `badpassword` 
