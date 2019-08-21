@@ -33,10 +33,38 @@
 ---------------------------------------------------------------------------------------------------------------
 ### Userpass backend authentication method with Vault
 
-- `vault auth enable userpass` - method allows users to authenticate with Vault using a username and password combination
+- `vault auth enable userpass` - enable users to authenticate with Vault using a username and password combination
 - `vault write auth/userpass/users/bgood password=badpassword` - written to endpoint `auth/userpass/users/` and created a user `bgood` with a password `badpassword` 
 - `vault login -method=userpass username=bgood` - to authenticate against Vault, specify method of authentication which is `userpass` and specify the username which is `bgood` and enter password when prompted which is `badpassword`
-- `vault token revoke <your_token_here> - revokes token if exists 
+- `vault token revoke <your_token_here>` - revokes token if exists 
 - `vault delete auth/userpass/users/bgood` - deletes user if exists 
 - `vault list auth/userpass/users` - list existing users in the specified path 
 ---------------------------------------------------------------------------------------------------------------
+### GitHub backend authentication method with Vault
+
+- `vault auth enable github` - enable GitHub backend to authenticate with Vault 
+- `vault write auth/github/config organization=<your_github_org_name>` - allow access to GitHub organization 
+- `vault write auth/github/map/teams/default value=default` - default Vault policy for teams in general, assigning default policy to all teams in GitHub.
+- `vault login -method=github token=<your_github_personal_token_here>` - to authenticate Vault with GitHub
+-------------------------------------------------------------------------------------------------------------
+### LDAP backend authentication method with Vault
+- `assuming you have LDAP server running, every LDAP server authentication with Vault is different`
+- `vault auth enable ldap` - enable LDAP backend to authenticate with Vault 
+- ```vault write auth/ldap/config \
+     url="ldap://localhost" \
+     binddn="cn=admin,dc=example,dc=org" \
+     userattr="uid" \
+     bindpass='admin' \
+     userdn="ou=Users,dc=example,dc=org" \
+     groupdn="ou=Groups,dc=example,dc=org" \``` - allow access LDAP server
+- ```path "secret/dev/*" {
+  capabilities = ["create","read","delete","update","list"]
+}
+
+path "secret/admin" {
+  capabilities = ["deny"]
+}``` - policy allowing developers to create, read and delete secrets under `secret/admin` path
+- 
+
+
+
