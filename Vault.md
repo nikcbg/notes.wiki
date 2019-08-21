@@ -31,4 +31,12 @@
 - token - Interact with tokens
 
 ---------------------------------------------------------------------------------------------------------------
-- vault write auth/userpass/users/bgood password=badpassword - written to endpoint `auth/userpass/users/` and created a user `bgood` with a password `badpassword` 
+### Userpass backend authentication method with Vault
+
+- `vault auth enable userpass` - method allows users to authenticate with Vault using a username and password combination
+- `vault write auth/userpass/users/bgood password=badpassword` - written to endpoint `auth/userpass/users/` and created a user `bgood` with a password `badpassword` 
+- `vault login -method=userpass username=bgood` - to authenticate against Vault, specify method of authentication which is `userpass` and specify the username which is `bgood` and enter password when prompted which is `badpassword`
+- `vault token revoke <your_token_here> - revokes token if exists 
+- `vault delete auth/userpass/users/bgood` - deletes user if exists 
+- `vault list auth/userpass/users` - list existing users in the specified path 
+---------------------------------------------------------------------------------------------------------------
