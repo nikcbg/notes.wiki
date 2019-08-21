@@ -57,4 +57,31 @@
 - Pride is the emotional reward of achievement. It is not a vice to be overcome but a value to be attained.
 ------------------------------------------------------------------------------------------------------------
 ### Chapter 3: The Face of Self-Esteem
+- Rationality is the exercise of the integrative function of consciousness-the generation of principles from concrete facts (induction), the application of principles to concrete facts (deduction), and the relating of new knowledge and information to our existing context of knowledge. It is the pursuit of meaning and an understanding of relationships.
+- Realism, in this context the term simply means a respect for facts, a recognition that what is, is, and what is not, is not. No one can feel competent to cope with the challenges of life who does not treat seriously the distinction between the real and the unreal; obliviousness to that distinction is incapacitating.
+- Intuitiveness, very often-especially, for example, in making complex decisions-the number of variables that need to be processed and integrated are far more than the conscious mind can handle. Complex, superrapid integrations can occur beneath conscious awareness and present themselves as "intuitions."
+- Relaxation implies that we are not biding from ourselves and are not at war with who we are.
+- High self-esteem is intrinsically reality oriented.
+- Intuition is significant relative to self-esteem only insofar as it expresses high sensitivity to, and appropriate regard for, internal signals.
+- Creativity. Creative persons listen to and trust their inner signals more than the average. Their minds are less subservient to the belief systems of others, at least in the area of their creativity. They are more self-sufficient. They may learn from others and be inspired by others. But they value their own thoughts and insights more than the average person does
+- Creative people value the productions of their mind.
+- Independence, a practice of thinking for oneself is a natural corollary-both a cause and a consequence-of healthy self-esteem.
+- Flexibility, to be flexible is to be able to respond to change without inappropriate attachments binding one to the past.
+- A mind that trusts itself is light on its feet, unemcumbered by irrelevant attachments, able to respond quickly to novelty because it is open to seeing.
+- Able to manage change, self-esteem does not find change frightening, for the reasons stated in the preceding paragraph. Self-esteem flows with reality; self-doubt fights it.
+- Willingness to admit (and correct) mistakes, a basic characteristic of healthy self-esteem is a strong reality orientation. Facts are a higher priority than beliefs. Truth is a higher value than having been right.
+- Benevolence and cooperativeness, students of child development know that a child who is treated with respect tends to internalize that respect and then treat others with respect-in contrast to a child who is abused, internalizes self-contempt, and grows up reacting to others out of fear and rage.
+--------------------------------------------------------------------------------------------------------------
+### Chapter 4: The Illusion of Self-Esteem
+- When self-esteem is low, we are often manipulated by fear. Fear of reality, to which we feel inadequate. Fear of facts about ourselves-or others-that we have denied, disowned, or repressed. Fear of the collapse of our pretenses. Fear of exposure. Fear of the humiliation of failure and, sometimes, the responsibilities of success. We live more to avoid pain than to experience joy.
+- The danger is that we will become the prisoners of our negative self-image. We allow it to dictate our actions. We define ourselves as mediocre or weak or cowardly or ineffectual and our performance reflects this definition.
+- We are challenged to raise the level of our consciousness the face of emotional resistance.
+- I can project an image of assurance and poise that fools almost everyone and yet secretly tremble with a sense of my inadequacy.
+- Pseudo self-esteem is the illusion of self-efficacy and self-respect without the reality.
+- Self-esteem is an intimate experience; it resides in the core of one's being. It is what I think and feel about myself, not what someone else thinks or feels about me.
+- Innovators and creators are persons who can to a higher degree than average accept the condition of aloneness.
+----------------------------------------------------------------------------------------------------------------
+### PART II: Internal Sources of Self-Esteem
+### Chapter 5: The Focus on Action
+
 - 
