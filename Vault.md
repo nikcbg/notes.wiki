@@ -51,6 +51,18 @@
 - `assuming you have LDAP server running, every LDAP server is different on how it is created, how objects are organized, how it is structured. `
 - `vault auth enable ldap` - enable LDAP backend to authenticate with Vault, allow Vault to talk to your LDAP server 
 - `vault write auth/ldap/config url="ldap://localhost" binddn="cn=admin,dc=example,dc=org" userattr="uid" bindpass='admin' userdn="ou=Users,dc=example,dc=org" groupdn="ou=Groups,dc=example,dc=org"` - allow access to LDAP server, configuration for enabling LDAP authentication
+- `vault policy write dev_policy /path/to/your/policy/and/file_name.hcl` - upload Vault authorization policy to Vault server, allow developers to create, read and delete secrets under `secret/dev` 
+```
+path "secret/dev/*" {
+  capabilities = ["create","read","delete","update","list"]
+}
+
+path "secret/admin" {
+  capabilities = ["deny"]
+}
+```
+
+- `vault policy write admin_policy /path/to/your/policy/and/file_name.hcl` - upload Vault authorization policy to Vault server, allow admins 
 - 
 
 
