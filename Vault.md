@@ -93,4 +93,7 @@ path "secret/admin/*" {
 - `vault token create -policy="dev_policy"` - create authentication token that has `dev` policy attached to it
 - to revoke a token you need to log back in with root token and then revoke the token you want to revoke
 - `vault token revoke -accessor <your_accessor_here>` - to revoke a non root token 
-- 
+- `vault read -wrap-ttl="1h" secret/mysecret` - read secret, request secret in wrapped response, it will generate wrapped token, accessor and ttl value
+----------------------------------------------------------------------------------------------------------------
+### Access Authorization 
+-  
