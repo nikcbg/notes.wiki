@@ -72,7 +72,10 @@ path "secret/admin/*" {
   capabilities = ["create","read","delete","update","list"]
 }
 ```
-
-
+- `vault write auth/ldap/groups/dev policies=dev_policies` - associate the developer policy with the LDAP groups within Vault, so when a developer logs in the dev policy will be associated with the developer login. 
+- `vault write auth/ldap/groups/admin policies=admin_policies` - associate the admin policy with the LDAP groups within Vault, so when an admin logs in the admin policy will be associated with the admin login. 
+- `vault login -method=ldap username=<LDAP_user_name>` - to authenticate (login) Vault with LDAP user
+- `vault kv put secret/dev/foo value=bar` - test write a secret in the dev area on the LDAP server 
+- 
 
  
