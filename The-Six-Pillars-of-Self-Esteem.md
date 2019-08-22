@@ -84,4 +84,5 @@
 ### PART II: Internal Sources of Self-Esteem
 ### Chapter 5: The Focus on Action
 
+- What determines the level of self-esteem is what the individual does.
 - 
