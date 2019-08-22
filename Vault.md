@@ -2,6 +2,7 @@
 
 - `vault server -dev` - command that starts Vault in "dev" mode. This mode is good for experimenting with Vault. `Never, ever run a "dev" mode server in production. It is insecure and will lose data on every restart (since it stores data in-memory). It is only made for development or experimentation.` 
 - `export VAULT_ADDR='http://127.0.0.1:8200'` - before you can execute any commands, you need to set the VAULT_ADDR environment variable. This will configure the Vault client to talk to your "dev" server.The exact command to run it is in the output of the server startup command.
+- `vault login` - login as `root`, will be prompted to enter root token.
 
 ----------------------------------------------------------------------------------------------------------------
 ### Common commands:
@@ -76,6 +77,20 @@ path "secret/admin/*" {
 - `vault write auth/ldap/groups/admin policies=admin_policies` - associate the admin policy with the LDAP groups within Vault, so when an admin logs in the admin policy will be associated with the admin login. 
 - `vault login -method=ldap username=<LDAP_user_name>` - to authenticate (login) Vault with LDAP user
 - `vault kv put secret/dev/foo value=bar` - test write a secret in the dev area on the LDAP server 
+----------------------------------------------------------------------------------------------------------------
+### Vault Tokens
+- Tokens are primary authentication method within Vault 
+- Vault has internal token store where it keeps those tokens. 
+- Tokens can be static (never expires, e.g. root token) or dynamic (expire after certain time, can be renewed)
+- Policies determine what an identity is allowed or not allowed to do 
+- Child tokens can be created from parent tokens
+   - Child token inherits everything from the parent token
+   - Revoking a parent token invalidates all children tokens
+- All non-root tokens have Time-to-Live (TTL) value
+- TTL represents period of validity from creation or last renewal 
+- Root token do not have TTL assigned by default, however you can optionally create root token with TTL
+- When TTL passes, the token is automatically revoked
+- `vault token create -policy="dev_policy"` - create authentication token that has `dev` policy attached to it
+- to revoke a token you need to log back in with root token and then revoke the token you want to revoke
+- `vault token revoke -accessor <your_accessor_here>` - to revoke a non root token 
 - 
-
- 
