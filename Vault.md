@@ -48,16 +48,10 @@
 - `vault login -method=github token=<your_github_personal_token_here>` - to authenticate Vault with GitHub
 -------------------------------------------------------------------------------------------------------------
 ### LDAP backend authentication method with Vault
-- `assuming you have LDAP server running, every LDAP server authentication with Vault is different`
-- `vault auth enable ldap` - enable LDAP backend to authenticate with Vault 
- ``` 
-   vault write auth/ldap/config \
-     url="ldap://localhost" \
-     binddn="cn=admin,dc=example,dc=org" \
-     userattr="uid" \
-     bindpass='admin' \
-     userdn="ou=Users,dc=example,dc=org" \
-     groupdn="ou=Groups,dc=example,dc=org" \``` - allow access LDAP server
+- `assuming you have LDAP server running, every LDAP server is different on how it is created, how objects are organized, how it is structured. `
+- `vault auth enable ldap` - enable LDAP backend to authenticate with Vault, allow Vault to talk to your LDAP server 
+- `vault write auth/ldap/config url="ldap://localhost" binddn="cn=admin,dc=example,dc=org" userattr="uid" bindpass='admin' userdn="ou=Users,dc=example,dc=org" groupdn="ou=Groups,dc=example,dc=org"` - allow access to LDAP server, configuration for enabling LDAP authentication
+- 
 
 
 
