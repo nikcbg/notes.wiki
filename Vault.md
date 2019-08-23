@@ -97,4 +97,10 @@ path "secret/admin/*" {
 ----------------------------------------------------------------------------------------------------------------
 ### Access Authorization 
 - `vault policy write dev-team-policy dev-team-policy.hcl` - upload policy to Vault, `dev-team-policy` - name of your policy, `dev-team-policy.hcl` - file with policy configuration
+- `vault policy write ops-team-policy ops-team-policy.hcl` - upload policy to Vault, `ops-team-policy` - name of your policy, `ops-team-policy.hcl` - file with policy configuration
+- `vault policy list` - list Vault policies 
+- `vault token create -policy=dev-team-policy` - create token for specific policy in this case `dev-team-policy`
+- `vault policy delete dev-team-policy` - delete Vault policy, `dev-team-policy` policy to be deleted, default and root policies cannot be deleted.
+- `vault policy read default` - read Vault policy, in this case reading default Vault policy.
 - 
+-  
