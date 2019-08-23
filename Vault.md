@@ -102,5 +102,6 @@ path "secret/admin/*" {
 - `vault token create -policy=dev-team-policy` - create token for specific policy in this case `dev-team-policy`
 - `vault policy delete dev-team-policy` - delete Vault policy, `dev-team-policy` policy to be deleted, default and root policies cannot be deleted.
 - `vault policy read default` - read Vault policy, in this case reading default Vault policy.
+--------------------------------------------------------------------------------------------------------------
+### Secret Backends
 - 
--  
