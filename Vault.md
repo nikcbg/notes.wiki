@@ -104,4 +104,5 @@ path "secret/admin/*" {
 - `vault policy read default` - read Vault policy, in this case reading default Vault policy.
 --------------------------------------------------------------------------------------------------------------
 ### Secret Backends
-- 
+- secret backend is responsible for generating and storing secrets, it is like a plugin for Vault that generates secrets for external services like databases, AWS etc..
+-  
