@@ -85,4 +85,15 @@
 ### Chapter 5: The Focus on Action
 
 - What determines the level of self-esteem is what the individual does.
-- 
+- And since action in the world is a reflection of action within the mind of the individual, it is the internal processes that are crucial.
+- Research suggests that one of the best ways to have good self-esteem is to have parents who have good self esteem and who model it.
+- We must become what we wish to teach.
+- Here are the six pillars of self-esteem:
+   - The practice of living consciously
+   - The practice of self-acceptance
+   - The practice of self-responsibility
+   - The practice of self-assertiveness
+   - The practice of living purposefully
+   - The practice of personal integrity
+---------------------------------------------------------------------------------------------------------------
+### Chapter 6 The Practice of Living Consciously
