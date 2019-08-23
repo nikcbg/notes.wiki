@@ -96,4 +96,5 @@ path "secret/admin/*" {
 - `vault read -wrap-ttl="1h" secret/mysecret` - read secret, request secret in wrapped response, it will generate wrapped token, accessor and ttl value
 ----------------------------------------------------------------------------------------------------------------
 ### Access Authorization 
--  
+- `vault policy write dev-team-policy dev-team-policy.hcl` - upload policy to Vault, `dev-team-policy` - name of your policy, `dev-team-policy.hcl` - file with policy configuration
+- 
