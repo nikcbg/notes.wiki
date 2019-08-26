@@ -108,4 +108,5 @@ path "secret/admin/*" {
 - AWS secret backend is used to generate AWS access credentials on demand based upon IAM policy that you define.
 - You need to create IAM user that Vault will use to authenticate with AWS.
 - `vault secrets enable aws` - enable AWS secret backend in Vault, mounting AWS backend in Vault
-- `vault write aws/config/root access_key=your_IAM_user_access_key secret_key=your_IAM_user_secret_key` - configure the backend, tell the backend who (user) to login to AWS
+- `vault write aws/config/root access_key=your_IAM_user_access_key secret_key=your_IAM_user_secret_key` - configures the Vault AWS backend, tells the Vault backend who (user) to login to AWS
+-  - create an IAM policy to govern dynamic users, Vault tells AWS to create users when we need them with specific permissions, the IAM policy is assigned to a role in Vault 
