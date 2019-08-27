@@ -155,6 +155,7 @@ ssh username@ipadress - to access remote system over secure shell
 - export VARIABLE - exports variables and its value to shell
 --------------------------------------------------------------------------------------
 
+- sudo find / -name filename - displays file path 
 - locate 'directory name criteria' - searches a local database of files and folders looking for items that match the search criteria 
 - find 'directory name criteria' - search for files in a directory hierarchy
 - whereis 'directory name criteria' - locate the binary, source, and manual page files for a command
