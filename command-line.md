@@ -35,7 +35,7 @@ ssh username@ipadress - to access remote system over secure shell
 - mv hello.sh bin - moves script hello.sh to bin directory 
 - whoami - shows username of currently log in user 
 - echo $LOGNAME - shows username of currently log in user 
-- sudo - 
+- sudo -i - switch to root user in ubuntu
 - su <username> - changes to another user in the system 
 - su root - changes to root user in the system 
 - su -  logs in as root user 
