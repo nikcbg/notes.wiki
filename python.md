@@ -1,4 +1,4 @@
-# python 3.6 
+# python 3.7 
 
 Name | Description | Example/s
 -----|-------------|------------------------------------------------------------------------
@@ -21,8 +21,7 @@ open  't'   | text mode (default)
 open  '+'   | open a disk file for updating (reading and writing)
 strip | returns a copy of a string that has leading and trailing whitespace characters (spaces, tabs, and newlines) stripped away
 set | collection of objects, only one is kept of each object| example {'a', 'b', 'c', 'd'} -> print(example) -> {'a', 'b', 'c', 'd'}
-
-
-
-
+.append | add item to a list | my_list.append(1) - add 1 to my_list
+.remove | removes item from a list | my_list.remove('b') - removes b from my_list
+.pop | removes an item at given position and return it | my_list.pop(0) - removes first item in my_list 
 
