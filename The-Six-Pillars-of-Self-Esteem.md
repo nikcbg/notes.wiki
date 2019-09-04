@@ -97,3 +97,13 @@
    - The practice of personal integrity
 ---------------------------------------------------------------------------------------------------------------
 ### Chapter 6 The Practice of Living Consciously
+- We perceive consciousness as the highest manifestation of life. The higher the form of consciousness, the more advanced the form of life.
+- This capacity for self-management is our glory and, at times, our burden.
+- Our mind is our basic tool of survival. Betray it and self-esteem suffers.
+- For example: "I know I am not giving my job my best, but I don't want to think about it."
+- Self-esteem is the reputation we acquire with ourselves.
+- To live consciously means to seek to be aware of everything that bears on our actions, purposes, values, and goals-to the best of our ability, whatever that ability may ~and to behave in accordance with that which we see and know.
+- Consciousness that is not translated into appropriate action is a betrayal of consciousness; it is mind invalidating itself.
+- Living consciously means more than seeing and knowing; it means acting on what one sees and knows.
+- Living consciously is living responsibly toward reality.
+- 
