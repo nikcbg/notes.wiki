@@ -106,4 +106,7 @@
 - Consciousness that is not translated into appropriate action is a betrayal of consciousness; it is mind invalidating itself.
 - Living consciously means more than seeing and knowing; it means acting on what one sees and knows.
 - Living consciously is living responsibly toward reality.
+- Do I know what I am doing when I particularly like myself and what I am doing when I don't?
+- Self-destruction is an act best performed in the dark.
+- If I recognize that I am in a relationship that is destructive to my dignity, ruinous for my self-esteem, and dangerous to my physical well-being, and if I nonetheless choose to remain in it, I must first drown out the voice of reason, fog my brain, and make myself functionally stupid.
 - 
