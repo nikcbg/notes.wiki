@@ -112,7 +112,7 @@
 - We tend to be more conscious in some areas of our life than in others.
 - The practice of living consciously is the first pillar of self-esteem.
 -------------------------------------------------------------------------------------------------------------
-### The Practice of Self-Acceptance
+### Chapter 7: The Practice of Self-Acceptance
 - Self-acceptance is my refusal to be in an adversarial relationship to myself.
 - An attitude-of basic self-acceptance is what an effective psychotherapist strives to awaken in a person of even the lowest self-esteem.
 - "I choose to value myself, to treat myself with respect, to stand up for my right to exist." This primary act of self-affirmation is the base on which self-esteem develops.
@@ -128,5 +128,5 @@
 - Acceptance of what is, is the precondition of change. And denial of what is leaves me stuck in it.
 - The greatest crime we commit against ourselves is not that we may deny and disown our shortcomings but that we deny and disown our greatness-because it frightens us.
 -----------------------------------------------------------------------------------------------------------------
-### The Practice of Self-Responsibility
+### Chapter 8: The Practice of Self-Responsibility
 - 
