@@ -109,4 +109,24 @@
 - Do I know what I am doing when I particularly like myself and what I am doing when I don't?
 - Self-destruction is an act best performed in the dark.
 - If I recognize that I am in a relationship that is destructive to my dignity, ruinous for my self-esteem, and dangerous to my physical well-being, and if I nonetheless choose to remain in it, I must first drown out the voice of reason, fog my brain, and make myself functionally stupid.
+- We tend to be more conscious in some areas of our life than in others.
+- The practice of living consciously is the first pillar of self-esteem.
+-------------------------------------------------------------------------------------------------------------
+### The Practice of Self-Acceptance
+- Self-acceptance is my refusal to be in an adversarial relationship to myself.
+- An attitude-of basic self-acceptance is what an effective psychotherapist strives to awaken in a person of even the lowest self-esteem.
+- "I choose to value myself, to treat myself with respect, to stand up for my right to exist." This primary act of self-affirmation is the base on which self-esteem develops.
+- Self-acceptance is the precondition of change and growth.
+- I cannot forgive myself for an action I will not acknowledge having taken.
+- I cannot be truly for myself, cannot build self-esteem, if I cannot accept myself.
+- Accepting, compassionate interest does not encourage undesired behavior but reduces the likelihood of it recurring.
+- Even though you may not like or enjoy everything you see when you look in the mirror, you are still able to say, "Right now, that's me. And I don't deny the fact. I accept it." That is respect for reality.
+- As a psychotherapist I see that nothing does as much for an individual's self-esteem as becoming aware of and accepting disowned parts of the self.
+- The first steps of healing and growth are awareness and acceptance-consciousness and integration. They are the fountainhead of personal development.
+- If we stay with the resistance at a conscious level, it will usually begin to dissolve.
+- When we fight a block it grows stronger. When we acknowledge, experience, and accept it, it begins to melt.
+- Acceptance of what is, is the precondition of change. And denial of what is leaves me stuck in it.
+- The greatest crime we commit against ourselves is not that we may deny and disown our shortcomings but that we deny and disown our greatness-because it frightens us.
+-----------------------------------------------------------------------------------------------------------------
+### The Practice of Self-Responsibility
 - 
