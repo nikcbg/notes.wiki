@@ -136,4 +136,7 @@
 - Whatever role a belief in God may play in our lives, surely it is not to justify a default on consciousness, responsibility, and integrity.
 - Some things we have control over; others we do not. If I hold myself responsible for matters beyond my control, I put my self-esteem in jeopardy, since inevitably I will fail my expectations.
 - If I deny responsibility for matters that are within my control, again I jeopardize my self-esteem. I need to know the difference between that which is up to me and that which is not.
-- 
+- Often what people call "thinking" is merely recycling the opinions of others.
+- healthy self-esteem results in a natural inclination to think independently.
+------------------------------------------------------------------------------------------------------------
+### Chapter 9: The Practice of Self-Assertiveness
