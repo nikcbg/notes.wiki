@@ -129,4 +129,11 @@
 - The greatest crime we commit against ourselves is not that we may deny and disown our shortcomings but that we deny and disown our greatness-because it frightens us.
 -----------------------------------------------------------------------------------------------------------------
 ### Chapter 8: The Practice of Self-Responsibility
+- No one owes me the fulfillment of my wishes.
+- Taking responsibility for my happiness is empowering. It places my life back In my own bands.
+- Self-esteem is not a gift I can receive from someone else. It is generated from within. To wait passively for something to happen that will raise my self-esteem is to sentence myself to a life of frustration.
+- If we betray ourselves and our powers, if we live mindlessly, purposelessly, and without integrity, can we buy our way out,can we acquire self- esteem, by claiming to be God's relatives? Do we imagine we can thus relieve ourselves of personal responsibility? When people lack healthy self-esteem, they often identify self-esteem with being "loved." If they did not feel loved by their families, some- times they comfort themselves with the thought that God loves them, and they try to tie their self-esteem to this idea. With the best will in the world, how can we understand this strategy except as a manifestation of passivity?
+- Whatever role a belief in God may play in our lives, surely it is not to justify a default on consciousness, responsibility, and integrity.
+- Some things we have control over; others we do not. If I hold myself responsible for matters beyond my control, I put my self-esteem in jeopardy, since inevitably I will fail my expectations.
+- If I deny responsibility for matters that are within my control, again I jeopardize my self-esteem. I need to know the difference between that which is up to me and that which is not.
 - 
