@@ -140,3 +140,5 @@
 - healthy self-esteem results in a natural inclination to think independently.
 ------------------------------------------------------------------------------------------------------------
 ### Chapter 9: The Practice of Self-Assertiveness
+- Self-assertiveness means the willingness to stand up for myself, to be who I am openly, to treat myself with respect in all human encounters.
+- 
