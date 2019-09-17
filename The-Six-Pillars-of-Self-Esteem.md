@@ -141,4 +141,12 @@
 ------------------------------------------------------------------------------------------------------------
 ### Chapter 9: The Practice of Self-Assertiveness
 - Self-assertiveness means the willingness to stand up for myself, to be who I am openly, to treat myself with respect in all human encounters.
+- Note that self-assertiveness should not be confused with mindless rebelliousness. "Self-assertiveness" without consciousness is not self-assertiveness; it is drunk-driving.
+- My life does not belong to others and I am not here on earth to live up to someone else's expectations.
+- Healthy self-esteem asks that we leap into the arena - that we will be willing to get our hands dirty.
+- When men and women learn to move and speak with more assurance, they invariably report (after some initial anxiety) a rise in self-esteem.
+- Some people stand and move as if they have no right to the space they occupy.
+- The temptation to self-betrayal can sometimes be worst with those about whom we care the most.
+------------------------------------------------------------------------------------------------------------
+### Chapter 10: The Practice of Living Purposefully
 - 
