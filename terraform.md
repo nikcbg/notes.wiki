@@ -1722,3 +1722,14 @@ The following sections describe some situations which can be solved with provisi
 Even if your specific use-case is not described in the following sections, we still recommend attempting to solve it using other techniques first, and use provisioners only if there is no other option.
 
 For more details about provisioners and code examples check the link https://www.terraform.io/docs/provisioners/#provisioners-are-a-last-resort
+-------------------------------------------------------------------------------------------------------------
+### Terraform Runs in Terraform Cloud
+
+Terraform Cloud has three main workflows for managing runs, and your chosen workflow determines when and how Terraform runs occur. For detailed information, see:
+- The UI/VCS-driven run workflow, which is the primary mode of operation.
+- The API-driven run workflow, which is more flexible but requires you to create some tooling.
+- The CLI-driven run workflow, which uses Terraform's standard CLI tools to execute runs in Terraform Cloud.
+
+In more abstract terms, runs can be initiated by VCS webhooks, the manual "Queue Plan" button on a workspace, the standard terraform apply command (with the remote backend configured), and the Runs API (or any tool that uses that API).
+https://www.terraform.io/docs/cloud/run/index.html#starting-runs
+-------------------------------------------------------------------------------------------------------------
