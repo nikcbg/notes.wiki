@@ -32,8 +32,8 @@ simplify the problem before you start
 
 -----------------------------------------------------------------------------------------------------------------
 
-ssh-keygen -t rsa     create ssh key, permission 0700 
-cat ~/.ssh/id_rsa.pub     displays public key 
+- ssh-keygen -t rsa - create ssh key, permission 0700 
+- cat ~/.ssh/id_rsa.pub - displays public key 
 
 cd .ssh
 ls
