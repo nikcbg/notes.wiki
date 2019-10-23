@@ -590,3 +590,45 @@ Command execution                    | Command outcome
 Test Summary: 1 successful, 0 failures, 0 skipped
 
 ```
+
+---------------------------------------------------------------------------------------------------------
+
+### How to use already created vagrant boxes
+
+You have two options here:
+- Option A - add and use the created boxes locally
+- Option B - add created boxes to Vagrant cloud and then use it directly from the cloud.
+
+Option B has an advantage - you can access your boxes from everywhere! On everyone computer with access to Internet.
+
+### Option A - Add and use both boxes locally
+- On your terminal type: `vagrant box add --name <box_name> <desired_box>` , where `<box_name>` is the name which you pick for your box. For example: **xenial64-vbox.box** and **xenial64-vmware.box** (it is good approach to use lowercase letters in Linux)
+- On your terminal type: `vagrant init <box_name>`, where **<box_name>** is the name which we picked in step 1. 
+It can be any other name!
+
+`vagrant init <box_name>` command will place to the current directory `Vagrantfile`. 
+
+**Note that you can have only one Vagrantfile into the current working directory.**
+
+- Type: `vagrant up` in order to power on your box (If you want to power on box with virtualbox provider you need to specify **provider** - `vagrant up -- provider virtualbox`. Vagrant works by default with **vmware_desktop** provider!)
+- Type: `vagrant ssh` and you will be connected to your box.
+- Type: `exit ` in order to logout
+- Type: `vagrant halt` in order to poweroff the box
+- Type: `vagrant destroy` in order to destroy the created box
+
+### Option B - Add and use both boxes from Vagrant cloud
+- Create account in the [Vagrant cloud](https://app.vagrantup.com/)
+- Click on **New Vagrant Box**
+- Fill in **Name** field
+- Fill in **Version** and **Description**
+- Add **Provider** (for example: **vmware_desktop**) and click **continue to upload**
+- Choose the vmware box(xenial64-vmware.box)
+- Once uploaded click on **add provider** and choose **virtualbox**
+- Click on **continue to upload** and choose your virtualbox box(xenial64-vbox.box)
+- Once completed **release version** and your boxes are ready for download
+- Go to your personal computer terminal and type: `vagrant init -m <your_vagrant_cloud_user>/<name_of_your_box_in_vagrant_cloud>`
+- Type: `vagrant up` in order to power on your box. (If you want to power on box with virtualbox provider you need to specify **provider** - `vagrant up -- provider virtualbox`. Vagrant works by default with **vmware_desktop** provider!)
+- Type: `vagrant ssh` and you will be connected to your box.
+- Type: `exit ` in order to logout
+- Type: `vagrant halt` in order to poweroff the box
+- Type: `vagrant destroy` in order to destroy the created box
