@@ -126,4 +126,4 @@ vagrant ssh -c 'xeyes`
 - vagrant box remove box_name_here -  removes a vagrant box from from the list
 - vagrant box add --name name_here ubuntu18-vbox.box - add vagrant box to a list, name_here is a name you want to give to the box, ubuntu18-vbox.box is the output when the box was created 
 - vagrant init -m name of box
-- 
+- md5 ubuntu18-vbox.box - calculates md5 checksum
