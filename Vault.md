@@ -1,9 +1,11 @@
 # Vault
 
+## Managing Secrets with Vault - Udemy video's
+
 - `vault server -dev` - command that starts Vault in "dev" mode. This mode is good for experimenting with Vault. `Never, ever run a "dev" mode server in production. It is insecure and will lose data on every restart (since it stores data in-memory). It is only made for development or experimentation.` 
 - `export VAULT_ADDR='http://127.0.0.1:8200'` - before you can execute any commands, you need to set the VAULT_ADDR environment variable. This will configure the Vault client to talk to your "dev" server.The exact command to run it is in the output of the server startup command.
 - `vault login` - login as `root`, will be prompted to enter root token.
-
+- `@` symbol specifies a file name in Vault.
 ----------------------------------------------------------------------------------------------------------------
 ### Common commands:
 - read - Read data and retrieves secrets
@@ -109,4 +111,8 @@ path "secret/admin/*" {
 - You need to create IAM user that Vault will use to authenticate with AWS.
 - `vault secrets enable aws` - enable AWS secret backend in Vault, mounting AWS backend in Vault
 - `vault write aws/config/root access_key=your_IAM_user_access_key secret_key=your_IAM_user_secret_key` - configures the Vault AWS backend, tells the Vault backend who (user) to login to AWS
--  - create an IAM policy to govern dynamic users, Vault tells AWS to create users when we need them with specific permissions, the IAM policy is assigned to a role in Vault 
+-  - create an IAM policy to govern dynamic users, Vault tells AWS to create users when we need them with specific permissions, the IAM policy is attached to a role in Vault that allows developers to deploy EC2 instances in AWS, `vault write aws/roles/dev_deploy policy=@policy_name.hcl`.
+- `vault write aws/config/lease lease=5m lease_max=24h` - specify default lease/TTL time for any AWS secret, default lease time is 5m and when the lease is renewed it is extended to 24h.
+- `vault renew <lease_id_here>` - renew the lease of a token
+
+
