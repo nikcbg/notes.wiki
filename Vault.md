@@ -115,4 +115,19 @@ path "secret/admin/*" {
 - `vault write aws/config/lease lease=5m lease_max=24h` - specify default lease/TTL time for any AWS secret, default lease time is 5m and when the lease is renewed it is extended to 24h.
 - `vault renew <lease_id_here>` - renew the lease of a token
 
+-------------------------------------------------------------------------------------------------------------
 
+### Vault file storage backend
+
+- This is example of Vault file storage backend configuration file:
+
+```
+storage "file" {
+   path = "c:/dev/vault_data"
+}
+
+listener "tcp" {
+  address = "127.0.01:8200"
+  tls_disable = 1
+
+```
