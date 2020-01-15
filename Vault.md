@@ -119,7 +119,7 @@ path "secret/admin/*" {
 
 ### Vault file storage backend
 
-- This is example of Vault file storage backend configuration file:
+- This is example of Vault storage backend configuration file:
 
 ```
 storage "file" {
@@ -131,3 +131,5 @@ listener "tcp" {
   tls_disable = 1
 
 ```
+
+-----------------------------------------------------------------------------------------------------
