@@ -133,3 +133,10 @@ listener "tcp" {
 ```
 
 -----------------------------------------------------------------------------------------------------
+
+### Vault Training 
+
+- The barrier is a cryptographic seal around the Vault
+- All data that flows between Vault and the storage backend passes through the barrier
+
+
