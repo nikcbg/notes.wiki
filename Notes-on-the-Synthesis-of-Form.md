@@ -1,6 +1,7 @@
 # Notes on the Synthesis of Form
 
 -------------------------------------------------------------------------------------------------------------
+### Chapter 1
 
 The book name is Notes on Synthesis of Form by Christopher Alexander. 
 The author in his book discusses the process of design, the process of inventing physical things, organization and form.
