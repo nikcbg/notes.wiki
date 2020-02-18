@@ -1,4 +1,4 @@
-# Summaries of Notes on the Synthesis of Form
+## Summaries of Notes on the Synthesis of Form
 
 -------------------------------------------------------------------------------------------------------------
 ### Chapter 1
