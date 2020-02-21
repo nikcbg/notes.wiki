@@ -35,4 +35,5 @@ Just constructing a building somewhere and not taking the many things under cons
 The concept is the more important part of the whole project. Understanding the concept means that the engineer understands the whole idea of constructing the building, the building aligns with the surrounding area and it meets certain number of requirements.  
 
 This idea can be applied to almost any project/issue that a person is dealing with. Understanding the concept of an issue/project is the best way to resolve an issue and complete a project successfully. 
+
 -------------------------------------------------------------------------------------------------------------
