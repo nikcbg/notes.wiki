@@ -73,7 +73,9 @@
 -------------------------------------------------------------------------------------------------------------
 
 `git add .` -  stages new files and modifications, without deletions
+
 `git add -u` -  stages modifications and deletions, without new files
 
 `git add -A` is equivalent to `git add --all`
+
 `git add -u` is equivalent to `git add --update`
