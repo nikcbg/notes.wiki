@@ -1,12 +1,17 @@
 
 ssh username@ipadress - to access remote system over secure shell 
 
-- ls - shows content of directory 
-- ls -a - shows content of directory plus files hidden with . in front when you have file or folder with . in from it is hidden 
+- color - List files with colorized output
+- d - List directory names and not their contents
+- r - Reverse order
+-R - List files recursively
+- t - Sort by time, most recently modified first
+- ls - shows the content of a directory 
+- ls -a - shows the content of directory plus files hidden with . in front when you have file or folder with . in from it is hidden 
 - ls -l - long listing with details like type, permission, etc.
   - when we see d in front of item it means directory
-  - when we see - in front of item it means regular file
-- ls -Sl sorts files from larger to smaller size
+  - when we see - in front of item it means a regular file
+- ls -Sl sorts files from larger to a smaller size
 - ls -l <directory name> - view directory by specifying name
 - ls <directory name> - view directory by specifying name
 - ls -R shows directory within directory 
