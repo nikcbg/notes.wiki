@@ -35,6 +35,9 @@ ssh username@ipadress - to access the remote system over a secure shell
 - ln -s - creates a symbolic link 
 - unlink - remove a link from a file or directory  
 ------------------------------------------------------------------------------
+
+
+
 Permission | File Meaning | Directory Meaning
 ----------------------------------------------
 Read | Allows a file to be read. | Allows file names in the directory to be read.
