@@ -1,5 +1,9 @@
 
-ssh username@ipadress - to access remote system over secure shell 
+ssh username@ipadress - to access the remote system over a secure shell 
+
+------------------------------------------------------------------------------
+
+### ls command
 
 - color - List files with colorized output
 - d - List directory names and not their contents
@@ -31,6 +35,14 @@ ssh username@ipadress - to access remote system over secure shell
 - ln -s - creates a symbolic link 
 - unlink - remove a link from a file or directory  
 ------------------------------------------------------------------------------
+Permission | File Meaning | Directory Meaning
+----------------------------------------------
+Read | Allows a file to be read. | Allows file names in the directory to be read.
+Write | Allows a file to be modified. | Allows entries to be modified within the directory.
+Execute | Allows the execution of a file. | Allows access to contents and metadata for entries in the directory.
+
+
+--------------------------------------------------------------------------------
 - env - list all environment variables set for current shell environment
 - echo $PATH - displays content of PATH variable 
 - . - represents current directory 
