@@ -40,9 +40,9 @@ ssh username@ipadress - to access the remote system over a secure shell
 
 Permission | File Meaning | Directory Meaning
 ----------|----------------|--------------
-***Read*** | Allows a file to be read. | Allows file names in the directory to be read. |
-***Write*** | Allows a file to be modified. | Allows entries to be modified within the directory. |
-***Execute*** | Allows the execution of a file. | Allows access to contents and metadata for entries in the directory. |
+**Read** | Allows a file to be read. | Allows file names in the directory to be read. |
+**Write** | Allows a file to be modified. | Allows entries to be modified within the directory. |
+**Execute** | Allows the execution of a file. | Allows access to contents and metadata for entries in the directory. |
 
 
 --------------------------------------------------------------------------------
